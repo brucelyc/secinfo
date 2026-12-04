@@ -73,11 +73,18 @@ async function exportToGitHub(dataObject) {
   const existing = await getExistingFile(cfg, token);
   const content = Buffer.from(JSON.stringify(dataObject, null, 2), 'utf8').toString('base64');
 
+  const commitIdentity = {
+    name: cfg.owner,
+    email: `${cfg.owner}@users.noreply.github.com`,
+  };
+
   const url = `https://api.github.com/repos/${cfg.owner}/${cfg.repo}/contents/${encodeURI(cfg.filePath)}`;
   const body = {
     message: `匯出事件資料 - ${new Date().toISOString()}`,
     content,
     branch: cfg.branch,
+    author: commitIdentity,
+    committer: commitIdentity,
   };
   if (existing) body.sha = existing.sha;
 
