@@ -1,0 +1,9 @@
+node_modules/
+data/*.db
+data/.session-secret
+data/.github-token
+data/.github-config.json
+data/source/tw-incidents-2026-raw.json
+*.log
+.claude/
+data/incidents.json

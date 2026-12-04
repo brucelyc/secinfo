@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>管理後台登入 | 資安軸線</title>
+<link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+<div class="login-wrap">
+  <form class="login-card" id="loginForm">
+    <h2>管理後台登入</h2>
+    <p class="sub">資安軸線</p>
+    <div class="error" id="errorMsg"></div>
+    <label for="username">帳號</label>
+    <input id="username" name="username" type="text" autocomplete="username" required />
+    <label for="password">密碼</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required />
+    <button class="btn" style="width:100%;" type="submit">登入</button>
+    <p style="margin-top:16px;"><a href="../index.html">返回查詢頁面</a></p>
+  </form>
+</div>
+<script src="js/admin-login.js"></script>
+</body>
+</html>

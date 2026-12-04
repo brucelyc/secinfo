@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>資安軸線 | 事件時間軸</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html"><span class="mark">資</span> 資安軸線</a>
+    <nav>
+      <a class="active" href="index.html">事件時間軸</a>
+      <a href="admin/login.html">管理後台</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page">
+  <div class="wrap">
+    <h1 class="page-title">事件時間軸</h1>
+    <p class="page-subtitle">追蹤並查詢公開揭露之資安事件，資料整理自公開資訊觀測站重訊公告與新聞報導。</p>
+
+    <section class="itl">
+      <div class="itl-top">
+        <span class="itl-pill"><span class="num" id="pillYear"></span> 年 <span class="num">1</span> 月 <span class="num">1</span> 日 ～ <span id="pillEnd"></span></span>
+        <span class="itl-upd" id="updatedAt"></span>
+      </div>
+
+      <section class="itl-cmp" id="cmpBox" aria-label="上下半年比較"></section>
+
+      <section class="itl-chartbox" aria-label="每月事件數">
+        <h3>每月公開揭露事件數（依狀態堆疊，虛線為各半年月平均，點長條可跳到該月）</h3>
+        <div class="itl-chart" id="chartHost"></div>
+      </section>
+
+      <section class="itl-stats" id="statTiles" aria-label="統計"></section>
+
+      <nav class="itl-controls" aria-label="篩選">
+        <span class="itl-grp">期間</span>
+        <span id="periodChips"></span>
+        <div class="itl-brk"></div>
+        <span class="itl-grp">狀態</span>
+        <span id="statusChips"></span>
+        <button type="button" class="itl-chip" id="mopsToggle" aria-pressed="false">只看重訊</button>
+        <button type="button" class="itl-chip sort" id="sortToggle">↓ 最新在前</button>
+        <input class="itl-search" id="searchInput" type="search" placeholder="搜尋機構、產業、關鍵字" aria-label="搜尋" />
+        <div class="itl-brk"></div>
+        <span class="itl-grp">產業</span>
+        <span id="sectorChips"></span>
+        <div class="itl-shown-row">
+          <span class="itl-shown" id="shownLabel"></span>
+          <button type="button" class="itl-chip sm" id="exportBtn">⬇ 匯出 JSON</button>
+        </div>
+      </nav>
+
+      <div class="itl-tl" id="timeline"></div>
+
+      <footer class="itl-foot">
+        <h4>資料說明</h4>
+        <ol>
+          <li>日期為揭露日期，取自引用來源（重訊公告或新聞報導）；實際發生時間可能更早。</li>
+          <li>狀態分類僅反映揭露當下的公開資訊：「駭客單方聲稱」代表僅攻擊方片面宣稱，尚未經當事組織證實。</li>
+          <li>同一供應商事件可能波及多個下游品牌，各自列為一筆，因此筆數不等於獨立攻擊事件數。</li>
+          <li>受影響人數／筆數、後續裁罰等資訊如有更新，會標註於卡片備註欄位。</li>
+        </ol>
+        <div class="itl-legend" id="footLegend"></div>
+        <p>本頁面為獨立站台之查詢系統範例，資料整理自公開資訊觀測站（MOPS）重大訊息公告與新聞報導，各筆事件均附原始來源連結，歡迎點擊查證；如發現資料有誤歡迎回報。</p>
+      </footer>
+    </section>
+  </div>
+</main>
+
+<div class="modal-overlay" id="detailOverlay" hidden>
+  <div class="modal">
+    <h3 id="detailOrg"></h3>
+    <p class="modal-meta" id="detailMeta"></p>
+    <p id="detailSummary" style="font-size:14px; line-height:1.6;"></p>
+    <p id="detailNote" style="font-size:13px; color:var(--muted); margin-top:10px;"></p>
+    <h4 style="margin:16px 0 8px; font-size:13px; color:var(--muted);">資料來源</h4>
+    <ul id="detailSources" style="padding-left:18px; font-size:13.5px; margin:0;"></ul>
+    <div class="modal-actions">
+      <button class="btn secondary" id="detailCloseBtn" type="button">關閉</button>
+    </div>
+  </div>
+</div>
+
+<div class="cookie-banner" id="cookieBanner" hidden>
+  <p>本站使用必要性 Cookie 以維持基本功能，不會用於追蹤或廣告用途。</p>
+  <div class="actions">
+    <button class="btn" id="cookieAccept">我知道了</button>
+    <button class="btn secondary" id="cookieSettings">隱私設定</button>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

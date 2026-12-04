@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>管理後台 | 資安軸線</title>
+<link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="../index.html"><span class="mark">資</span> 資安軸線 — 管理後台</a>
+    <nav>
+      <a href="../index.html">查看查詢頁面</a>
+    </nav>
+    <div class="header-actions">
+      <span id="whoami"></span>
+      <button id="changePasswordBtn">變更密碼</button>
+      <button id="logoutBtn">登出</button>
+    </div>
+  </div>
+</header>
+
+<main class="admin-main">
+    <h1 class="page-title">事件管理</h1>
+    <p class="page-subtitle">新增、編輯或刪除資安事件紀錄。</p>
+
+    <section class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+        <h3 style="margin:0;">事件清單</h3>
+        <div style="display:flex; gap:8px;">
+          <button class="btn secondary" id="exportBtn">⬇ 匯出全部 JSON</button>
+          <button class="btn" id="addBtn">+ 新增事件</button>
+        </div>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th style="width:100px;">揭露日期</th>
+            <th style="width:160px;">機構</th>
+            <th style="width:110px;">產業別</th>
+            <th style="width:140px;">狀態</th>
+            <th>摘要</th>
+            <th style="width:120px;">操作</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+      <div id="emptyState" class="empty-state" hidden>尚無事件紀錄</div>
+      <div class="pagination">
+        <span id="pageInfo"></span>
+        <button id="prevPage">上一頁</button>
+        <button id="nextPage">下一頁</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>GitHub 同步</h3>
+      <p style="font-size:13px; color:var(--muted); margin:0 0 14px;">
+        把事件資料匯出到 GitHub repo，或從 repo 上既有的匯出檔匯入（匯入會<b>覆蓋</b>目前所有事件資料）。
+        Token 只會存在伺服器本機的檔案裡，不會顯示出來。
+      </p>
+      <div class="form-grid" style="margin-bottom:14px;">
+        <div>
+          <label>Owner</label>
+          <input id="ghOwner" placeholder="brucelyc" />
+        </div>
+        <div>
+          <label>Repo</label>
+          <input id="ghRepo" placeholder="secinfo" />
+        </div>
+        <div>
+          <label>Branch</label>
+          <input id="ghBranch" placeholder="main" />
+        </div>
+        <div>
+          <label>檔案路徑</label>
+          <input id="ghPath" placeholder="data/incidents.json" />
+        </div>
+        <div class="full">
+          <label>GitHub Personal Access Token（fine-grained，只需 Contents 讀寫權限）</label>
+          <input id="ghToken" type="password" placeholder="貼上 token，留空代表不變更" autocomplete="off" />
+        </div>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+        <button class="btn secondary" id="ghSaveBtn" type="button">儲存設定</button>
+        <button class="btn secondary" id="ghClearTokenBtn" type="button">清除 Token</button>
+        <button class="btn" id="ghExportBtn" type="button">⬆ 匯出到 GitHub</button>
+        <button class="btn danger" id="ghImportBtn" type="button">⬇ 從 GitHub 匯入（覆蓋）</button>
+        <span id="ghStatus" style="font-size:13px; color:var(--muted);"></span>
+      </div>
+      <div class="error" id="ghError" style="margin-top:10px;"></div>
+    </section>
+</main>
+
+<div class="modal-overlay" id="passwordOverlay" hidden>
+  <div class="modal" style="width:380px;">
+    <h3>變更密碼</h3>
+    <form id="passwordForm">
+      <label>目前密碼</label>
+      <input id="pCurrent" type="password" required autocomplete="current-password" />
+      <label>新密碼（至少 8 個字元）</label>
+      <input id="pNew" type="password" required minlength="8" autocomplete="new-password" />
+      <label>確認新密碼</label>
+      <input id="pConfirm" type="password" required minlength="8" autocomplete="new-password" />
+      <div class="error" id="passwordError"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn secondary" id="passwordCancelBtn">取消</button>
+        <button type="submit" class="btn">更新密碼</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modalOverlay" hidden>
+  <div class="modal">
+    <h3 id="modalTitle">新增事件</h3>
+    <form id="incidentForm">
+      <input type="hidden" id="incidentId" />
+      <div class="form-grid">
+        <div>
+          <label>機構名稱 *</label>
+          <input id="fOrg" required />
+        </div>
+        <div>
+          <label>簡稱（顯示於圖示方塊）</label>
+          <input id="fMono" placeholder="選填" />
+        </div>
+        <div>
+          <label>子品牌／受影響服務</label>
+          <input id="fSubLabel" placeholder="選填，例如子公司或服務名稱" />
+        </div>
+        <div>
+          <label>產業別 *</label>
+          <select id="fSector" required></select>
+        </div>
+        <div>
+          <label>狀態 *</label>
+          <select id="fStatus" required></select>
+        </div>
+        <div>
+          <label>揭露日期 *</label>
+          <input id="fDisclosedDate" type="date" required />
+        </div>
+        <div>
+          <label>日期顯示標籤</label>
+          <input id="fDateLabel" placeholder="選填，例如「9月下旬」" />
+        </div>
+        <div>
+          <label>股票代號</label>
+          <input id="fMopsCode" placeholder="選填" />
+        </div>
+        <div>
+          <label>受影響人數／筆數</label>
+          <input id="fAffectedCount" type="number" min="0" placeholder="選填" />
+        </div>
+        <div class="full">
+          <label>供應鏈來源（若因上游廠商遭駭波及）</label>
+          <input id="fChainFrom" placeholder="選填，例如上游服務商名稱" />
+        </div>
+        <div class="full">
+          <label>事件摘要</label>
+          <textarea id="fSummary"></textarea>
+        </div>
+        <div class="full">
+          <label>後續追蹤備註</label>
+          <textarea id="fNote" placeholder="例如裁罰結果、後續更新（選填）"></textarea>
+        </div>
+        <div class="full">
+          <label>資料來源</label>
+          <div id="sourcesList"></div>
+          <button type="button" class="btn secondary" id="addSourceBtn" style="margin-top:6px;">+ 新增來源連結</button>
+        </div>
+      </div>
+      <div class="error" id="formError"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn secondary" id="cancelBtn">取消</button>
+        <button type="submit" class="btn" id="saveBtn">儲存</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="js/admin.js"></script>
+</body>
+</html>
