@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-04T13:36:15.033Z",
-  "total": 236,
+  "exported_at": "2026-12-07T05:15:31.237Z",
+  "total": 238,
   "items": [
     {
       "id": 473,
@@ -6615,6 +6615,76 @@
         {
           "label": "iThome",
           "url": "https://www.ithome.com.tw/news/181014"
+        }
+      ]
+    },
+    {
+      "id": 709,
+      "org": "崇越",
+      "mono": "崇越",
+      "sub_label": "全越運動",
+      "sector": "retail",
+      "status": "investigating",
+      "mops_code": "5434",
+      "disclosed_date": "2026-11-19",
+      "date_label": "",
+      "summary": "子公司全越運動電商平臺委外服務商伊比薩（IBIZA）發現異常資料存取，是否有消費者資料受影響仍待確認。",
+      "note": "11/24 崇越回應：已要求伊比薩完成事件調查，目前對公司財務及業務無重大影響。",
+      "affected_count": null,
+      "chain_from": "伊比薩",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=182129&SPOKE_DATE=20261119&COMPANY_ID=5434\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180703\"}]",
+      "created_at": "2026-12-07T05:11:54.344Z",
+      "updated_at": "2026-12-07T05:11:54.344Z",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=182129&SPOKE_DATE=20261119&COMPANY_ID=5434"
+        },
+        {
+          "label": "iThome",
+          "url": "https://www.ithome.com.tw/news/180703"
+        }
+      ]
+    },
+    {
+      "id": 710,
+      "org": "台灣人壽",
+      "mono": "台灣人壽",
+      "sub_label": "",
+      "sector": "fin",
+      "status": "confirmed",
+      "mops_code": "",
+      "disclosed_date": "2026-12-06",
+      "date_label": "",
+      "summary": "行動投保建議書系統遭未經授權查詢，約54萬筆客戶資料疑遭未經授權取得，含姓名、身分證字號、地址及電話。",
+      "note": "事件發生於12/4，母公司中信金代為發布重訊；已暫停受影響系統並阻斷異常存取，籲保戶留意冒名聯繫或詐騙。",
+      "affected_count": 540000,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"中央社\",\"url\":\"https://www.cna.com.tw/news/afe/202612060114.aspx\"},{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7239/9923456\"},{\"label\":\"ETtoday\",\"url\":\"https://finance.ettoday.net/news/3284293\"},{\"label\":\"中時\",\"url\":\"https://www.chinatimes.com/realtimenews/20261206002155-260410\"},{\"label\":\"鏡新聞\",\"url\":\"https://www.mnews.tw/story/mm-20261206-178fin-201846\"}]",
+      "created_at": "2026-12-07T05:11:54.344Z",
+      "updated_at": "2026-12-07T05:11:54.344Z",
+      "sources": [
+        {
+          "label": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612060114.aspx"
+        },
+        {
+          "label": "聯合",
+          "url": "https://udn.com/news/story/7239/9923456"
+        },
+        {
+          "label": "ETtoday",
+          "url": "https://finance.ettoday.net/news/3284293"
+        },
+        {
+          "label": "中時",
+          "url": "https://www.chinatimes.com/realtimenews/20261206002155-260410"
+        },
+        {
+          "label": "鏡新聞",
+          "url": "https://www.mnews.tw/story/mm-20261206-178fin-201846"
         }
       ]
     }
