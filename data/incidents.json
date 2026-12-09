@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-07T05:15:31.237Z",
-  "total": 238,
+  "exported_at": "2026-12-09T06:56:21.281Z",
+  "total": 240,
   "items": [
     {
       "id": 473,
@@ -6315,9 +6315,9 @@
       "affected_count": 500,
       "chain_from": "",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=5&SPOKE_TIME=214439&SPOKE_DATE=20261130&COMPANY_ID=2887\"},{\"label\":\"TVBS\",\"url\":\"https://news.tvbs.com.tw/money/4060316\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180917\"},{\"label\":\"ETtoday\",\"url\":\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGcUJzRnJvcGRCenQ1akthQ0VEY0NFOVJ6Sjg1V2NxNmhpSEJMX0hTb1cxOGNYMXZ3NzlWeEhyVGxJR1dxaGp4Z1JNVi1wdWhLT2fSAVBBVV95cUxOcVJNTVltbEQ2VWNEVkhuVVFVekVnS0RxME0wTGRtWVhrd1FNQlBZSkh1anFjQno0Y0FwSm93dExydnI1czRXTW42dGpTOEh0Sw?oc=5\"}]",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=5&SPOKE_TIME=214439&SPOKE_DATE=20261130&COMPANY_ID=2887\"},{\"label\":\"TVBS\",\"url\":\"https://news.tvbs.com.tw/money/4060316\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180917\"},{\"label\":\"自由\",\"url\":\"https://ec.ltn.com.tw/article/breakingnews/5662205\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:40:08.147Z",
+      "updated_at": "2026-12-07T06:30:01.837Z",
       "sources": [
         {
           "label": "MOPS",
@@ -6332,8 +6332,8 @@
           "url": "https://www.ithome.com.tw/news/180917"
         },
         {
-          "label": "ETtoday",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGcUJzRnJvcGRCenQ1akthQ0VEY0NFOVJ6Sjg1V2NxNmhpSEJMX0hTb1cxOGNYMXZ3NzlWeEhyVGxJR1dxaGp4Z1JNVi1wdWhLT2fSAVBBVV95cUxOcVJNTVltbEQ2VWNEVkhuVVFVekVnS0RxME0wTGRtWVhrd1FNQlBZSkh1anFjQno0Y0FwSm93dExydnI1czRXTW42dGpTOEh0Sw?oc=5"
+          "label": "自由",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5662205"
         }
       ]
     },
@@ -6685,6 +6685,80 @@
         {
           "label": "鏡新聞",
           "url": "https://www.mnews.tw/story/mm-20261206-178fin-201846"
+        }
+      ]
+    },
+    {
+      "id": 711,
+      "org": "台灣人壽",
+      "mono": "台灣人壽",
+      "sub_label": "10月撞庫攻擊",
+      "sector": "fin",
+      "status": "cleared",
+      "mops_code": "",
+      "disclosed_date": "2026-12-08",
+      "date_label": "",
+      "summary": "今年10月網路會員專區遭撞庫攻擊，135個帳戶遭嘗試登入，104次失敗、29次登入成功，因未進行任何交易，無資料外洩。",
+      "note": "因權益影響輕微未發布重訊，由金管會12/8記者會對外揭露；同年12月台灣人壽另發生行動投保建議書系統遭植入後門之資料外洩事件，為不同起事件。",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"cnyes\",\"url\":\"https://news.cnyes.com/news/id/6685160\"},{\"label\":\"風傳媒\",\"url\":\"https://www.storm.mg/article/11189042\"},{\"label\":\"經濟日報\",\"url\":\"https://money.udn.com/money/story/5613/9928140\"},{\"label\":\"自由\",\"url\":\"https://ec.ltn.com.tw/article/breakingnews/5667067\"}]",
+      "created_at": "2026-12-09T06:44:40.920Z",
+      "updated_at": "2026-12-09T06:50:42.021Z",
+      "sources": [
+        {
+          "label": "cnyes",
+          "url": "https://news.cnyes.com/news/id/6685160"
+        },
+        {
+          "label": "風傳媒",
+          "url": "https://www.storm.mg/article/11189042"
+        },
+        {
+          "label": "經濟日報",
+          "url": "https://money.udn.com/money/story/5613/9928140"
+        },
+        {
+          "label": "自由",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5667067"
+        }
+      ]
+    },
+    {
+      "id": 712,
+      "org": "遠雄人壽",
+      "mono": "遠雄",
+      "sub_label": "11月撞庫攻擊",
+      "sector": "fin",
+      "status": "cleared",
+      "mops_code": "",
+      "disclosed_date": "2026-12-08",
+      "date_label": "",
+      "summary": "今年11月網路投保或保戶專區遭撞庫攻擊，2,644個客戶帳戶遭嘗試登入，均未成功，無個資外洩。",
+      "note": "因權益影響輕微未發布重訊，由金管會12/8記者會對外揭露。今年10月以來，台灣人壽、遠雄人壽、新光人壽共3家壽險公司向金管會通報4起資安重大偶發。",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"cnyes\",\"url\":\"https://news.cnyes.com/news/id/6685160\"},{\"label\":\"風傳媒\",\"url\":\"https://www.storm.mg/article/11189042\"},{\"label\":\"經濟日報\",\"url\":\"https://money.udn.com/money/story/5613/9928140\"},{\"label\":\"自由\",\"url\":\"https://ec.ltn.com.tw/article/breakingnews/5667067\"}]",
+      "created_at": "2026-12-09T06:44:40.920Z",
+      "updated_at": "2026-12-09T06:50:42.021Z",
+      "sources": [
+        {
+          "label": "cnyes",
+          "url": "https://news.cnyes.com/news/id/6685160"
+        },
+        {
+          "label": "風傳媒",
+          "url": "https://www.storm.mg/article/11189042"
+        },
+        {
+          "label": "經濟日報",
+          "url": "https://money.udn.com/money/story/5613/9928140"
+        },
+        {
+          "label": "自由",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5667067"
         }
       ]
     }
