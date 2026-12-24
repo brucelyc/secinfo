@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-24T06:58:20.236Z",
-  "total": 270,
+  "exported_at": "2026-12-24T07:30:21.965Z",
+  "total": 279,
   "items": [
     {
       "id": 473,
@@ -8039,6 +8039,256 @@
         {
           "label": "TechRit…",
           "url": "https://www.techritual.com/security/news/tw-910673398/"
+        }
+      ]
+    },
+    {
+      "id": 743,
+      "org": "晶睿通訊",
+      "mono": "晶睿",
+      "sub_label": "VIVOTEK／台達電子女公司",
+      "sector": "tech",
+      "status": "confirmed",
+      "mops_code": "",
+      "disclosed_date": "2026-09-06",
+      "date_label": "",
+      "summary": "台達電子全資子公司晶睿通訊(VIVOTEK)遭勒索軟體集團Everest攻擊，駭客於9月1日在暗網聲稱竊得236GB、近9.5萬個檔案的內部資料，含網路攝影機/錄影機韌體與原始碼，並公開56頁技術報告施壓。台達電發言人9月6日晚間證實晶睿遭駭，但盤查後表示未有系統受影響、無敏感資料外流，對營運無影響。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/178859\"},{\"label\":\"民視新聞網\",\"url\":\"https://tw.stock.yahoo.com/news/%E7%8D%A8%E5%AE%B6-%E5%8F%B0%E9%81%94%E9%9B%BB%E8%AA%8D%E4%BA%86-%E5%89%8D%E5%AE%89%E6%8E%A7%E8%82%A1%E7%8E%8B-%E8%A2%AB%E9%A7%AD-56%E9%A0%81%E6%8A%80%E8%A1%93%E5%A0%B1%E5%91%8A%E6%9B%9D%E5%85%89-233000047.html\"}]",
+      "created_at": "2026-12-24T07:15:54.752Z",
+      "updated_at": "2026-12-24T07:15:54.752Z",
+      "incident_date": "2026-09-01",
+      "sources": [
+        {
+          "label": "iThome",
+          "url": "https://www.ithome.com.tw/news/178859"
+        },
+        {
+          "label": "民視新聞網",
+          "url": "https://tw.stock.yahoo.com/news/%E7%8D%A8%E5%AE%B6-%E5%8F%B0%E9%81%94%E9%9B%BB%E8%AA%8D%E4%BA%86-%E5%89%8D%E5%AE%89%E6%8E%A7%E8%82%A1%E7%8E%8B-%E8%A2%AB%E9%A7%AD-56%E9%A0%81%E6%8A%80%E8%A1%93%E5%A0%B1%E5%91%8A%E6%9B%9D%E5%85%89-233000047.html"
+        }
+      ]
+    },
+    {
+      "id": 744,
+      "org": "偉訓科技",
+      "mono": "偉訓",
+      "sub_label": "HEC Group／Volktek",
+      "sector": "mfg",
+      "status": "confirmed",
+      "mops_code": "",
+      "disclosed_date": "2026-08-30",
+      "date_label": "",
+      "summary": "偉訓科技(股票代號3032，集團品牌含HEC Group及工業網通品牌Volktek)於8月30日發布重大訊息，說明部份資訊系統遭受網路安全事件，隨即啟動應變機制並委外鑑識調查，評估未有個資或機密重要文件外洩、對營運無重大影響。此事件稍早遭勒索集團thegentlemen(8月21日)與dragonforce(9月)分別於暗網張貼竊密指控，dragonforce並宣稱取得逾36萬份文件，但官方聲明未證實其宣稱規模。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"偉訓科技重大訊息(Yahoo股市)\",\"url\":\"https://tw.stock.yahoo.com/news/%E5%81%89%E8%A8%93-%E6%9C%AC%E5%85%AC%E5%8F%B8%E9%83%A8%E4%BB%BD%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%81%AD%E5%8F%97%E7%B6%B2%E8%B7%AF%E5%AE%89%E5%85%A8%E4%BA%8B%E4%BB%B6%E8%AA%AA%E6%98%8E-113900262.html\"}]",
+      "created_at": "2026-12-24T07:15:54.752Z",
+      "updated_at": "2026-12-24T07:15:54.752Z",
+      "incident_date": "2026-08-21",
+      "sources": [
+        {
+          "label": "偉訓科技重大訊息(Yahoo股市)",
+          "url": "https://tw.stock.yahoo.com/news/%E5%81%89%E8%A8%93-%E6%9C%AC%E5%85%AC%E5%8F%B8%E9%83%A8%E4%BB%BD%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%81%AD%E5%8F%97%E7%B6%B2%E8%B7%AF%E5%AE%89%E5%85%A8%E4%BA%8B%E4%BB%B6%E8%AA%AA%E6%98%8E-113900262.html"
+        }
+      ]
+    },
+    {
+      "id": 745,
+      "org": "建準電機工業(日本電產建準)",
+      "mono": "建準電機",
+      "sub_label": "Nidec Chaun-Choung Technology／CCIC",
+      "sector": "mfg",
+      "status": "investigating",
+      "mops_code": "",
+      "disclosed_date": "2026-06-29",
+      "date_label": "",
+      "summary": "日本電產(Nidec)證實其台灣子公司建準電機工業(Nidec Chaun-Choung Technology Corporation)於6月22日遭遇重大勒索軟體攻擊，已緊急關閉受影響伺服器與網路以阻止擴散，並通報外部專業機構與主管機關展開調查；集團強調該子公司網路為獨立系統，Nidec本體及其他集團公司未受影響。勒索集團BlackField聲稱竊得2TB資料(含員工紀錄、財務、採購、法務、IT檔案)並索贖200萬美元。Nidec表示個資或機密資料是否外洩尚待鑑識結果，將依調查進度發布後續重訊。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"teiss\",\"url\":\"https://www.teiss.co.uk/news/blackfield-group-stole-2tb-of-data-from-nidec-corps-taiwanese-subsidiary-17751\"}]",
+      "created_at": "2026-12-24T07:15:54.752Z",
+      "updated_at": "2026-12-24T07:15:54.752Z",
+      "incident_date": "2026-06-22",
+      "sources": [
+        {
+          "label": "teiss",
+          "url": "https://www.teiss.co.uk/news/blackfield-group-stole-2tb-of-data-from-nidec-corps-taiwanese-subsidiary-17751"
+        }
+      ]
+    },
+    {
+      "id": 746,
+      "org": "炎洲",
+      "mono": "炎洲",
+      "sub_label": "",
+      "sector": "mfg",
+      "status": "confirmed",
+      "mops_code": "4306",
+      "disclosed_date": "2025-12-06",
+      "date_label": "",
+      "summary": "公司發布重訊說明已收到資訊系統遭受勒索病毒攻擊訊息，隨即檢視資安日誌並強化防護措施，系統已逐步恢復，評估對營運無重大影響。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MoneyDJ\",\"url\":\"https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=fe443881-d096-47c6-833e-19580d83487d&c=MB00\"},{\"label\":\"工商時報\",\"url\":\"https://wantrich.chinatimes.com/news/20251208900396-420101\"}]",
+      "created_at": "2026-12-24T07:23:49.106Z",
+      "updated_at": "2026-12-24T07:23:49.106Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=fe443881-d096-47c6-833e-19580d83487d&c=MB00"
+        },
+        {
+          "label": "工商時報",
+          "url": "https://wantrich.chinatimes.com/news/20251208900396-420101"
+        }
+      ]
+    },
+    {
+      "id": 747,
+      "org": "驊陞科技",
+      "mono": "驊陞",
+      "sub_label": "",
+      "sector": "tech",
+      "status": "investigating",
+      "mops_code": "6272",
+      "disclosed_date": "2026-02-02",
+      "date_label": "",
+      "summary": "公司發布重訊表示偵測到系統異常警示，已啟動資安應變機制，初步確認無資料遺失或外洩，對營運無重大財務影響。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MoneyDJ\",\"url\":\"https://www.moneydj.com/kmdj/news/newsviewer.aspx\"}]",
+      "created_at": "2026-12-24T07:23:49.106Z",
+      "updated_at": "2026-12-24T07:23:49.106Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx"
+        }
+      ]
+    },
+    {
+      "id": 748,
+      "org": "豐達科技",
+      "mono": "豐達科",
+      "sub_label": "",
+      "sector": "mfg",
+      "status": "confirmed",
+      "mops_code": "",
+      "disclosed_date": "2026-04-02",
+      "date_label": "",
+      "summary": "台灣航太緊固件製造商豐達科技（豐達科/NAFCO）公告部分資訊系統遭駭客網路攻擊，已立即啟動防禦機制並展開調查，評估未發生個資或機密文件外洩，對公司營運無重大影響；同期間勒索軟體集團WorldLeaks在其洩密網站聲稱已竊取該公司航太緊固件相關技術文件，惟公司公告未證實資料遭竊。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"豐達科技官網公告\",\"url\":\"https://www.nafco.com.tw/%E4%B8%BB%E6%97%A8-%E6%9C%AC%E5%85%AC%E5%8F%B8%E5%85%AC%E5%91%8A%E7%B6%B2%E8%B7%AF%E8%B3%87%E5%AE%89%E4%BA%8B%E4%BB%B6%E8%AA%AA%E6%98%8E/\"},{\"label\":\"鉅亨網\",\"url\":\"https://news.cnyes.com/news/id/6409710\"}]",
+      "created_at": "2026-12-24T07:23:49.106Z",
+      "updated_at": "2026-12-24T07:23:49.106Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "豐達科技官網公告",
+          "url": "https://www.nafco.com.tw/%E4%B8%BB%E6%97%A8-%E6%9C%AC%E5%85%AC%E5%8F%B8%E5%85%AC%E5%91%8A%E7%B6%B2%E8%B7%AF%E8%B3%87%E5%AE%89%E4%BA%8B%E4%BB%B6%E8%AA%AA%E6%98%8E/"
+        },
+        {
+          "label": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6409710"
+        }
+      ]
+    },
+    {
+      "id": 749,
+      "org": "希世比能源科技(統力/CSB)",
+      "mono": "統力",
+      "sub_label": "",
+      "sector": "mfg",
+      "status": "confirmed",
+      "mops_code": "",
+      "disclosed_date": "2026-05-13",
+      "date_label": "",
+      "summary": "台灣電池大廠「統力(CSB)」（希世比能源科技股份有限公司，日商Energywith集團旗下子公司）發布聲明，證實公司管理的部分資料已被公布於暗網，正與專業機構合作調查影響範圍；此前勒索軟體集團Lynx已聲稱入侵該公司並竊取資料。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"CSB公司聲明\",\"url\":\"https://csb-battery.com/news/notice-regarding-potential-information-leakage-initial-notification/\"},{\"label\":\"ScanNetSecurity\",\"url\":\"https://scan.netsecurity.ne.jp/article/2026/05/27/55357.html\"}]",
+      "created_at": "2026-12-24T07:23:49.106Z",
+      "updated_at": "2026-12-24T07:23:49.106Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "CSB公司聲明",
+          "url": "https://csb-battery.com/news/notice-regarding-potential-information-leakage-initial-notification/"
+        },
+        {
+          "label": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/05/27/55357.html"
+        }
+      ]
+    },
+    {
+      "id": 750,
+      "org": "帆宣實業",
+      "mono": "帆宣",
+      "sub_label": "",
+      "sector": "tech",
+      "status": "investigating",
+      "mops_code": "6196",
+      "disclosed_date": "2026-07-28",
+      "date_label": "",
+      "summary": "工商時報報導，帆宣為受 Fortinet FortiBleed 憑證外洩事件影響、網路存取權限遭駭客於暗網論壇兜售的約20家上市櫃公司之一，與緯創等公司同列其中。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"工商時報\",\"url\":\"https://www.ctee.com.tw/news/20260728700125-430502\"}]",
+      "created_at": "2026-12-24T07:23:49.106Z",
+      "updated_at": "2026-12-24T07:23:49.106Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "工商時報",
+          "url": "https://www.ctee.com.tw/news/20260728700125-430502"
+        }
+      ]
+    },
+    {
+      "id": 751,
+      "org": "台灣大塚製藥",
+      "mono": "大塚製藥",
+      "sub_label": "",
+      "sector": "med",
+      "status": "investigating",
+      "mops_code": "",
+      "disclosed_date": "2026-10-17",
+      "date_label": "",
+      "summary": "台灣大塚製藥於2026年10月15日發現疑似資料外洩情形，10月17日發布公告啟動資安應變程序，並通報主管機關、展開系統鑑識與復原作業。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"台灣大塚製藥官網公告\",\"url\":\"https://www.otsuka.com.tw/news/detail/163\"}]",
+      "created_at": "2026-12-24T07:27:29.892Z",
+      "updated_at": "2026-12-24T07:27:29.892Z",
+      "incident_date": "2026-10-15",
+      "sources": [
+        {
+          "label": "台灣大塚製藥官網公告",
+          "url": "https://www.otsuka.com.tw/news/detail/163"
         }
       ]
     }
