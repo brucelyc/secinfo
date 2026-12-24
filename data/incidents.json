@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-09T06:56:21.281Z",
-  "total": 240,
+  "exported_at": "2026-12-24T06:19:06.090Z",
+  "total": 270,
   "items": [
     {
       "id": 473,
@@ -20,6 +20,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=170313&SPOKE_DATE=20260102&COMPANY_ID=1909\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -45,6 +46,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/173247\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -70,6 +72,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=170444&SPOKE_DATE=20260110&COMPANY_ID=2832\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -95,6 +98,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/173279\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -120,6 +124,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=110256&SPOKE_DATE=20260112&COMPANY_ID=7840\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -145,6 +150,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=173219&SPOKE_DATE=20260114&COMPANY_ID=4707\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -170,6 +176,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=181312&SPOKE_DATE=20260118&COMPANY_ID=1339\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -195,6 +202,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=181920&SPOKE_DATE=20260119&COMPANY_ID=2393\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -220,6 +228,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/173574\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -245,6 +254,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=114551&SPOKE_DATE=20260122&COMPANY_ID=7711\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -270,6 +280,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=155443&SPOKE_DATE=20260126&COMPANY_ID=5511\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -295,6 +306,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=191143&SPOKE_DATE=20260127&COMPANY_ID=2745\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/173702\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -324,6 +336,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=140811&SPOKE_DATE=20260127&COMPANY_ID=3518\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -349,6 +362,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=173616&SPOKE_DATE=20260202&COMPANY_ID=6272\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -374,6 +388,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=163937&SPOKE_DATE=20260203&COMPANY_ID=3296\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -399,6 +414,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=172455&SPOKE_DATE=20260210&COMPANY_ID=2308\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -424,6 +440,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=205220&SPOKE_DATE=20260212&COMPANY_ID=7836\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=184904&SPOKE_DATE=20260401&COMPANY_ID=7836\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -453,6 +470,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=172423&SPOKE_DATE=20260219&COMPANY_ID=1752\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -478,6 +496,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/174003\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -503,6 +522,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/174032\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -528,6 +548,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=155605&SPOKE_DATE=20260303&COMPANY_ID=3437\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -553,6 +574,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=152532&SPOKE_DATE=20260306&COMPANY_ID=4131\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -578,6 +600,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/174265\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -603,6 +626,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=160218&SPOKE_DATE=20260315&COMPANY_ID=2442\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -628,6 +652,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=210316&SPOKE_DATE=20260323&COMPANY_ID=2908\"},{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -657,6 +682,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=174655&SPOKE_DATE=20260324&COMPANY_ID=3416\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -682,6 +708,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=211120&SPOKE_DATE=20260329&COMPANY_ID=6504\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -707,6 +734,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=164324&SPOKE_DATE=20260401&COMPANY_ID=2460\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -732,6 +760,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/174858\"},{\"label\":\"自由\",\"url\":\"https://ec.ltn.com.tw/article/breakingnews/5396616\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -761,6 +790,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -786,6 +816,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=172512&SPOKE_DATE=20260402&COMPANY_ID=8114\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -811,6 +842,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=64601&SPOKE_DATE=20260407&COMPANY_ID=4114\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -836,6 +868,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=200246&SPOKE_DATE=20260407&COMPANY_ID=3004\"},{\"label\":\"4/8 更正\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=92327&SPOKE_DATE=20260408&COMPANY_ID=3004\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -865,6 +898,7 @@
       "sources_json": "[{\"label\":\"4/10\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=162739&SPOKE_DATE=20260410&COMPANY_ID=3131\"},{\"label\":\"5/21 補充\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=162917&SPOKE_DATE=20260521&COMPANY_ID=3131\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "4/10",
@@ -894,6 +928,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=172740&SPOKE_DATE=20260412&COMPANY_ID=7853\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -919,6 +954,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=205505&SPOKE_DATE=20260412&COMPANY_ID=7797\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -944,6 +980,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=193439&SPOKE_DATE=20260413&COMPANY_ID=3483\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -969,6 +1006,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -994,6 +1032,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/175216\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=174512&SPOKE_DATE=20260418&COMPANY_ID=2619\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -1023,6 +1062,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=162156&SPOKE_DATE=20260420&COMPANY_ID=3501\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -1048,6 +1088,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -1073,6 +1114,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=205218&SPOKE_DATE=20260426&COMPANY_ID=6892\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -1098,6 +1140,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -1123,6 +1166,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=213035&SPOKE_DATE=20260429&COMPANY_ID=7750\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -1148,6 +1192,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -1173,6 +1218,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=160241&SPOKE_DATE=20260507&COMPANY_ID=3617\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -1198,6 +1244,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=161014&SPOKE_DATE=20260511&COMPANY_ID=2030\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -1223,6 +1270,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=200141&SPOKE_DATE=20260511&COMPANY_ID=6865\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -1248,6 +1296,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=223112&SPOKE_DATE=20260512&COMPANY_ID=2317\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -1273,6 +1322,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/176271\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -1298,6 +1348,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=174231&SPOKE_DATE=20260515&COMPANY_ID=3705\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=173413&SPOKE_DATE=20260515&COMPANY_ID=1716\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -1327,6 +1378,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=172008&SPOKE_DATE=20260520&COMPANY_ID=6606\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -1352,6 +1404,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=182848&SPOKE_DATE=20260526&COMPANY_ID=5287\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -1377,6 +1430,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/176142\"},{\"label\":\"週報\",\"url\":\"https://www.ithome.com.tw/news/176215\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -1406,6 +1460,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/176129\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -1431,6 +1486,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -1456,6 +1512,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=74120&SPOKE_DATE=20260602&COMPANY_ID=6192\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -1481,6 +1538,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -1506,6 +1564,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=162813&SPOKE_DATE=20260616&COMPANY_ID=6128\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -1531,6 +1590,7 @@
       "sources_json": "[{\"label\":\"民報\",\"url\":\"https://www.peoplenews.tw/articles/economic-news/39326\"},{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "民報",
@@ -1560,6 +1620,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -1585,6 +1646,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -1610,6 +1672,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=180740&SPOKE_DATE=20260622&COMPANY_ID=6425\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -1635,6 +1698,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=181259&SPOKE_DATE=20260622&COMPANY_ID=6146\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -1660,6 +1724,7 @@
       "sources_json": "[{\"label\":\"6/22\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=191133&SPOKE_DATE=20260622&COMPANY_ID=6230\"},{\"label\":\"8/4 後續\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=180856&SPOKE_DATE=20260804&COMPANY_ID=6230\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "6/22",
@@ -1689,6 +1754,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -1714,6 +1780,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=193722&SPOKE_DATE=20260701&COMPANY_ID=6902\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -1739,6 +1806,7 @@
       "sources_json": "[{\"label\":\"網家重訊\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=113318&SPOKE_DATE=20260701&COMPANY_ID=8044\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/177544\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "網家重訊",
@@ -1768,6 +1836,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -1793,6 +1862,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -1818,6 +1888,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=161406&SPOKE_DATE=20260702&COMPANY_ID=3346\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -1843,6 +1914,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%E8%BF%91%E6%9C%9F%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%E9%81%AD%E9%A7%AD%E6%83%85%E8%B3%87%E5%88%97%E8%A1%A8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -1868,6 +1940,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=181457&SPOKE_DATE=20260707&COMPANY_ID=4121\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -1893,6 +1966,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -1918,6 +1992,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=173230&SPOKE_DATE=20260717&COMPANY_ID=6156\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -1943,6 +2018,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -1968,6 +2044,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -1993,6 +2070,7 @@
       "sources_json": "[{\"label\":\"7/20\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=200054&SPOKE_DATE=20260720&COMPANY_ID=6283\"},{\"label\":\"7/21 更正\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=172934&SPOKE_DATE=20260721&COMPANY_ID=6283\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "7/20",
@@ -2022,6 +2100,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=173108&SPOKE_DATE=20260723&COMPANY_ID=2249\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2047,6 +2126,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=180253&SPOKE_DATE=20260727&COMPANY_ID=6968\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2072,6 +2152,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=190810&SPOKE_DATE=20260728&COMPANY_ID=2049\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2097,6 +2178,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%E8%BF%91%E6%9C%9F%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%E9%81%AD%E9%A7%AD%E6%83%85%E8%B3%87%E5%88%97%E8%A1%A8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -2122,6 +2204,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=113212&SPOKE_DATE=20260803&COMPANY_ID=4903\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2147,6 +2230,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=224225&SPOKE_DATE=20260803&COMPANY_ID=6446\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2172,6 +2256,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%E8%BF%91%E6%9C%9F%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%E9%81%AD%E9%A7%AD%E6%83%85%E8%B3%87%E5%88%97%E8%A1%A8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -2197,6 +2282,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=165133&SPOKE_DATE=20260805&COMPANY_ID=3543\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2222,6 +2308,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=171441&SPOKE_DATE=20260807&COMPANY_ID=6576\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2247,6 +2334,7 @@
       "sources_json": "[{\"label\":\"8/10\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=192603&SPOKE_DATE=20260810&COMPANY_ID=4173\"},{\"label\":\"8/11\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=200414&SPOKE_DATE=20260811&COMPANY_ID=4173\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "8/10",
@@ -2276,6 +2364,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=153804&SPOKE_DATE=20260811&COMPANY_ID=6534\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2301,6 +2390,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%E8%BF%91%E6%9C%9F%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%E9%81%AD%E9%A7%AD%E6%83%85%E8%B3%87%E5%88%97%E8%A1%A8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -2326,6 +2416,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/178104\"},{\"label\":\"TechBang\",\"url\":\"https://www.techbang.com/posts/132354-ai-agent-autonomous-attack-taiwan-gov\"},{\"label\":\"三立\",\"url\":\"https://www.setn.com/news/1889312\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:26:37.166Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -2359,6 +2450,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=192450&SPOKE_DATE=20260819&COMPANY_ID=3363\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2384,6 +2476,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=180538&SPOKE_DATE=20260820&COMPANY_ID=5287\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2409,6 +2502,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -2434,6 +2528,7 @@
       "sources_json": "[{\"label\":\"官方公告\",\"url\":\"https://zeabur.com/zh-TW/blogs/august-2026-security-incident\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "官方公告",
@@ -2459,6 +2554,7 @@
       "sources_json": "[{\"label\":\"SOCRadar\",\"url\":\"https://socradar.io/data-breach/probe-test-system-thegentlemen-2026/\"},{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "SOCRadar",
@@ -2488,6 +2584,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=184945&SPOKE_DATE=20260831&COMPANY_ID=3297\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2513,6 +2610,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=200937&SPOKE_DATE=20260901&COMPANY_ID=7898\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2538,6 +2636,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=185302&SPOKE_DATE=20260902&COMPANY_ID=7828\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2563,6 +2662,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=173603&SPOKE_DATE=20260907&COMPANY_ID=6136\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2588,6 +2688,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=224533&SPOKE_DATE=20260909&COMPANY_ID=2640\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=220057&SPOKE_DATE=20261118&COMPANY_ID=2640\"},{\"label\":\"富聯網\",\"url\":\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZmdWZlJzX1hDRUxCdjduRHl3UGFIX29uT29JTkJtWjhsRlZIU1Ntc2NHdzRmWDNuWVdsdWV6YWJjM2lPUHNZR0xEaXFqZ3BrcTR0MGIxQmtqTDB4c2NoN09WczFyTUNkM0tGdWxpNGcxMFBxWG41OGxlQjZINjBCNGU4R2xsa3dC?oc=5\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180662\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2625,6 +2726,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=140332&SPOKE_DATE=20260911&COMPANY_ID=6523\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2650,6 +2752,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%E8%BF%91%E6%9C%9F%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%E9%81%AD%E9%A7%AD%E6%83%85%E8%B3%87%E5%88%97%E8%A1%A8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -2675,6 +2778,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=152441&SPOKE_DATE=20260914&COMPANY_ID=7744\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2700,6 +2804,7 @@
       "sources_json": "[{\"label\":\"數位時代\",\"url\":\"https://www.bnext.com.tw/article/92305/ikea-laurel-june1st-airspace-subscription-scam-data-leak\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "數位時代",
@@ -2725,6 +2830,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=212632&SPOKE_DATE=20260915&COMPANY_ID=2618\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2750,6 +2856,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=212858&SPOKE_DATE=20260915&COMPANY_ID=2645\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2775,6 +2882,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=173342&SPOKE_DATE=20260918&COMPANY_ID=2332\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2800,6 +2908,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=133242&SPOKE_DATE=20260919&COMPANY_ID=6968\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2825,6 +2934,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=120924&SPOKE_DATE=20260920&COMPANY_ID=7933\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2850,6 +2960,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=175401&SPOKE_DATE=20260923&COMPANY_ID=8462\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2875,6 +2986,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/179287\"},{\"label\":\"三立\",\"url\":\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE05TXJhNFJwcTdKY0NPVEdqa0gzRmJWaU16Unpxb0V0QWRDWXdxcjJWUlVxRDJUYmdkLVY2Zko2d2tUbFI1Y3JtUg?oc=5\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -2904,6 +3016,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=205303&SPOKE_DATE=20260929&COMPANY_ID=3293\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/179504\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=192004&SPOKE_DATE=20261007&COMPANY_ID=3293\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2937,6 +3050,7 @@
       "sources_json": "[{\"label\":\"CTIWatch\",\"url\":\"https://ctiwatch.com/victims/drinks-wines-spirits-893ee8d9\"},{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "CTIWatch",
@@ -2966,6 +3080,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=172510&SPOKE_DATE=20260929&COMPANY_ID=2450\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -2991,6 +3106,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=174120&SPOKE_DATE=20261001&COMPANY_ID=1259\"},{\"label\":\"Facebook\",\"url\":\"https://news.google.com/rss/articles/CBMixgZBVV95cUxOc3VSUktDY0NiSTNQMlNZZ2hqNDV0TllNS2FjVHpMdWo2NFZWeGxaQjRqaEhaVFN1N1J1MzktN3pNVW1fX1JYX0lqalQzN0p3VlBsT0pGUmNlTmo2dkJERGltZGxaUXlBNVYwalhFeWZHQUE3RUZsWnhsY2VwOVduTlZtbXJWa3I4TVJCUHFWNzNKbmdMRWNCaUNEemFWS0RWMUNZd29raHJNRjYteDNqNHlaUHBtS0tucDk2cWlwV0FGWWNQcDcxSlE4a2lXeHRod25ta2VjYWRtdXRnbzBzQnFNeXJIUFRvUmhOcWVFbVJCMGFDY1pTNkdFaGREbnVyQmtwUWhZanZDYVR3ZlEwTjRiOWp0R0k5WmhXdG1xY0FXY2pSb3lNTFBXcWJlWi1PS3Bvc0pPY2JnaVM0Z1U3Sjd4YVF4Q19ob3lMQ3NybzBxaGJVSE1BTnVJbUNibkpLOUgtQlJLSThwMUpBTHVhdE1sVGFPUFNuWE5ZRmZsWkNRMTVFa1NobVVGaVE5YUx1WHZNNGZjZEdWRmFpT3F6V0tsY3VIWk45dnhuYUo2RjVnYzdCX2MtZjVybmNSeklaaFlHYkdJZUZBb0pIbmxYVzBXbEhSbm55bnVPMVY4cFdmbGFjNHkyQ1huV1NVYWdmaktMU0xfeFVVS0I1VmxUeHhYVnQwaEtCMVNkSWFNNl9wLVJ4elFnV2VWWkx2cGxGOVdCaC1FdHNwaEZYQV9KQXE2MkRYWVc5N3JEN0huNFBQMEdzZ0Z2RGhaZVMtb2c1MTg1R0x0OWxwLWg3R3N0UW1sRm91bDB3ZzdMd3hlUWRuVjdpcTZXT2daSzJDelZXc0NvdnV2NEJ6bHhvYU5NbDk5RlZrLWgydmlKWTk3YVVabXdZbVVEb0dSRlJENmotT2wyZTEzQ0ZsbHVSdTFiTEh3d0NVVktQaGV5dEljWmRUbHo2cGVsWG1xR291by1jZU5ldVVaVXlVRGNBUG1TbFBhNVBZOE9KWFFvbUlWLWlHd2pBNEZpSkh5OEZ6anZnVWtnRGRsb1U5SVlqaW15UmhUQ3BBMll1OEhtSUNFRzc3S2l2c2owTzVxZk50aDFfVWlrVm9B?oc=5\"},{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7238/9789131\"},{\"label\":\"經濟日報\",\"url\":\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBlRmFuUWtUTG1GRnZheDBsZXdPeUVGeVdBdmVhUU5oXzNRLWw0T3oyM3RUZ2hqVWRUNl9VYUpJVG5heVdjcHF2UmlXUGNWM3lHTklpbHRZSGNBLTJyNTZ5RmZVYTRjQkRzMTJ4cWRDRWdRTExiSGc?oc=5\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:26:37.173Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3028,6 +3144,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=170134&SPOKE_DATE=20261006&COMPANY_ID=3130\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3053,6 +3170,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/179528\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=234736&SPOKE_DATE=20261007&COMPANY_ID=4175\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -3082,6 +3200,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=181035&SPOKE_DATE=20261007&COMPANY_ID=6128\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3107,6 +3226,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=111647&SPOKE_DATE=20261009&COMPANY_ID=4953\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3125,13 +3245,14 @@
       "disclosed_date": "2026-10-16",
       "date_label": "",
       "summary": "約 10/3 起訂單資料庫遭攻擊；最多 1,329 個品牌、約 480 萬人可能受影響",
-      "note": "含全家行動購、台灣無印良品、康是美等，另含寶雅、adidas等；11/9數發部掌握5家電商受害；11/10研判為中國AI攻擊；11/11駭客兜售4電商790萬筆訂單",
+      "note": "12/22 媒體報導公司耗時11天才找到攻擊破口，起因被稱為低級錯誤，目前正推動資安改善措施。",
       "affected_count": 4800000,
       "chain_from": "",
       "tile_font_size": "15px",
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=63009&SPOKE_DATE=20261016&COMPANY_ID=6741\"},{\"label\":\"官方說明\",\"url\":\"https://91app.com/91app-202610-security-incident/\"},{\"label\":\"太報\",\"url\":\"https://www.taisounds.com/news/content/76/296825\"},{\"label\":\"台灣大紀元\",\"url\":\"https://www.epochtimes.com/b5/26/11/1/n14880867.htm\"},{\"label\":\"科技新報\",\"url\":\"https://infosecu.technews.tw/2026/10/29/91app-security-incident-20261029/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:26:37.185Z",
+      "updated_at": "2026-12-24T06:01:12.482Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3173,6 +3294,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=205305&SPOKE_DATE=20261017&COMPANY_ID=7722\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3198,6 +3320,7 @@
       "sources_json": "[{\"label\":\"官方公告\",\"url\":\"https://zeabur.com/zh-TW/blogs/october-2026-security-incident\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "官方公告",
@@ -3223,6 +3346,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=135759&SPOKE_DATE=20261019&COMPANY_ID=2916\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3248,6 +3372,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/179898\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=145724&SPOKE_DATE=20261021&COMPANY_ID=2723\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -3277,6 +3402,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=90422&SPOKE_DATE=20261021&COMPANY_ID=6242\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3302,6 +3428,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=143208&SPOKE_DATE=20261022&COMPANY_ID=6496\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3327,6 +3454,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/179909\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=182706&SPOKE_DATE=20261022&COMPANY_ID=2940\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -3356,6 +3484,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/179901\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=150722&SPOKE_DATE=20261022&COMPANY_ID=7516\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -3385,6 +3514,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=161221&SPOKE_DATE=20261023&COMPANY_ID=8462\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3410,6 +3540,7 @@
       "sources_json": "[{\"label\":\"官方公告\",\"url\":\"https://www.bookwalker.com.tw/announce/427\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "官方公告",
@@ -3435,6 +3566,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=101200&SPOKE_DATE=20261027&COMPANY_ID=2906\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3460,6 +3592,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=173818&SPOKE_DATE=20261027&COMPANY_ID=4127\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3485,6 +3618,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=194203&SPOKE_DATE=20261027&COMPANY_ID=2942\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3510,6 +3644,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180209\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -3535,6 +3670,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=145846&SPOKE_DATE=20261028&COMPANY_ID=4554\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3560,6 +3696,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=191307&SPOKE_DATE=20261029&COMPANY_ID=5903\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3585,6 +3722,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=203228&SPOKE_DATE=20261029&COMPANY_ID=6811\"},{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7240/9845591\"},{\"label\":\"報新聞 Meg…\",\"url\":\"https://news.google.com/rss/articles/CBMi4AJBVV95cUxPUmZvdWVXVG1KQmxhSG1mZ3kyVjVtTE9HbFhnOWZXdnZHNnVTLXhSVmM2R1FRaHlTZHRRMlZLOHZoemhGMUpfa0dySTFxVnk3SWNKSFdzQ0RpanZrSGRQY0pZeVZUWERFRUd5RTlUcnJJRk04V1J6N19jU3dQOG4xY2xKVEJXaTdKQTZnSHUwM05TLUw2UEdIYzA3eFpBV1NrLUFqM3RCenBsVTc0YVN2Sm5kbmQ5WnhaQnYxSjVlLV9TVllkVFc4dGFBcmVxd25YNTVkVW9pX3l6aHY5Zlo4bERKZ1huOHM5UVM3U1E0dXpON3pJRjByTWxjeU4zNUUxQjh5eGl2c0VJeG00bkhVN01vbEdhU1ZuUy02anBnQXo5UHpLeGlGUWNFYU9iWXJ3MXhJcl9hQy1pVFpiYkJwUUVKVjJXaDI2RlJWVUhwY3lkU0lmVDFSYUJIUDlvSHVU?oc=5\"},{\"label\":\"行銷人\",\"url\":\"https://news.google.com/rss/articles/CBMi4AJBVV95cUxNTEZlT1FjSDMxTk1sRzFLSmF3c3gyMGstbTBLRlg0TGNJakFjUWVOVC1Yb25lMUI5T3FaaDlOM1ZENXl3UjczaGRMTlVIY2d5MmFHVmlBWHFjT2xneGZmVkVUcHNvTVRMM3dhYW1WWDZrSFdya1BjTF92SnUxeWJMMnJESkdLY1VWUHh1UTRoT0JSUDFOUENwR1NnNW9TQlVJaXdQVWpPbTN4djlDZzNvaDZfTVU3UV84eFZ1M0VKeXhKMXFDTEt6M1VfOWd2alBWVU5uamhsTkZ1X051c19pUjN5cXpiTUhtaVVLSHRlNkRTVUx0T01kZjVMbjN1Q004SUQ0eTQ4V3NhNkZHclZiZmI3bnFxS1VuRXV0VXFqUk1WREdWcENBQWlyWFcwZUlMS085MDgxTUs0bnA2RHBnczJyREJTMzQtbG9FQ281dXFKVHdnR2xnSlAySGxwZlBm?oc=5\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:26:37.189Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3622,6 +3760,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=175230&SPOKE_DATE=20261030&COMPANY_ID=9919\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3647,6 +3786,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=180611&SPOKE_DATE=20261030&COMPANY_ID=6464\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3672,6 +3812,7 @@
       "sources_json": "[{\"label\":\"鏡報\",\"url\":\"https://www.mirrordaily.news/story/95608\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "鏡報",
@@ -3697,6 +3838,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180213\"},{\"label\":\"LIFE 生活網\",\"url\":\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbld6VVByaFIybDYzYzRURGhhakVVVmdSdmNBTW1uM2xZZTdDdlFwR3Vaa0tSZjZfZWNJQ3AyOVpFWjlBX1Q5UkppNXBaaV9LT01VTFVReVFjNG5rSXJDbXJpMm1TdTMtVUwzS3NlNHRUa3VmRDJuY3hnQjFqQl82WVM5eEZPcV8tZmVuQ1loWWs3dVZFT0RNblFMNEVNQmdEQ2o5M3pwOXJwS1hFZDBEa2pubGItRWEwZGIxeGJtV1BHZGhXUGNTc2E2SDlNY3Fud1JaWnJvdEZnZUtTMGx2Rnd3UkpTcjFjTHZyb3ZBRDF5WnlS?oc=5\"},{\"label\":\"maygodd…\",\"url\":\"https://news.google.com/rss/articles/CBMihgJBVV95cUxQenVvYVlDS3AyU3YxQTNvWXdqdDNsQzNmNmJrcGkyV1VOUktyX2plcC15VDdPWGNodlJ1c1R1N0ZiWmJVelhQS0YxZHVtV3lPbG9EMzNyOWJ0QmJBNGR6YTQ1OHp3dEJrSXFFM190ZDNwdTFIakFUQVFMNlphX1ZzSzUyNUYwSzY1WkFUQXhKdlk1Nm45R1gwcW43WnhrM1VWMk5NY2NWV0czclVqUjR3VlBCdUh2Q2hMa0FaWEMtWmVraGFGRzA5SVNYWk85VWliQkhlOEJmS0k5aWxuRGoxT0pCcTVhMGpQa2pTaF9qVXJCaHNjYVVuVWtwd3RQMlI4VXNSR1p3?oc=5\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -3730,6 +3872,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=190131&SPOKE_DATE=20261030&COMPANY_ID=6856\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3755,6 +3898,7 @@
       "sources_json": "[{\"label\":\"PChome 股市\",\"url\":\"https://stock.pchome.com.tw/m/news/cat1/20261102/9700007904202611021.html\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=171453&SPOKE_DATE=20261102&COMPANY_ID=7904\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "PChome 股市",
@@ -3784,6 +3928,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180209\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -3809,6 +3954,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180209\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -3834,6 +3980,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=184041&SPOKE_DATE=20261103&COMPANY_ID=1732\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3859,6 +4006,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=4&SPOKE_TIME=215832&SPOKE_DATE=20261103&COMPANY_ID=4128\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3884,6 +4032,7 @@
       "sources_json": "[{\"label\":\"銀行公告\",\"url\":\"https://bank.sinopac.com/sinopacBT/about/news-center/news/content/20261104.html\"},{\"label\":\"台灣大紀元\",\"url\":\"https://www.epochtimes.com/b5/26/11/11/n14887150.htm\"},{\"label\":\"自由\",\"url\":\"https://ec.ltn.com.tw/article/breakingnews/5629505\"},{\"label\":\"Yahoo\",\"url\":\"https://tw.news.yahoo.com/%E6%B0%B8%E8%B1%90%E9%8A%80%E8%A1%8C%E5%B8%B3%E6%88%B6%E9%81%AD%E7%9B%9C%E8%BD%89%E5%8E%9F%E5%9B%A0-%E4%BE%9B%E6%87%89%E5%95%86%E5%AE%89%E5%85%A8%E8%A8%AD%E5%AE%9A%E9%81%AD-%E9%A7%AD%E5%AE%A2-%E5%88%A9%E7%94%A8-100817911.html\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:26:37.197Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "銀行公告",
@@ -3921,6 +4070,7 @@
       "sources_json": "[{\"label\":\"官方公告\",\"url\":\"https://eshop.grapeking.com.tw/blogs/bulletin/114053-20261104\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=154058&SPOKE_DATE=20261104&COMPANY_ID=1707\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "官方公告",
@@ -3950,6 +4100,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=202641&SPOKE_DATE=20261104&COMPANY_ID=2727\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -3975,6 +4126,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=152650&SPOKE_DATE=20261105&COMPANY_ID=6886\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4000,6 +4152,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=180013&SPOKE_DATE=20261105&COMPANY_ID=7889\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4025,6 +4178,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=211612&SPOKE_DATE=20261105&COMPANY_ID=7551\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4050,6 +4204,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=5&SPOKE_TIME=144155&SPOKE_DATE=20261106&COMPANY_ID=1233\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4075,6 +4230,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=165154&SPOKE_DATE=20261106&COMPANY_ID=1737\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4100,6 +4256,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=165210&SPOKE_DATE=20261106&COMPANY_ID=3374\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4125,6 +4282,7 @@
       "sources_json": "[{\"label\":\"倚天酷碁\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=170503&SPOKE_DATE=20261106&COMPANY_ID=2432\"},{\"label\":\"宏碁智新\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=170900&SPOKE_DATE=20261106&COMPANY_ID=7794\"},{\"label\":\"宏碁智醫\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=170038&SPOKE_DATE=20261109&COMPANY_ID=6857\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=170030&SPOKE_DATE=20261106&COMPANY_ID=6857\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=4&SPOKE_TIME=170542&SPOKE_DATE=20261106&COMPANY_ID=2432\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=6&SPOKE_TIME=235335&SPOKE_DATE=20261106&COMPANY_ID=2432\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "倚天酷碁",
@@ -4170,6 +4328,7 @@
       "sources_json": "[{\"label\":\"11/6\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=183103&SPOKE_DATE=20261106&COMPANY_ID=6776\"},{\"label\":\"11/9 補充\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=152538&SPOKE_DATE=20261109&COMPANY_ID=6776\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "11/6",
@@ -4199,6 +4358,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=155353&SPOKE_DATE=20261108&COMPANY_ID=6844\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4224,6 +4384,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=162451&SPOKE_DATE=20261109&COMPANY_ID=5434\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=182129&SPOKE_DATE=20261119&COMPANY_ID=5434\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180703\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4257,6 +4418,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=184157&SPOKE_DATE=20261109&COMPANY_ID=4138\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4282,6 +4444,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=190919&SPOKE_DATE=20261109&COMPANY_ID=1731\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4307,6 +4470,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=194807&SPOKE_DATE=20261109&COMPANY_ID=9911\"},{\"label\":\"中時\",\"url\":\"https://www.chinatimes.com/realtimenews/20261109004343-260410\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:26:37.200Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4336,6 +4500,7 @@
       "sources_json": "[{\"label\":\"公視\",\"url\":\"https://news.pts.org.tw/article/834983\"},{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7266/9867436\"},{\"label\":\"台視\",\"url\":\"https://news.ttv.com.tw/news/11511090036700M\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:26:37.202Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "公視",
@@ -4369,6 +4534,7 @@
       "sources_json": "[{\"label\":\"ETtoday\",\"url\":\"https://finance.ettoday.net/news/3269236\"},{\"label\":\"經濟日報\",\"url\":\"https://money.udn.com/money/story/5612/9866787\"},{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7252/9866787\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:26:37.210Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ETtoday",
@@ -4402,6 +4568,7 @@
       "sources_json": "[{\"label\":\"東森\",\"url\":\"https://news.ebc.net.tw/news/society/579816\"},{\"label\":\"鏡週刊\",\"url\":\"https://www.mirrormedia.mg/story/20261110edi020\"},{\"label\":\"Newtalk\",\"url\":\"https://newtalk.tw/news/view/2026-11-10/1070287\"},{\"label\":\"鏡新聞\",\"url\":\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBldE1LVDE4Qi1xdTRiZjdPd0hOZk5POXdERHhtUzVLcTdCUF9CTHBfRkxjeXYtaE5VekpVZlAwYU1ENlQ0VHl1RFdmeVlSOUxIQlpiVmVYQ2hFeGpIb3fSAV5BVV95cUxQZXRNS1QxOEItcXU0YmY3T3dITmZOTzl3RER4bVM1S3E3QlBfQkxwX0ZMY3l2LWhOVXpKVWZQMGFNRDZUNFR5dURXZnlZUjlMSEJaYlZlWENoRXhqSG93?oc=5\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:26:37.220Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "東森",
@@ -4439,6 +4606,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180384\"},{\"label\":\"LINE TODAY\",\"url\":\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE80Mk9rWHlVZU5WLVk1SzdkUUdKdlUzNEVQcHRVOTlSbmE0MmdpLTY1TVIwbUVYNUpJakNrZ3g3V1YtVXUyS2Jqa19tMVN6NDA2eHRrTlZB?oc=5\"},{\"label\":\"國際特赦\",\"url\":\"https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0REhZRDlrRHRyS0dMRXZiMVNnR1RhMlpIQjZUUVpZdHFudVdBbGRqWkJiRE9MZXc1S2ZNUk53TF9kOHlmNUgzLQ?oc=5\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180438\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -4476,6 +4644,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=171231&SPOKE_DATE=20261110&COMPANY_ID=1234\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180420\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4505,6 +4674,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=180251&SPOKE_DATE=20261110&COMPANY_ID=8921\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4530,6 +4700,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=191654&SPOKE_DATE=20261110&COMPANY_ID=1268\"},{\"label\":\"FTNN\",\"url\":\"https://www.ftnn.com.tw/news/594661\"},{\"label\":\"ETtoday\",\"url\":\"https://www.ettoday.net/news/20261110/3269892.htm\"},{\"label\":\"壹蘋\",\"url\":\"https://news.nextapple.com/life/20261111/ABDAA5C5B43FC8053D871906A00A1B74\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:26:37.228Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4567,6 +4738,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=174606&SPOKE_DATE=20261111&COMPANY_ID=7713\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180476\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4596,6 +4768,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=183708&SPOKE_DATE=20261111&COMPANY_ID=3194\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4621,6 +4794,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=195608&SPOKE_DATE=20261111&COMPANY_ID=5348\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180478\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4650,6 +4824,7 @@
       "sources_json": "[{\"label\":\"Newtalk\",\"url\":\"https://newtalk.tw/news/view/2026-11-11/1070464\"},{\"label\":\"自由\",\"url\":\"https://news.ltn.com.tw/news/society/breakingnews/5636370\"},{\"label\":\"自由\",\"url\":\"https://news.ltn.com.tw/news/NewTaipei/breakingnews/5636594\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180463\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:15:31.120Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "Newtalk",
@@ -4687,6 +4862,7 @@
       "sources_json": "[{\"label\":\"台視\",\"url\":\"https://news.ttv.com.tw/news/11511110037800N\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180435\"},{\"label\":\"華視\",\"url\":\"https://news.cts.com.tw/cts/international/202611/202611123100143.html\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:15:36.676Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "台視",
@@ -4720,6 +4896,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180574\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -4745,6 +4922,7 @@
       "sources_json": "[{\"label\":\"LINE TODAY\",\"url\":\"https://today.line.me/tw/v3/article/3N1099o\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180450\"},{\"label\":\"Yahoo股市\",\"url\":\"https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%8F%B0%E7%A9%8D%E5%85%AC%E5%8F%B8%E9%87%9D%E5%B0%8D%E5%93%A1%E5%B7%A5%E5%80%8B%E8%B3%87%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E5%AD%98%E5%8F%96%E4%BA%8B%E4%BB%B6%E8%AA%AA%E6%98%8E-131403473.html\"},{\"label\":\"ETtoday\",\"url\":\"https://finance.ettoday.net/news/3270889\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=210111&SPOKE_DATE=20261112&COMPANY_ID=2330\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:17:25.177Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "LINE TODAY",
@@ -4786,6 +4964,7 @@
       "sources_json": "[{\"label\":\"華視\",\"url\":\"https://news.cts.com.tw/cts/life/202611/202611123100108.html\"},{\"label\":\"udn\",\"url\":\"https://udn.com/news/story/7314/9875636\"},{\"label\":\"東森\",\"url\":\"https://news.ebc.net.tw/news/living/580274\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180446\"},{\"label\":\"民報\",\"url\":\"https://www.peoplenews.tw/articles/hot-news/67082\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:19:52.208Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "華視",
@@ -4827,6 +5006,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=155531&SPOKE_DATE=20261112&COMPANY_ID=2207\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180482\"},{\"label\":\"聚財網\",\"url\":\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE85dWtGalpubW9WVExLMFMtWHVRUGNMaEEwSGViRmtkTmZpUkxzWTJDZlNBTkk1SDI0eENRZnRTTllxRjZxNGQ5d1NueFQ?oc=5\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4860,6 +5040,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=181955&SPOKE_DATE=20261112&COMPANY_ID=2607\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180484\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=194749&SPOKE_DATE=20261113&COMPANY_ID=2607\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180512\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4897,6 +5078,7 @@
       "sources_json": "[{\"label\":\"星島頭條\",\"url\":\"https://www.stheadline.com/realtime-finance/3636368/%E5%B4%87%E5%85%89%E7%99%BE%E8%B2%A8%E6%9C%83%E5%93%A1%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E6%B6%89%E5%A7%93%E5%90%8D%E5%8F%8A%E8%81%AF%E7%B5%A1%E9%9B%BB%E8%A9%B1%E7%AD%89-%E5%B7%B2%E5%B1%95%E9%96%8B%E5%85%A8%E9%9D%A2%E8%AA%BF%E6%9F%A5%E5%8F%8A%E9%80%9A%E5%A0%B1\"},{\"label\":\"dotdotn…\",\"url\":\"https://www.dotdotnews.com/a/202611/12/AP6af57d2ae4b091a65a2f69bb.html\"},{\"label\":\"i-CABLE\",\"url\":\"https://www.i-cable.com/%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A/523151/%E5%B4%87%E5%85%89%E7%99%BE%E8%B2%A882%E8%90%AC%E6%9C%83%E5%93%A1%E8%B3%87%E6%96%99%E6%88%96%E5%A4%96%E6%B4%A9-%E6%B6%89%E5%A7%93%E5%90%8D-%E9%9B%BB%E8%A9%B1%E5%8F%8A%E7%A9%8D%E5%88%86\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:21:54.702Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "星島頭條",
@@ -4930,6 +5112,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=182731&SPOKE_DATE=20261112&COMPANY_ID=3702\"},{\"label\":\"自由\",\"url\":\"https://ec.ltn.com.tw/article/breakingnews/5638876\"},{\"label\":\"自由\",\"url\":\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBenZka0RFdUxTU2VnM1FaMWpid1BmSzhtMERON0JCZTFhMTZKWWhsZ0owV0dtT1pmeUhaaEczUVFrdjBpWjBWVmlKTGpuS1ROZ3czbGpuaDM?oc=5\"},{\"label\":\"富聯網\",\"url\":\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeUhYMjJvcDdSdVptWlNpQjBpVTNoZmlhaWk3ZWMwM0tvUDB4ejVWNGdCVTVjMHQxMTF1VW5Lenk2ajZyVXh4WU5UQndTUjc2aDk3cmlWMVViZUotLUR0QWpEVW14a3Y1M3gtLWVqYnNCZnZScHNRLUNZUlhwd3dqdl82VDBabG5Y?oc=5\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:28:17.602Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4967,6 +5150,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=13&SPOKE_TIME=185402&SPOKE_DATE=20261112&COMPANY_ID=5321\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180488\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -4996,6 +5180,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=204257&SPOKE_DATE=20261112&COMPANY_ID=2215\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -5021,6 +5206,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180499\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -5046,6 +5232,7 @@
       "sources_json": "[{\"label\":\"Life 生活網\",\"url\":\"https://news.ltn.com.tw/news/life/breakingnews/5639805\"},{\"label\":\"中央社\",\"url\":\"https://www.cna.com.tw/news/aloc/202611130268.aspx\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:35:53.118Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "Life 生活網",
@@ -5075,6 +5262,7 @@
       "sources_json": "[{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7321/9881138\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180536\"},{\"label\":\"鏡新聞\",\"url\":\"https://www.mnews.tw/story/20261116sot1310001\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:35:53.118Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "聯合",
@@ -5108,6 +5296,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=4&SPOKE_TIME=153331&SPOKE_DATE=20261116&COMPANY_ID=2939\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180550\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -5137,6 +5326,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=221246&SPOKE_DATE=20261116&COMPANY_ID=6272\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180554\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -5166,6 +5356,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180588\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180612\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -5195,6 +5386,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180552\"},{\"label\":\"ETtoday…\",\"url\":\"https://travel.ettoday.net/article/3274085.htm\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:35:53.118Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -5224,6 +5416,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=135329&SPOKE_DATE=20261117&COMPANY_ID=7821\"},{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7241/9884723\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180618\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:35:53.118Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -5257,6 +5450,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=174853&SPOKE_DATE=20261117&COMPANY_ID=1716\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=180006&SPOKE_DATE=20261117&COMPANY_ID=3705\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180619\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -5290,6 +5484,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=185956&SPOKE_DATE=20261117&COMPANY_ID=2371\"},{\"label\":\"Gene\",\"url\":\"https://geneonline.news/%E5%A4%A7%E5%90%8C-2371-%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E5%A4%A7%E5%90%8C%E7%B6%9C%E5%90%88%E8%A8%8A%E9%9B%BB%E7%99%BC%E5%B8%83%E7%96%91%E4%BC%BC%E5%80%8B%E8%B3%87%E5%A4%96%E6%B4%A9/\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180615\"},{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:36:31.946Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -5327,6 +5522,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180724\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -5352,6 +5548,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180721\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -5377,6 +5574,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180755\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -5402,6 +5600,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=4&SPOKE_TIME=150058&SPOKE_DATE=20261118&COMPANY_ID=8069\"},{\"label\":\"LINE TODAY\",\"url\":\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFeFdiWXMtdUlxdm8zajVoelF2UEhvaEg4WHJZQ25VNEg5bHJuaXZsR29WbTU0SUF1SkhNdGJzZVlKRFBSZElBUGN1MmdaaEpFZzdWRjVB?oc=5\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180658\"},{\"label\":\"中央社\",\"url\":\"https://www.cna.com.tw/news/afe/202611180336.aspx\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:36:31.946Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -5439,6 +5638,7 @@
       "sources_json": "[{\"label\":\"Yahoo股市\",\"url\":\"https://tw.stock.yahoo.com/news/%E7%B6%B2%E9%8A%80%E5%87%8C%E6%99%A8%E7%88%86%E7%9B%9C%E8%BD%89-1%E5%B0%8F%E6%99%8217%E7%AD%86-%E9%81%AD%E7%9B%9C23%E8%90%AC-%E5%8C%97%E5%AF%8C%E9%8A%80%E5%9B%9E%E6%87%89-%E7%A0%94%E5%88%A4%E8%A3%9D%E7%BD%AE%E6%88%96%E5%A4%96%E9%83%A8%E7%B6%B2%E8%B7%AF%E9%87%80%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-100700150.html\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:36:31.946Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "Yahoo股市",
@@ -5464,6 +5664,7 @@
       "sources_json": "[{\"label\":\"Yahoo 財經\",\"url\":\"https://tw.stock.yahoo.com/news/800%E8%90%AC%E7%AD%86%E5%80%8B%E8%B3%87%E5%A4%96%E6%B4%A9%E6%8B%89%E8%AD%A6%E5%A0%B1-%E6%94%BF%E9%99%A2%E4%BF%83%E5%8D%81%E9%A4%98%E5%AE%B6-%E5%8F%97%E9%A7%AD-%E4%BC%81%E6%A5%AD%E4%B8%BB%E5%8B%95%E9%80%9A%E7%9F%A5%E6%B0%91%E7%9C%BE-044834649.html\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:28:35.269Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "Yahoo 財經",
@@ -5489,6 +5690,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=64821&SPOKE_DATE=20261119&COMPANY_ID=8454\"},{\"label\":\"科技新報\",\"url\":\"https://infosecu.technews.tw/2026/11/19/momo-has-suffered-a-cybersecurity-incident/\"},{\"label\":\"數位時代\",\"url\":\"https://www.bnext.com.tw/article/93121/momo-mo-store-plus-cybersecurity-incident\"},{\"label\":\"NOWnews\",\"url\":\"https://www.nownews.com/news/6893636\"},{\"label\":\"鏡週刊\",\"url\":\"https://www.mirrormedia.mg/story/20261119-177fin-140220\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:28:35.274Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -5530,6 +5732,7 @@
       "sources_json": "[{\"label\":\"LIFE 生活網\",\"url\":\"https://news.google.com/rss/articles/CBMijgNBVV95cUxQc045ZkpHM2hwYkVaOFVrNXRLdV9waHhRdEJ2R3g3eE5yZTRCdmZOa2JkNmpzRy1wWlY2cDcwYzhDX3E5dHZhTkszVkRJbE5KR1JtZTZ0WnVxZ3A5bXVQcFBZcXpfUnFMMlRtS0RreGRQbzJYZjY2eG9kWlBiczBkNWx6akN4bmdjbXRRR0RYWGRoNi1MVmZZUGVoSnlPUjBsdG1RQWhwT2xud3RqakRzdlNtV0o4SDJrcGNvdnVvOU5hOS1qTXpoZkxqd1pCbDBtZS13aDdKVWxyalM3d2VZdy1HZVp5S0JKc3lPX0pRc3lDamhOWFhjWkxaQ21xX2drS3JXRmRra3ZBaG95Z1Y2cDloMlEwX1MxTmIwMGVYSkR6RU9tUTFxemZneUZZbEZuaHRqcmpyeDJha3hGNTZxcFVnU0tYSURGYzBpWVdTWEd3MTJwY1BoWVNOZXBPdEE1ZXF3VG9xNS1OMTQ0cFR2QWNuMzc5a0czeUZCbWR5TnA3V25DaHZ2WUVwVXZtZw?oc=5\"},{\"label\":\"知新聞\",\"url\":\"https://www.knews.com.tw/news/A9B7507A5781882E9EE99CD7A8D5C1CA\"},{\"label\":\"FTNN\",\"url\":\"https://www.ftnn.com.tw/news/597231\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:28:35.276Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "LIFE 生活網",
@@ -5563,6 +5766,7 @@
       "sources_json": "[{\"label\":\"經濟日報\",\"url\":\"https://money.udn.com/money/story/5648/9889775\"},{\"label\":\"Yahoo\",\"url\":\"https://tw.news.yahoo.com/%E9%B3%B3%E5%87%B0%E6%97%85%E9%81%8A%E9%A9%9A%E7%88%86%E9%81%AD%E9%A7%AD%E5%80%8B%E8%B3%87%E5%A4%96%E6%B4%A9-%E8%A9%90%E9%A8%99%E9%9B%86%E5%9C%98%E5%86%92%E5%90%8D%E8%A1%8C%E9%A8%99-063831590.html\"},{\"label\":\"TVBS\",\"url\":\"https://news.tvbs.com.tw/life/4053211\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:28:35.278Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "經濟日報",
@@ -5596,6 +5800,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180706\"},{\"label\":\"TVBS\",\"url\":\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMGpKamNOTWxQR3hxdDhhM09WTXJSM0NzeThJUTFkc1pBVWpJM3AzRUNKUTRrM2hQWGplTFYyZmxoQnlXblZpWG5lczM0UQ?oc=5\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -5625,6 +5830,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=181534&SPOKE_DATE=20261121&COMPANY_ID=5278\"},{\"label\":\"CMoney\",\"url\":\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUT3lFUVA5bnlNaGZ4R2JxVTBabE1iTmxrODlSbzh6cDdPUi1Ec0lqcjZ0MEVBd0RQcndWTzVQZG1XRFI1dmdyUkN0bjdERTMxVVdHRGktX1I?oc=5\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180708\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -5658,6 +5864,7 @@
       "sources_json": "[{\"label\":\"FTNN\",\"url\":\"https://www.ftnn.com.tw/news/598444\"},{\"label\":\"中時\",\"url\":\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBGNTZ1OXZvQkVCZXUxNDBlNWV3ZG5pdkt5VHNKUzNoZ1lZQ2pWMS1CdkR4Y0sydHNUd0lHUFdQYU4wUHQ2WlYzeEJLMV9rWDhuSzRrQlhmcU9UNnQzZm90VDVIVy1OZjYwakNCNDNB?oc=5\"},{\"label\":\"Yahoo\",\"url\":\"https://tw.news.yahoo.com/12%E5%AE%B6%E6%97%85%E8%A1%8C%E7%A4%BE%E7%88%86%E5%80%8B%E8%B3%87%E5%A4%96%E6%B4%A9-155%E8%90%AC%E7%AD%86%E8%B3%87%E6%96%99%E5%8F%97%E5%BD%B1%E9%9F%BF-%E8%A7%80%E5%85%89%E7%BD%B2%E9%96%8B%E7%BD%B0365%E8%90%AC-040300184.html\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:28:35.280Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "FTNN",
@@ -5691,6 +5898,7 @@
       "sources_json": "[{\"label\":\"科技新報\",\"url\":\"https://infosecu.technews.tw/2026/11/23/taiwan-substation-access-sold-taipower-clarifies-not-theirs/\"},{\"label\":\"LINE TODAY\",\"url\":\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LU0sxNXNEekJSeEVzOFVoOThpYktzU0VRY19rRVVVT0FEYWxBUEp1LVpDdnQ2NzBkWVFIN2VFRnREc3VBaFJIXzVBNGdpNF9fc2Q1S3JB?oc=5\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:28:35.282Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "科技新報",
@@ -5720,6 +5928,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=185927&SPOKE_DATE=20261123&COMPANY_ID=7955\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180759\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -5749,6 +5958,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=155906&SPOKE_DATE=20261124&COMPANY_ID=1707\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180795\"},{\"label\":\"Techrit…\",\"url\":\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YNkNNb1NNT3FtaU1xek9lN01TRGl2bllCcWFQT2dKa3JoaEhYRURBbjFSZkxYS0ZGNEdZRFFXUUtOSmdvb0REaWozT19sRmplYmlqR1ZNN3c?oc=5\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=172937&SPOKE_DATE=20261130&COMPANY_ID=1707\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180913\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -5790,6 +6000,7 @@
       "sources_json": "[{\"label\":\"NOWnews\",\"url\":\"https://www.nownews.com/news/6895116\"},{\"label\":\"NOWnews\",\"url\":\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mTllRV1JoaDBoQ2dFUG5xS3JuQW5IOXViYUxRZVpOWGJyb0FuQ1g5U215MXR2blhoMzZTWW5NNHd4QmhnTGNBRkNhZnVNTHhSX3fSAVJBVV95cUxOZk5ZUVdSaGgwaENnRVBucUtybkFuSDl1YmFMUWVaTlhicm9BbkNYOVNteTF0dm5YaDM2U1luTTR3eEJoZ0xjQUZDYWZ1TUx4Ul93?oc=5\"},{\"label\":\"Techrit…\",\"url\":\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EVFliRk5ZazlyY0F3MG91d1ZES0c0WUFtdEdxU1N0d3FjdkVlaGV1dTc2YXJzQUNlYUVaTU4tbGJlMnVfSDVBbXJKWXk0RExSMHFnalJ6cjY?oc=5\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:28:35.284Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "NOWnews",
@@ -5823,6 +6034,7 @@
       "sources_json": "[{\"label\":\"自由\",\"url\":\"https://ec.ltn.com.tw/article/breakingnews/5652094\"},{\"label\":\"LINE TODAY\",\"url\":\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VdS1jaFZ1V0VGVU8tbWhPLTlFY1JvZDlaeHFKR3VQZlNSa1doV1FYYXJ1MW96LS03VktIRHBvaHppb3ZMN0c3VmtHbDJHYm5qRHFycEZn?oc=5\"},{\"label\":\"LIFE 生活網\",\"url\":\"https://news.google.com/rss/articles/CBMi6AJBVV95cUxQOU1oWGlRV2FlXzFSWGZNMC1BUkhoZndybm9JZjdkZnFkci1GRjNoZmItUzh3ajlWUmNueXNzNmJhZlcyWl85Vk5MelFOWTlQRjlEUlNTbnR2WF9VR01pRXlxaDItTTlONERnUHFaVUZQSExEQVpJYTlWeUVBM0NXSWFoRDg4NmFHTXpQdVNVSGlvOTQwLWxLSTJDNnFPMlhCZ2thbmNGclhmWHRKTV9ybjgyUkhsMzFyd1pDaVYzOXF6eTBMcXZYOXVyV1QtaGtCazBiMFNwRkNlazNMSlJPdmpHRWpqcllCclVBeXBHcV9IRjVUMDJING1US04wMThZaXZWc21lT2x4aUhCYm00LUIyQ29kbGM5SHhYRlVCQm1EMHB0LWVacnFVdnBZLUpLMlhkQzlsbVVxVjdEUlZPdUZBbkFwemZ1Q2R0eDQxSEFXT1dPTGpmazZkNUFTUFZJNWdqN3liRFE?oc=5\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180787\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:28:35.286Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "自由",
@@ -5860,6 +6072,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180833\"},{\"label\":\"鉅聞天下\",\"url\":\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LMnF3Zl84U2NHUXhUMmk1RnRKdTZZWnFXcjktempRT1NIMG9lRGhhM0hITmp6VlZVaFJzcmZ5MGpla2RNM1J3UGxMRTgtaWg5a1N4d2RscUhXdkxFN0E?oc=5\"},{\"label\":\"蕃新聞\",\"url\":\"https://n.yam.com/Article/20261203598653\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:28:35.288Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -5893,6 +6106,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=8&SPOKE_TIME=201931&SPOKE_DATE=20261125&COMPANY_ID=2729\"},{\"label\":\"Yahoo\",\"url\":\"https://tw.news.yahoo.com/%E7%93%A6%E5%9F%8E%E9%9B%86%E5%9C%98%E5%A7%94%E5%A4%96%E5%BB%A0%E5%95%86%E7%88%86%E8%B3%87%E5%AE%89%E4%BA%8B%E4%BB%B6-290%E4%BA%BA%E5%80%8B%E8%B3%87%E6%81%90%E5%8F%97%E5%BD%B1%E9%9F%BF-145119219.html\"},{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7241/9902210\"},{\"label\":\"聚財網\",\"url\":\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFByMGRyMWlYQTZnRlFkWTJHemdwR3U1cnpPcmwxR2haYTJEblY3OXA2cTNZWXphelVlSVZNTFJkV1VwSE5IR2Fmay15a0I?oc=5\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180806\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:28:35.290Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -5934,6 +6148,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=143943&SPOKE_DATE=20261126&COMPANY_ID=6902\"},{\"label\":\"ETtoday\",\"url\":\"https://finance.ettoday.net/news/3278957\"},{\"label\":\"FTNN\",\"url\":\"https://www.ftnn.com.tw/news/599910\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180841\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:28:35.292Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -5971,6 +6186,7 @@
       "sources_json": "[{\"label\":\"三立\",\"url\":\"https://www.setn.com/news/1945445\"},{\"label\":\"Yahoo\",\"url\":\"https://tw.news.yahoo.com/%E6%90%AD%E9%81%8E%E6%A8%82%E6%A1%83%E5%BF%AB%E6%9F%A5%E4%BF%A1%E7%AE%B1-%E8%BF%91900%E8%90%AC%E7%AD%86%E5%80%8B%E8%B3%87%E5%A4%96%E6%B4%A9-%E5%8F%B0%E6%97%85%E5%AE%A2%E9%99%B8%E7%BA%8C%E6%94%B6%E9%80%9A%E7%9F%A5-%E5%85%AC%E5%8F%B8%E5%9B%9E%E6%87%89%E4%BA%86-095400705.html\"},{\"label\":\"鏡週刊\",\"url\":\"https://www.mirrormedia.mg/external/setn_1945445\"},{\"label\":\"東森\",\"url\":\"https://news.ebc.net.tw/news/world/582741\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:15:41.719Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "三立",
@@ -6008,6 +6224,7 @@
       "sources_json": "[{\"label\":\"東周刊\",\"url\":\"https://eastweek.stheadline.com/witness/23034/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9247-FITNESS%E7%88%86%E6%9C%83%E5%93%A1%E7%B3%BB%E7%B5%B1%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E5%AD%98%E5%8F%96%E6%9C%83%E5%93%A1%E7%85%A7%E7%89%87%E5%8F%8A%E8%BA%AB%E4%BB%BD%E8%AD%89%E6%98%8E%E6%96%87%E4%BB%B6%E8%99%9F%E7%A2%BC%E5%A4%96%E6%B4%A9\"},{\"label\":\"熱血時報\",\"url\":\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZN2o0X3VvUU04Y0ZFSG5OcmVtV2ZuU3BMWmY4dGZqdFQzUEdKd2NPUWlXbklVVXFranlhZzd5UXFqc3JKVDVmaXdfczJGM1B6eldtMEZTOVRMZk8tTUc2R3Z3?oc=5\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:17:13.011Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "東周刊",
@@ -6037,6 +6254,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=173753&SPOKE_DATE=20261127&COMPANY_ID=1259\"},{\"label\":\"Yahoo股市\",\"url\":\"https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%AE%89%E5%BF%83%E7%99%BC%E7%94%9F%E6%9C%83%E5%93%A1%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E4%BA%8B%E4%BB%B6-095803876.html\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180898\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:21:19.040Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -6070,6 +6288,7 @@
       "sources_json": "[{\"label\":\"自由\",\"url\":\"https://ec.ltn.com.tw/article/breakingnews/5655817\"},{\"label\":\"ETtoday\",\"url\":\"https://www.ettoday.net/news/20261127/3279658.htm\"},{\"label\":\"Techrit…\",\"url\":\"https://www.techritual.com/2026/11/27/607241/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:21:19.043Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "自由",
@@ -6103,6 +6322,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -6128,6 +6348,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -6153,6 +6374,7 @@
       "sources_json": "[{\"label\":\"ICSDA\",\"url\":\"https://icsda.org.tw/%e8%bf%91%e6%9c%9f%e5%8f%b0%e7%81%a3%e4%bc%81%e6%a5%ad%e9%81%ad%e9%a7%ad%e6%83%85%e8%b3%87%e5%88%97%e8%a1%a8/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ICSDA",
@@ -6178,6 +6400,7 @@
       "sources_json": "[{\"label\":\"LIFE 生活網\",\"url\":\"https://news.google.com/rss/articles/CBMihANBVV95cUxQWTFRM2xkVEdDRE5sWVFiclFiNk50WkQ0Ymp2M2JQajJYOG1TOExUeklnREVmQ2tKWEVTbmZGM1dUUGFsMnBjV3NKdG43UHBNRUgxdThFZGdFR0ZRdDJmMlVHcWs3X1BxeHdKMDRmdUlWN3FGT2pCM092cFUtUDFmVVlxM3VmZDZOUmtqcUdBazRWa25ZQkJqelFaMVlmTlB2VXJlTzVDTGtxS2duMjg2MnNDUXlla2xRZVNxSHJLRUZiLWdCS0VzV1MxcWdsRlJ1OTZlWVRSZldYRjlISTNhY1U1bzQ5TXNqc0U5YWVUcXlqUU9FdXhZUTFveTIySXd0TVFfVTFsNjV0eFZrN1RxRC1ZZUE5a19wdzczR092dldlU2NLRkY3V3NtT1ZtNko5a0x5cm9wRnd3elhWWjVaVkRWRFo5UXFjMkpVajdyZkFydG1BNlBJdEg1U0xTRmFfV0dkcHJ6Z0sxdUNvY1dyOGZWVkYxNm4tZXRYQkVVTlpSUUZY?oc=5\"},{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7266/9909020\"},{\"label\":\"CTWANT\",\"url\":\"https://www.ctwant.com/article/509105/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:26:02.970Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "LIFE 生活網",
@@ -6211,6 +6434,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=202418&SPOKE_DATE=20261129&COMPANY_ID=2727\"},{\"label\":\"知新聞\",\"url\":\"https://www.knews.com.tw/news/EC9A897FF2FBA3058087F0BDF27A3431\"},{\"label\":\"富聯網\",\"url\":\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY0ROM2JtbmYtRnJpRkJnRzZ1U2FZUUdrdEllNWFDRV9LejRtLVFJcjJQRV8yTEVwXzkycGVnODQ2ZWUtT2hkZlptSzhiOVNUREVKaGVCQjVkVGZsQlMxUG9nTkt6UVFPNXpaQXMwampuRWZ3NlJnM3l5eWFuZXhpY1RvSU14U1hX?oc=5\"},{\"label\":\"NOWnews\",\"url\":\"https://www.nownews.com/news/6896837\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:26:02.979Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -6248,6 +6472,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=171552&SPOKE_DATE=20261130&COMPANY_ID=2412\"},{\"label\":\"知新聞\",\"url\":\"https://www.knews.com.tw/news/2E7285992862F98E582CA79D3E5E366B\"},{\"label\":\"TVBS\",\"url\":\"https://tech.tvbs.com.tw/money/4058683\"},{\"label\":\"鏡週刊\",\"url\":\"https://www.mirrormedia.mg/story/20261130edi029\"},{\"label\":\"Yahoo股市\",\"url\":\"https://tw.stock.yahoo.com/news/%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1%E8%AD%89%E5%AF%A646%E8%90%AC%E7%AD%86%E5%80%8B%E8%B3%87%E9%81%AD%E5%A4%96%E6%B4%A9%EF%BC%81%E7%B0%A1%E8%A8%8A%E9%80%9A%E7%9F%A5%E5%8F%97%E5%BD%B1%E9%9F%BF%E7%94%A8%E6%88%B6-102026170.html\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:36:31.946Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -6289,6 +6514,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=190653&SPOKE_DATE=20261130&COMPANY_ID=1419\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180916\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -6318,6 +6544,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=5&SPOKE_TIME=214439&SPOKE_DATE=20261130&COMPANY_ID=2887\"},{\"label\":\"TVBS\",\"url\":\"https://news.tvbs.com.tw/money/4060316\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180917\"},{\"label\":\"自由\",\"url\":\"https://ec.ltn.com.tw/article/breakingnews/5662205\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-07T06:30:01.837Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -6355,6 +6582,7 @@
       "sources_json": "[{\"label\":\"Yahoo\",\"url\":\"https://hk.news.yahoo.com/%E5%85%AD%E7%A6%8F%E9%9B%86%E5%9C%98-%E6%9C%89%E4%BA%BA%E5%9C%A8-%E6%9A%97%E7%B6%B2-%E5%85%9C%E5%94%AE%E5%AE%A2%E6%88%B6%E7%B4%80%E9%8C%84-%E6%9C%AA%E7%A2%BA%E5%AE%9A%E6%98%AF%E5%90%A6%E6%9C%89%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-130725996.html\"},{\"label\":\"力報\",\"url\":\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zTV9NTWZ1MU5rSUZqSk5MR1RxcC1vLW9Vc0NFaXhZQWotSFN0MHpQWm5EWHZCMHZIbnhfYTc3UXFpMVNaRzFZb1pfcDJvZER2TElZ?oc=5\"},{\"label\":\"力報\",\"url\":\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE14cU1VLWl2bWxWLUJGRGpOWHp2TE81aEJJUnBaLW9acTFxUXpNM2I4TUdLNU03MTlUUktxeEg2UXRjdTNtY3M4Z3BBRVE2OU1EM1kw?oc=5\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:40:08.147Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "Yahoo",
@@ -6388,6 +6616,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=144642&SPOKE_DATE=20261201&COMPANY_ID=3541\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180956\"},{\"label\":\"富聯網\",\"url\":\"https://www.nstock.tw/news/article_m?id=574843\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:40:08.147Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -6421,6 +6650,7 @@
       "sources_json": "[{\"label\":\"Techrit…\",\"url\":\"https://www.techritual.com/2026/12/01/607914/\"},{\"label\":\"Newtalk\",\"url\":\"https://newtalk.tw/news/view/2026-12-01/1074822\"},{\"label\":\"自由\",\"url\":\"https://news.ltn.com.tw/news/life/breakingnews/5659451\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:40:08.147Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "Techrit…",
@@ -6454,6 +6684,7 @@
       "sources_json": "[{\"label\":\"鏈新聞 ABM…\",\"url\":\"https://abmedia.io/taiwan-data-breach-inline-cht-foxconn\"},{\"label\":\"TVBS\",\"url\":\"https://news.tvbs.com.tw/life/4059116\"},{\"label\":\"東森\",\"url\":\"https://news.ebc.net.tw/news/living/583358\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:35:53.118Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "鏈新聞 ABM…",
@@ -6487,6 +6718,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=181350&SPOKE_DATE=20261202&COMPANY_ID=2317\"},{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7240/9916272\"},{\"label\":\"TVBS\",\"url\":\"https://news.tvbs.com.tw/money/4059846\"},{\"label\":\"Yahoo股市\",\"url\":\"https://tw.stock.yahoo.com/news/鴻海-部分資訊系統遭受攻擊-已完相關資安漏洞修補-112135301.html\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:35:53.118Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -6524,6 +6756,7 @@
       "sources_json": "[{\"label\":\"ETtoday\",\"url\":\"https://www.ettoday.net/news/20261203/3282736.htm\"},{\"label\":\"Yahoo\",\"url\":\"https://tw.news.yahoo.com/%E6%97%A5%E6%9C%AC%E5%8F%B0%E7%81%A3%E4%BA%A4%E6%B5%81%E5%8D%94%E6%9C%83%E7%88%86%E9%87%8D%E5%A4%A7%E8%B3%87%E5%AE%89%E5%A4%96%E6%B4%A9-%E7%B4%845%E8%90%AC%E7%AD%86%E5%80%8B%E8%B3%87%E6%B5%81%E5%87%BA-%E5%A7%93%E5%90%8D-%E8%AD%B7%E7%85%A7%E8%99%9F%E7%A2%BC%E5%85%A8%E7%9C%8B%E5%85%89-071200745.html\"},{\"label\":\"Yahoo\",\"url\":\"https://tw.news.yahoo.com/%E6%97%A5%E5%8F%B0%E4%BA%A4%E6%B5%81%E5%8D%94%E6%9C%83%E9%A9%9A%E7%88%865%E8%90%AC%E7%AD%86%E5%80%8B%E8%B3%87%E5%A4%96%E6%B4%A9-%E8%BA%AB%E5%88%86%E8%AD%89-%E8%AD%B7%E7%85%A7%E8%99%9F%E9%83%BD%E8%A2%AB%E7%9C%8B%E5%85%89-083300935.html\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:11:24.319Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "ETtoday",
@@ -6557,6 +6790,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=181322&SPOKE_DATE=20261203&COMPANY_ID=5287\"},{\"label\":\"知新聞\",\"url\":\"https://www.knews.com.tw/news/CCE7B4D7FBCB2CADC0BDB344A8F506E2\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:35:53.118Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -6586,6 +6820,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=183025&SPOKE_DATE=20261203&COMPANY_ID=4178\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -6611,6 +6846,7 @@
       "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/181014\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
       "updated_at": "2026-12-04T12:01:23.478Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "iThome",
@@ -6636,6 +6872,7 @@
       "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=182129&SPOKE_DATE=20261119&COMPANY_ID=5434\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180703\"}]",
       "created_at": "2026-12-07T05:11:54.344Z",
       "updated_at": "2026-12-07T05:11:54.344Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
@@ -6665,6 +6902,7 @@
       "sources_json": "[{\"label\":\"中央社\",\"url\":\"https://www.cna.com.tw/news/afe/202612060114.aspx\"},{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7239/9923456\"},{\"label\":\"ETtoday\",\"url\":\"https://finance.ettoday.net/news/3284293\"},{\"label\":\"中時\",\"url\":\"https://www.chinatimes.com/realtimenews/20261206002155-260410\"},{\"label\":\"鏡新聞\",\"url\":\"https://www.mnews.tw/story/mm-20261206-178fin-201846\"}]",
       "created_at": "2026-12-07T05:11:54.344Z",
       "updated_at": "2026-12-07T05:11:54.344Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "中央社",
@@ -6706,6 +6944,7 @@
       "sources_json": "[{\"label\":\"cnyes\",\"url\":\"https://news.cnyes.com/news/id/6685160\"},{\"label\":\"風傳媒\",\"url\":\"https://www.storm.mg/article/11189042\"},{\"label\":\"經濟日報\",\"url\":\"https://money.udn.com/money/story/5613/9928140\"},{\"label\":\"自由\",\"url\":\"https://ec.ltn.com.tw/article/breakingnews/5667067\"}]",
       "created_at": "2026-12-09T06:44:40.920Z",
       "updated_at": "2026-12-09T06:50:42.021Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "cnyes",
@@ -6743,6 +6982,7 @@
       "sources_json": "[{\"label\":\"cnyes\",\"url\":\"https://news.cnyes.com/news/id/6685160\"},{\"label\":\"風傳媒\",\"url\":\"https://www.storm.mg/article/11189042\"},{\"label\":\"經濟日報\",\"url\":\"https://money.udn.com/money/story/5613/9928140\"},{\"label\":\"自由\",\"url\":\"https://ec.ltn.com.tw/article/breakingnews/5667067\"}]",
       "created_at": "2026-12-09T06:44:40.920Z",
       "updated_at": "2026-12-09T06:50:42.021Z",
+      "incident_date": null,
       "sources": [
         {
           "label": "cnyes",
@@ -6759,6 +6999,942 @@
         {
           "label": "自由",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5667067"
+        }
+      ]
+    },
+    {
+      "id": 713,
+      "org": "好樂迪",
+      "mono": "好樂迪",
+      "sub_label": "",
+      "sector": "travel",
+      "status": "investigating",
+      "mops_code": "9943",
+      "disclosed_date": "2026-12-09",
+      "date_label": "",
+      "summary": "例行維護期間偵測到內部部分資訊系統遭駭客入侵，各門市現場營運、訂位及收銀系統維持正常，初步尚未發現會員個資或核心機密檔案外洩，持續進行資安鑑識。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=173559&SPOKE_DATE=20261209&COMPANY_ID=9943\"}]",
+      "created_at": "2026-12-24T05:54:23.272Z",
+      "updated_at": "2026-12-24T05:54:23.272Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=173559&SPOKE_DATE=20261209&COMPANY_ID=9943"
+        }
+      ]
+    },
+    {
+      "id": 714,
+      "org": "睿禾金碳",
+      "mono": "睿禾金碳",
+      "sub_label": "",
+      "sector": "mfg",
+      "status": "investigating",
+      "mops_code": "7944",
+      "disclosed_date": "2026-12-10",
+      "date_label": "",
+      "summary": "接獲委外資安偵測與應變服務（MDR）通報，發現針對ERP相關應用系統的攻擊活動，已啟動應變並暫停ERP相關系統服務，評估對財務業務無重大影響。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=193616&SPOKE_DATE=20261210&COMPANY_ID=7944\"}]",
+      "created_at": "2026-12-24T05:54:23.272Z",
+      "updated_at": "2026-12-24T05:54:23.272Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=193616&SPOKE_DATE=20261210&COMPANY_ID=7944"
+        }
+      ]
+    },
+    {
+      "id": 715,
+      "org": "健策",
+      "mono": "健策",
+      "sub_label": "",
+      "sector": "tech",
+      "status": "investigating",
+      "mops_code": "3653",
+      "disclosed_date": "2026-12-11",
+      "date_label": "",
+      "summary": "部分資訊系統遭受攻擊，駭客組織其後於暗網宣稱取得公司部分資料；系統服務已恢復正常，對財務業務無影響，事件仍在調查中。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=105617&SPOKE_DATE=20261211&COMPANY_ID=3653\"}]",
+      "created_at": "2026-12-24T05:54:23.272Z",
+      "updated_at": "2026-12-24T05:54:23.272Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=105617&SPOKE_DATE=20261211&COMPANY_ID=3653"
+        }
+      ]
+    },
+    {
+      "id": 716,
+      "org": "台船",
+      "mono": "台船",
+      "sub_label": "",
+      "sector": "mfg",
+      "status": "investigating",
+      "mops_code": "2208",
+      "disclosed_date": "2026-12-15",
+      "date_label": "",
+      "summary": "API網站遭駭客攻擊、未經授權存取，資安單位已暫停對外連線並啟動防禦機制，初步評估對營運財務無重大影響。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=165646&SPOKE_DATE=20261215&COMPANY_ID=2208\"}]",
+      "created_at": "2026-12-24T05:54:23.272Z",
+      "updated_at": "2026-12-24T05:54:23.272Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=165646&SPOKE_DATE=20261215&COMPANY_ID=2208"
+        }
+      ]
+    },
+    {
+      "id": 717,
+      "org": "和泰車",
+      "mono": "和泰車",
+      "sub_label": "微笑大使活動平台",
+      "sector": "mfg",
+      "status": "confirmed",
+      "mops_code": "2207",
+      "disclosed_date": "2026-12-17",
+      "date_label": "",
+      "summary": "商用車行銷活動平台委外廠商「一起資訊」遭第三方利用系統漏洞取得報表暫存空間臨時存取權限，無法排除活動參加者報表曾被讀取，約3,117筆車主姓名、手機、車牌號碼可能受影響，不含地址及付款資訊。",
+      "note": "廠商已修補漏洞、更換系統金鑰並通報主管機關，將以簡訊通知受影響當事人；與11月該公司另一起委外電商平台事件（順立資料庫）為不同起事件。",
+      "affected_count": 3117,
+      "chain_from": "一起資訊有限公司",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=174948&SPOKE_DATE=20261217&COMPANY_ID=2207\"}]",
+      "created_at": "2026-12-24T05:54:23.272Z",
+      "updated_at": "2026-12-24T05:54:23.272Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=174948&SPOKE_DATE=20261217&COMPANY_ID=2207"
+        }
+      ]
+    },
+    {
+      "id": 718,
+      "org": "豐興",
+      "mono": "豐興",
+      "sub_label": "",
+      "sector": "mfg",
+      "status": "investigating",
+      "mops_code": "2015",
+      "disclosed_date": "2026-12-20",
+      "date_label": "",
+      "summary": "資訊系統遭駭客網路攻擊，部分主機與電腦遭病毒攻擊，已啟動防禦機制及備援作業，目前未發現資料外洩或營運受重大影響之跡象，病毒尚未完全排除前部分作業改以人工處理。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=163730&SPOKE_DATE=20261220&COMPANY_ID=2015\"}]",
+      "created_at": "2026-12-24T05:54:23.272Z",
+      "updated_at": "2026-12-24T05:54:23.272Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=163730&SPOKE_DATE=20261220&COMPANY_ID=2015"
+        }
+      ]
+    },
+    {
+      "id": 719,
+      "org": "國泰世華銀行",
+      "mono": "國泰世華",
+      "sub_label": "",
+      "sector": "fin",
+      "status": "cleared",
+      "mops_code": "2882",
+      "disclosed_date": "2026-12-21",
+      "date_label": "",
+      "summary": "網路銀行與智能助理「阿發」服務疑遭境外IP駭客攻擊，已即時阻擋並暫停相關個人化服務，經調查無客戶財損與個資外洩。",
+      "note": "金管會要求全面清查受影響情況，須於12/30前函報。",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"自由\",\"url\":\"https://ec.ltn.com.tw/article/breakingnews/5679723\"},{\"label\":\"中央社\",\"url\":\"https://www.cna.com.tw/news/afe/202612210020.aspx\"},{\"label\":\"東森\",\"url\":\"https://news.ebc.net.tw/news/business/586758\"}]",
+      "created_at": "2026-12-24T05:54:23.272Z",
+      "updated_at": "2026-12-24T05:54:23.272Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "自由",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5679723"
+        },
+        {
+          "label": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612210020.aspx"
+        },
+        {
+          "label": "東森",
+          "url": "https://news.ebc.net.tw/news/business/586758"
+        }
+      ]
+    },
+    {
+      "id": 720,
+      "org": "展碁國際",
+      "mono": "展碁",
+      "sub_label": "CSP訂閱系統",
+      "sector": "tech",
+      "status": "investigating",
+      "mops_code": "6776",
+      "disclosed_date": "2026-12-21",
+      "date_label": "",
+      "summary": "負責維運之經銷商訂閱CSP雲端服務系統平台遭駭客攻擊，資料庫部分資訊異常存取，可能涉及經銷商聯繫窗口（姓名、電子郵件、電話）及訂閱產品相關資訊，不含信用卡或付款資訊。",
+      "note": "已停用異常帳號、暫停系統平台並委託第三方鑑識調查，主動通知受影響經銷商；與11月該公司子公司好漾生活線上商店暫停事件（CYBERBIZ）為不同起事件。",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=164509&SPOKE_DATE=20261221&COMPANY_ID=6776\"}]",
+      "created_at": "2026-12-24T05:54:23.272Z",
+      "updated_at": "2026-12-24T05:54:23.272Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=164509&SPOKE_DATE=20261221&COMPANY_ID=6776"
+        }
+      ]
+    },
+    {
+      "id": 721,
+      "org": "國巨",
+      "mono": "國巨",
+      "sub_label": "",
+      "sector": "tech",
+      "status": "cleared",
+      "mops_code": "2327",
+      "disclosed_date": "2026-12-22",
+      "date_label": "",
+      "summary": "12/20偵測到可疑網路攻擊，部分雲端資料庫疑遭非法入侵，已啟動防禦機制與備援程序，初步調查未發現個資外洩，對營運財務無重大影響。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"風傳媒\",\"url\":\"https://www.storm.mg/article/11193202\"},{\"label\":\"中時\",\"url\":\"https://www.chinatimes.com/realtimenews/20261222002804-260410\"},{\"label\":\"FTNN\",\"url\":\"https://www.ftnn.com.tw/news/607341\"}]",
+      "created_at": "2026-12-24T05:54:23.272Z",
+      "updated_at": "2026-12-24T05:54:23.272Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "風傳媒",
+          "url": "https://www.storm.mg/article/11193202"
+        },
+        {
+          "label": "中時",
+          "url": "https://www.chinatimes.com/realtimenews/20261222002804-260410"
+        },
+        {
+          "label": "FTNN",
+          "url": "https://www.ftnn.com.tw/news/607341"
+        }
+      ]
+    },
+    {
+      "id": 722,
+      "org": "長者安居協會",
+      "mono": "長者",
+      "sub_label": "管家易",
+      "sector": "other",
+      "status": "confirmed",
+      "mops_code": "",
+      "disclosed_date": "2026-12-08",
+      "date_label": "",
+      "summary": "長者安居協會「管家易」平台資料外洩，涉及約4萬名用戶個資，詳細外洩內容與後續處理仍有待公布。",
+      "note": "12/9 與安利、百老匯合計7.8萬人受影響",
+      "affected_count": 40000,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"電腦廣場\",\"url\":\"https://www.pcmarket.com.hk/senior-citizen-home-safety-association-easyhome-services-data-breach-40000-users/\"},{\"label\":\"Yahoo\",\"url\":\"https://hk.news.yahoo.com/%E9%95%B7%E8%80%85%E5%AE%89%E5%B1%85%E5%8D%94%E6%9C%83%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E6%B6%894%E8%90%AC%E5%90%8D%E7%AE%A1%E5%AE%B6%E6%98%93%E7%94%A8%E6%88%B6-120638470.html\"},{\"label\":\"wepro180\",\"url\":\"https://www.wepro180.com/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%EF%BD%9C%E4%BC%81%E6%A5%AD%E5%8F%8A%E7%A4%BE%E7%A6%8F%E6%A9%9F%E6%A7%8B%E6%8E%A5%E9%80%A3%E7%88%86%E3%80%80%E9%95%B7%E8%80%85%E5%AE%89%E5%B1%85%E5%8D%94%E6%9C%83/\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:14:49.629Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "電腦廣場",
+          "url": "https://www.pcmarket.com.hk/senior-citizen-home-safety-association-easyhome-services-data-breach-40000-users/"
+        },
+        {
+          "label": "Yahoo",
+          "url": "https://hk.news.yahoo.com/%E9%95%B7%E8%80%85%E5%AE%89%E5%B1%85%E5%8D%94%E6%9C%83%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E6%B6%894%E8%90%AC%E5%90%8D%E7%AE%A1%E5%AE%B6%E6%98%93%E7%94%A8%E6%88%B6-120638470.html"
+        },
+        {
+          "label": "wepro180",
+          "url": "https://www.wepro180.com/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%EF%BD%9C%E4%BC%81%E6%A5%AD%E5%8F%8A%E7%A4%BE%E7%A6%8F%E6%A9%9F%E6%A7%8B%E6%8E%A5%E9%80%A3%E7%88%86%E3%80%80%E9%95%B7%E8%80%85%E5%AE%89%E5%B1%85%E5%8D%94%E6%9C%83/"
+        }
+      ]
+    },
+    {
+      "id": 723,
+      "org": "康和證券",
+      "mono": "康和",
+      "sub_label": "",
+      "sector": "fin",
+      "status": "investigating",
+      "mops_code": "6016",
+      "disclosed_date": "2026-12-10",
+      "date_label": "",
+      "summary": "部分客戶反映收到詐騙郵件，經分析發現系統遭未經授權存取，已啟動防禦措施、通報主管機關並進行資安鑑識，財務業務無重大影響。",
+      "note": "12/10 客戶收到詐騙郵件後發現入侵",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=195314&SPOKE_DATE=20261210&COMPANY_ID=6016\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/181246\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:00:45.317Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=195314&SPOKE_DATE=20261210&COMPANY_ID=6016"
+        },
+        {
+          "label": "iThome",
+          "url": "https://www.ithome.com.tw/news/181246"
+        }
+      ]
+    },
+    {
+      "id": 724,
+      "org": "國科會",
+      "mono": "國科會",
+      "sub_label": "",
+      "sector": "gov",
+      "status": "confirmed",
+      "mops_code": "",
+      "disclosed_date": "2026-12-11",
+      "date_label": "",
+      "summary": "對外服務應用系統遭駭，專題研究計畫管理系統受影響；國科會重建系統並逐步還原資料，稱資料未遭竊或遺失，但部分研究人員曾看到他人資料。",
+      "note": "12/11證實對外服務系統遭駭，專題系統受影響；12/11部分研究人員見他人計畫經費申請；12/11官方稱資料未遭竊；12/14證實攻擊來自境外",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"科技新報\",\"url\":\"https://infosecu.technews.tw/2026/12/11/nstc-hacked\"},{\"label\":\"CMoney\",\"url\":\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ibi1kZVBtZTNFMHQ0cms3emtJS3BFV1pjd3d3UExTSlJpMmdZNGhVNDRlS3JVblA3QTM2NnBJcXFDNzdocGJ5MkpwRzRjbzhGZVU5RW5XN1k?oc=5\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/181236\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:14:49.632Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "科技新報",
+          "url": "https://infosecu.technews.tw/2026/12/11/nstc-hacked"
+        },
+        {
+          "label": "CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ibi1kZVBtZTNFMHQ0cms3emtJS3BFV1pjd3d3UExTSlJpMmdZNGhVNDRlS3JVblA3QTM2NnBJcXFDNzdocGJ5MkpwRzRjbzhGZVU5RW5XN1k?oc=5"
+        },
+        {
+          "label": "iThome",
+          "url": "https://www.ithome.com.tw/news/181236"
+        }
+      ]
+    },
+    {
+      "id": 725,
+      "org": "Gogolook",
+      "mono": "Gogoloo",
+      "sub_label": "",
+      "sector": "it",
+      "status": "investigating",
+      "mops_code": "6902",
+      "disclosed_date": "2026-12-11",
+      "date_label": "",
+      "summary": "監控發現程式碼管理平台遭未經授權存取，已啟動資安防禦與攔阻機制；初步評估對營運、客戶服務及財務無重大影響，潛在影響持續評估中。",
+      "note": "12/11 遭存取標的為程式碼管理平台；12/11 深夜於公開資訊觀測站發布重大訊息",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "14px",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=235358&SPOKE_DATE=20261211&COMPANY_ID=6902\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/181286\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:00:45.317Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=235358&SPOKE_DATE=20261211&COMPANY_ID=6902"
+        },
+        {
+          "label": "iThome",
+          "url": "https://www.ithome.com.tw/news/181286"
+        }
+      ]
+    },
+    {
+      "id": 726,
+      "org": "誠研",
+      "mono": "誠研",
+      "sub_label": "立可得",
+      "sector": "tech",
+      "status": "investigating",
+      "mops_code": "3494",
+      "disclosed_date": "2026-12-13",
+      "date_label": "",
+      "summary": "立可得應用伺服器異常，初步研判疑遭外部攻擊，萊爾富通路訂單一度無法確認、交易中斷，目前服務已恢復，持續檢查並強化防護。",
+      "note": "12/13 其他通路仍可交易列印，機台狀態回傳受影響；12/13 發布重訊，初評財務業務無影響",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=220531&SPOKE_DATE=20261213&COMPANY_ID=3494\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/181288\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:00:45.317Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=220531&SPOKE_DATE=20261213&COMPANY_ID=3494"
+        },
+        {
+          "label": "iThome",
+          "url": "https://www.ithome.com.tw/news/181288"
+        }
+      ]
+    },
+    {
+      "id": 727,
+      "org": "盈正",
+      "mono": "盈正",
+      "sub_label": "",
+      "sector": "tech",
+      "status": "cleared",
+      "mops_code": "3628",
+      "disclosed_date": "2026-12-14",
+      "date_label": "",
+      "summary": "部分系統遭外部網路攻擊，已暫停外部連線並完成隔離、清查與復原；目前未發現資料外洩或營運受重大影響，持續強化監控。",
+      "note": "12/13 遭攻擊；12/14 發布重大訊息；12/14 完成系統防護強化",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=92432&SPOKE_DATE=20261214&COMPANY_ID=3628\"},{\"label\":\"富聯網\",\"url\":\"https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=2458090002&PU=0010\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/181290\"},{\"label\":\"Techrit…\",\"url\":\"https://www.techritual.com/security/yingzheng-2026-12/\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:14:49.633Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=92432&SPOKE_DATE=20261214&COMPANY_ID=3628"
+        },
+        {
+          "label": "富聯網",
+          "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=2458090002&PU=0010"
+        },
+        {
+          "label": "iThome",
+          "url": "https://www.ithome.com.tw/news/181290"
+        },
+        {
+          "label": "Techrit…",
+          "url": "https://www.techritual.com/security/yingzheng-2026-12/"
+        }
+      ]
+    },
+    {
+      "id": 728,
+      "org": "寶齡富錦",
+      "mono": "寶齡",
+      "sub_label": "",
+      "sector": "med",
+      "status": "investigating",
+      "mops_code": "1760",
+      "disclosed_date": "2026-12-14",
+      "date_label": "",
+      "summary": "部分資訊系統遭駭客攻擊，致部分系統及檔案無法使用，已網路隔離並委請外部專家調查，個資是否外洩仍在調查中。",
+      "note": "12/14 主要營運系統初步確認仍可運作；12/23 遭勒索集團點名",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=171935&SPOKE_DATE=20261214&COMPANY_ID=1760\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/181349\"},{\"label\":\"資安人科技網\",\"url\":\"https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13660\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:14:49.635Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=171935&SPOKE_DATE=20261214&COMPANY_ID=1760"
+        },
+        {
+          "label": "iThome",
+          "url": "https://www.ithome.com.tw/news/181349"
+        },
+        {
+          "label": "資安人科技網",
+          "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13660"
+        }
+      ]
+    },
+    {
+      "id": 729,
+      "org": "惠民實業",
+      "mono": "惠民",
+      "sub_label": "",
+      "sector": "other",
+      "status": "cleared",
+      "mops_code": "6971",
+      "disclosed_date": "2026-12-14",
+      "date_label": "",
+      "summary": "資訊系統遭駭客攻擊，部分主機與電腦感染病毒，已啟動防禦與備援並請外部專業人員協助，目前未發現資料外洩或營運受重大影響。",
+      "note": "12/14 於公開資訊觀測站發布重大訊息",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=173346&SPOKE_DATE=20261214&COMPANY_ID=6971\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/181347\"},{\"label\":\"鉅亨網\",\"url\":\"https://news.cnyes.com/news/id/6693117\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:14:49.636Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=173346&SPOKE_DATE=20261214&COMPANY_ID=6971"
+        },
+        {
+          "label": "iThome",
+          "url": "https://www.ithome.com.tw/news/181347"
+        },
+        {
+          "label": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6693117"
+        }
+      ]
+    },
+    {
+      "id": 730,
+      "org": "宏碁資訊",
+      "mono": "宏碁",
+      "sub_label": "售票系統平台",
+      "sector": "it",
+      "status": "confirmed",
+      "mops_code": "6811",
+      "disclosed_date": "2026-12-14",
+      "date_label": "",
+      "summary": "為客戶維運的售票系統平台遭駭客利用微軟新公布漏洞攻擊，監測發現後啟動應變，待微軟修補程式提供後完成作業系統及IIS修補並重建系統，初評無重大影響。",
+      "note": "12/16味全、兄弟、富邦個資外洩（身分證、生日、地址）；12/17中職3球團證實個資外洩（含身分證、手機）；12/18中信兄弟、味全職籃會員資料外洩；12/17通報數發部",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=182329&SPOKE_DATE=20261214&COMPANY_ID=6811\"},{\"label\":\"口袋證券\",\"url\":\"https://www.pocket.tw/school/articles/article-mxo1jzmy/\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/181344\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=185306&SPOKE_DATE=20261216&COMPANY_ID=6811\"},{\"label\":\"Yahoo運動\",\"url\":\"https://tw.sports.yahoo.com/news/%E4%B8%AD%E8%81%B7-%E5%94%AE%E7%A5%A8%E7%B6%B2%E9%81%AD%E9%A7%AD-%E5%91%B3%E5%85%A8-%E5%85%84%E5%BC%9F-%E5%AF%8C%E9%82%A63%E9%9A%8A%E9%81%AD%E6%AE%83-102500402.html\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:14:49.638Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=182329&SPOKE_DATE=20261214&COMPANY_ID=6811"
+        },
+        {
+          "label": "口袋證券",
+          "url": "https://www.pocket.tw/school/articles/article-mxo1jzmy/"
+        },
+        {
+          "label": "iThome",
+          "url": "https://www.ithome.com.tw/news/181344"
+        },
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=185306&SPOKE_DATE=20261216&COMPANY_ID=6811"
+        },
+        {
+          "label": "Yahoo運動",
+          "url": "https://tw.sports.yahoo.com/news/%E4%B8%AD%E8%81%B7-%E5%94%AE%E7%A5%A8%E7%B6%B2%E9%81%AD%E9%A7%AD-%E5%91%B3%E5%85%A8-%E5%85%84%E5%BC%9F-%E5%AF%8C%E9%82%A63%E9%9A%8A%E9%81%AD%E6%AE%83-102500402.html"
+        }
+      ]
+    },
+    {
+      "id": 731,
+      "org": "科科科技",
+      "mono": "科科",
+      "sub_label": "瑞奧",
+      "sector": "it",
+      "status": "confirmed",
+      "mops_code": "6950",
+      "disclosed_date": "2026-12-17",
+      "date_label": "",
+      "summary": "子公司瑞奧營運之服務後台遭外部攻擊，部分使用者個人資料遭未經授權存取。已阻斷異常路徑、修補系統並加強反詐騙宣導，且已通報主管機關。",
+      "note": "瑞奧暫停受影響系統功能並將通知當事人",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=60829&SPOKE_DATE=20261217&COMPANY_ID=6950\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:00:45.317Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=60829&SPOKE_DATE=20261217&COMPANY_ID=6950"
+        }
+      ]
+    },
+    {
+      "id": 732,
+      "org": "趨勢科技",
+      "mono": "趨勢",
+      "sub_label": "合作夥伴入口網站",
+      "sector": "it",
+      "status": "confirmed",
+      "mops_code": "",
+      "disclosed_date": "2026-12-17",
+      "date_label": "",
+      "summary": "趨勢科技合作夥伴入口網站遭攻擊者利用微軟漏洞入侵，導致部分合作夥伴個人資料外洩，公司已進行處理並持續調查。",
+      "note": "12/17 傳遭微軟漏洞入侵",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"蕃新聞\",\"url\":\"https://n.yam.com/Article/20261217479165\"},{\"label\":\"商傳媒 - S…\",\"url\":\"https://sunmedia.tw/news/technology/1797460701-%E8%B6%A8%E5%8B%A2%E7%A7%91%E6%8A%80%E9%81%AD%E5%BE%AE%E8%BB%9F%E6%BC%8F%E6%B4%9E%E5%85%A5%E4%BE%B5%E3%80%80%E5%90%88%E4%BD%9C%E5%A4%A5%E4%BC%B4%E5%85%A5%E5%8F%A3%E7%B6%B2%E7%AB%99%E5%80%8B%E8%B3%87%E5%A4%96%E6%B4%A9\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:14:49.639Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "蕃新聞",
+          "url": "https://n.yam.com/Article/20261217479165"
+        },
+        {
+          "label": "商傳媒 - S…",
+          "url": "https://sunmedia.tw/news/technology/1797460701-%E8%B6%A8%E5%8B%A2%E7%A7%91%E6%8A%80%E9%81%AD%E5%BE%AE%E8%BB%9F%E6%BC%8F%E6%B4%9E%E5%85%A5%E4%BE%B5%E3%80%80%E5%90%88%E4%BD%9C%E5%A4%A5%E4%BC%B4%E5%85%A5%E5%8F%A3%E7%B6%B2%E7%AB%99%E5%80%8B%E8%B3%87%E5%A4%96%E6%B4%A9"
+        }
+      ]
+    },
+    {
+      "id": 733,
+      "org": "大同",
+      "mono": "大同",
+      "sub_label": "群曜數位科技",
+      "sector": "mfg",
+      "status": "confirmed",
+      "mops_code": "2371",
+      "disclosed_date": "2026-12-17",
+      "date_label": "",
+      "summary": "子公司群曜使用的委外人資管理系統因身分驗證與權限控管弱點遭第三方利用，12名員工個資遭未經授權存取及異動。弱點已修復，仍在確認受影響資料，並已通報主管機關。",
+      "note": "12/17 發布重訊，持續檢視異常存取紀錄；12/18 系統漏洞已完成修復",
+      "affected_count": 12,
+      "chain_from": "委外人力資源管理系統供應商",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=173318&SPOKE_DATE=20261217&COMPANY_ID=2371\"},{\"label\":\"富聯網\",\"url\":\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTFVBUHhpNTFzaWtVOGpudXZYRWgzekxnRzloVURtR3pEcjFZLXo1N1g2bW5UTW5Xa1ZucXlaSEk5cnBteUh4YjVUa3VIRG1HZXVLV2dTZ3lQenVRMjY2RTZETmh5LUZOQlk4YlBySm1hZHBaRlZsTXVCR1NSZXpPZjdYODdYZmxz?oc=5\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/181460\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:00:45.317Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=173318&SPOKE_DATE=20261217&COMPANY_ID=2371"
+        },
+        {
+          "label": "富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTFVBUHhpNTFzaWtVOGpudXZYRWgzekxnRzloVURtR3pEcjFZLXo1N1g2bW5UTW5Xa1ZucXlaSEk5cnBteUh4YjVUa3VIRG1HZXVLV2dTZ3lQenVRMjY2RTZETmh5LUZOQlk4YlBySm1hZHBaRlZsTXVCR1NSZXpPZjdYODdYZmxz?oc=5"
+        },
+        {
+          "label": "iThome",
+          "url": "https://www.ithome.com.tw/news/181460"
+        }
+      ]
+    },
+    {
+      "id": 734,
+      "org": "寬宏藝術",
+      "mono": "寬宏",
+      "sub_label": "寬宏售票",
+      "sector": "travel",
+      "status": "investigating",
+      "mops_code": "6596",
+      "disclosed_date": "2026-12-17",
+      "date_label": "",
+      "summary": "委外宏碁資訊營運的寬宏售票疑有會員資料遭未經授權存取，不含信用卡及付款資訊；已阻斷、強化系統並重設會員密碼，加強反詐騙宣導。",
+      "note": "12/17 會員密碼已重設；12/20 提醒慎防假客服詐騙",
+      "affected_count": null,
+      "chain_from": "宏碁資訊",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=191612&SPOKE_DATE=20261217&COMPANY_ID=6596\"},{\"label\":\"富聯網\",\"url\":\"https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2459932002&PU=1002\"},{\"label\":\"報新聞 Meg…\",\"url\":\"https://news.pchome.com.tw/living/meganews/20261220/index-79772770361334335009.html\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:14:49.640Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=191612&SPOKE_DATE=20261217&COMPANY_ID=6596"
+        },
+        {
+          "label": "富聯網",
+          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2459932002&PU=1002"
+        },
+        {
+          "label": "報新聞 Meg…",
+          "url": "https://news.pchome.com.tw/living/meganews/20261220/index-79772770361334335009.html"
+        }
+      ]
+    },
+    {
+      "id": 735,
+      "org": "台智雲",
+      "mono": "台智雲",
+      "sub_label": "會員中心",
+      "sector": "it",
+      "status": "investigating",
+      "mops_code": "7735",
+      "disclosed_date": "2026-12-17",
+      "date_label": "",
+      "summary": "會員中心遭外部攻擊導致資料被覆蓋，公司已啟動資安應變、阻斷攻擊並通報受影響用戶，尚未發現攻擊範圍擴大，持續調查與強化防護。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=201156&SPOKE_DATE=20261217&COMPANY_ID=7735\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:00:45.317Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=201156&SPOKE_DATE=20261217&COMPANY_ID=7735"
+        }
+      ]
+    },
+    {
+      "id": 736,
+      "org": "PressPlay",
+      "mono": "PressPl",
+      "sub_label": "後台",
+      "sector": "it",
+      "status": "confirmed",
+      "mops_code": "",
+      "disclosed_date": "2026-12-17",
+      "date_label": "",
+      "summary": "訂閱制內容平台 PressPlay 後台遭駭客入侵，部分會員個資遭存取，公司已展開調查並處理後續。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "14px",
+      "sources_json": "[{\"label\":\"科技新報\",\"url\":\"https://infosecu.technews.tw/2026/12/17/pressplay-suffered-a-data-breach\"},{\"label\":\"TechRit…\",\"url\":\"https://www.techritual.com/security/pressplay-2026-12/\"},{\"label\":\"LINE TODAY\",\"url\":\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EaC1FTWtrU0JkMDlOOG5JS2lyMXQ2cVRsQmJjYWpRQ3ZYM0s0UkVFb0JydWxhX3pUSzJzYmtZZmI4TWtuRkhWYW9hVjRELTNuRVVSTlZSN3BTc2FqQTE0aXZvY3Q?oc=5\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:14:49.641Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "科技新報",
+          "url": "https://infosecu.technews.tw/2026/12/17/pressplay-suffered-a-data-breach"
+        },
+        {
+          "label": "TechRit…",
+          "url": "https://www.techritual.com/security/pressplay-2026-12/"
+        },
+        {
+          "label": "LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EaC1FTWtrU0JkMDlOOG5JS2lyMXQ2cVRsQmJjYWpRQ3ZYM0s0UkVFb0JydWxhX3pUSzJzYmtZZmI4TWtuRkhWYW9hVjRELTNuRVVSTlZSN3BTc2FqQTE0aXZvY3Q?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 737,
+      "org": "鴻昇證券",
+      "mono": "鴻昇",
+      "sub_label": "",
+      "sector": "fin",
+      "status": "investigating",
+      "mops_code": "",
+      "disclosed_date": "2026-12-21",
+      "date_label": "",
+      "summary": "鴻昇證券爆出未經授權交易事件，客戶帳戶疑遭人冒用下單。方保僑指影響已超越一般資料外洩，觸及市場交易秩序。",
+      "note": "12/21 方保僑稱事件已觸及市場秩序",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"TechRit…\",\"url\":\"https://www.techritual.com/security/news/security-news-939810443/\"},{\"label\":\"TechRit…\",\"url\":\"https://www.techritual.com/security/news/security-news-901272909/\"},{\"label\":\"星島頭條\",\"url\":\"https://www.stheadline.com/realtime-finance/3649891/%E6%9C%AC%E6%B8%AF%E5%88%B8%E5%95%86%E9%9B%86%E9%AB%94%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-%E7%B9%9E%E9%81%8E%E9%A9%97%E8%AD%89%E7%9F%AD%E6%99%82%E9%96%93%E5%85%A7%E7%8B%82%E6%8E%83%E8%82%A1-%E6%9B%B4%E7%B2%BE%E6%BA%96%E5%A4%A7%E9%87%8F%E6%95%A3%E8%B2%A8-%E9%B4%BB%E6%98%87%E8%AD%89%E5%88%B8%E7%B1%B2%E7%9B%A3%E7%AE%A1%E5%91%A8%E4%B8%80%E5%89%8D%E5%87%8D%E7%B5%90%E8%B3%AC%E6%88%B6%E8%AA%BF%E6%9F%A5\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:14:49.643Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "TechRit…",
+          "url": "https://www.techritual.com/security/news/security-news-939810443/"
+        },
+        {
+          "label": "TechRit…",
+          "url": "https://www.techritual.com/security/news/security-news-901272909/"
+        },
+        {
+          "label": "星島頭條",
+          "url": "https://www.stheadline.com/realtime-finance/3649891/%E6%9C%AC%E6%B8%AF%E5%88%B8%E5%95%86%E9%9B%86%E9%AB%94%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-%E7%B9%9E%E9%81%8E%E9%A9%97%E8%AD%89%E7%9F%AD%E6%99%82%E9%96%93%E5%85%A7%E7%8B%82%E6%8E%83%E8%82%A1-%E6%9B%B4%E7%B2%BE%E6%BA%96%E5%A4%A7%E9%87%8F%E6%95%A3%E8%B2%A8-%E9%B4%BB%E6%98%87%E8%AD%89%E5%88%B8%E7%B1%B2%E7%9B%A3%E7%AE%A1%E5%91%A8%E4%B8%80%E5%89%8D%E5%87%8D%E7%B5%90%E8%B3%AC%E6%88%B6%E8%AA%BF%E6%9F%A5"
+        }
+      ]
+    },
+    {
+      "id": 738,
+      "org": "美好證",
+      "mono": "美好證",
+      "sub_label": "",
+      "sector": "fin",
+      "status": "investigating",
+      "mops_code": "6021",
+      "disclosed_date": "2026-12-21",
+      "date_label": "",
+      "summary": "部分網路服務疑似遭駭客攻擊，公司已啟動防禦措施、進行資安鑑識並通報主管機關，評估營運不受影響，是否有資料外洩尚未說明。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=172732&SPOKE_DATE=20261221&COMPANY_ID=6021\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:00:45.317Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=172732&SPOKE_DATE=20261221&COMPANY_ID=6021"
+        }
+      ]
+    },
+    {
+      "id": 739,
+      "org": "同致",
+      "mono": "同致",
+      "sub_label": "",
+      "sector": "tech",
+      "status": "investigating",
+      "mops_code": "3552",
+      "disclosed_date": "2026-12-21",
+      "date_label": "",
+      "summary": "部分資訊系統遭外部網路攻擊，公司啟動應變並主動中斷對外網路，對外資訊服務中斷；生產出貨正常，是否外洩仍調查中。",
+      "note": "12/21 生產及出貨作業維持正常",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=190912&SPOKE_DATE=20261221&COMPANY_ID=3552\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:00:45.317Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=190912&SPOKE_DATE=20261221&COMPANY_ID=3552"
+        }
+      ]
+    },
+    {
+      "id": 740,
+      "org": "揚秦（麥味登）",
+      "mono": "揚秦",
+      "sub_label": "",
+      "sector": "travel",
+      "status": "confirmed",
+      "mops_code": "2755",
+      "disclosed_date": "2026-12-23",
+      "date_label": "",
+      "summary": "系統遭不明第三方入侵，部分會員資料遭未經授權存取，未涉姓名、身分證字號及信用卡號；已通報主管機關並加強反詐騙宣導，後續將進行資安鑑識。",
+      "note": "已通報主管機關並加強反詐騙宣導；已透過APP推播通知會員提高警覺；未涉姓名、身分證字號及信用卡號；12/23委託專業機構進行資安鑑識",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=170016&SPOKE_DATE=20261223&COMPANY_ID=2755\"},{\"label\":\"富聯網\",\"url\":\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVklDZmVpUjI3bERpSEpjOXJKV0RKcDJyS1h1VmdLaUUyWmJTaVNxdkVhVU1rM3JLZnNTVXY4NEZXNG81cEpoSUFjdlIwRmZ1THUxVVNNUGtkVjFqNmlzWXlVTDZvOXhySFZNajIxamJoZHZIQmZZOTVmbXl4ZUJHNktVRFp4U2p2?oc=5\"},{\"label\":\"富聯網\",\"url\":\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGxqUThlZ1RQTGZ3MXR4aXkwV1REVVJNQ1FELWU4WWs5c3RMWk9iZ1YzZlRuZlN1N2V2NDg1dmYyVHYwOUdZdklXR2pocVlQM19OOE1SN2Y0TXVHeENjRFFDMkdldU1NOGVDNGkxTnVWdTR1Z0dBUDJCMWNRTm9qNjA5emdHa2Y1?oc=5\"},{\"label\":\"TechRit…\",\"url\":\"https://www.techritual.com/security/news/tw-911154310/\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:14:49.644Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=170016&SPOKE_DATE=20261223&COMPANY_ID=2755"
+        },
+        {
+          "label": "富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVklDZmVpUjI3bERpSEpjOXJKV0RKcDJyS1h1VmdLaUUyWmJTaVNxdkVhVU1rM3JLZnNTVXY4NEZXNG81cEpoSUFjdlIwRmZ1THUxVVNNUGtkVjFqNmlzWXlVTDZvOXhySFZNajIxamJoZHZIQmZZOTVmbXl4ZUJHNktVRFp4U2p2?oc=5"
+        },
+        {
+          "label": "富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGxqUThlZ1RQTGZ3MXR4aXkwV1REVVJNQ1FELWU4WWs5c3RMWk9iZ1YzZlRuZlN1N2V2NDg1dmYyVHYwOUdZdklXR2pocVlQM19OOE1SN2Y0TXVHeENjRFFDMkdldU1NOGVDNGkxTnVWdTR1Z0dBUDJCMWNRTm9qNjA5emdHa2Y1?oc=5"
+        },
+        {
+          "label": "TechRit…",
+          "url": "https://www.techritual.com/security/news/tw-911154310/"
+        }
+      ]
+    },
+    {
+      "id": 741,
+      "org": "宜鼎",
+      "mono": "宜鼎",
+      "sub_label": "",
+      "sector": "tech",
+      "status": "confirmed",
+      "mops_code": "5289",
+      "disclosed_date": "2026-12-23",
+      "date_label": "",
+      "summary": "部分資訊系統遭外部網路攻擊,履歷資料、員工姓名及公務電子郵箱地址遭未經授權存取,部分系統服務一度中斷,目前陸續恢復,已委請外部團隊調查。",
+      "note": "12/23 已更換相關認證資訊；12/23 評估對財務業務尚無重大影響",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=195456&SPOKE_DATE=20261223&COMPANY_ID=5289\"},{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7240/9958857\"},{\"label\":\"TechRit…\",\"url\":\"https://www.techritual.com/security/news/tw-941638370/\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:14:49.645Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=195456&SPOKE_DATE=20261223&COMPANY_ID=5289"
+        },
+        {
+          "label": "聯合",
+          "url": "https://udn.com/news/story/7240/9958857"
+        },
+        {
+          "label": "TechRit…",
+          "url": "https://www.techritual.com/security/news/tw-941638370/"
+        }
+      ]
+    },
+    {
+      "id": 742,
+      "org": "研華",
+      "mono": "研華",
+      "sub_label": "",
+      "sector": "tech",
+      "status": "investigating",
+      "mops_code": "2395",
+      "disclosed_date": "2026-12-23",
+      "date_label": "",
+      "summary": "遭受網路攻擊，發現異常後啟動資安應變機制，進行系統調查與隔離，已停用帳號、更換憑證並清除惡意程式，未影響營運，外洩與否未說明。",
+      "note": "12/23 已停用帳號、更換憑證並清除惡意程式；12/24 勒索組織宣稱握有1TB資料；12/24 發重訊證實資安事件",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=201737&SPOKE_DATE=20261223&COMPANY_ID=2395\"},{\"label\":\"Yahoo股市\",\"url\":\"https://tw.stock.yahoo.com/news/%E7%8D%A8%E5%AE%B6-%E7%A0%94%E8%8F%AF%E5%8F%88%E9%81%AD%E9%A7%AD%E5%AE%A2%E5%8B%92%E7%B4%A2-1tb%E8%B3%87%E6%96%99-%E6%81%90%E5%A4%96%E6%B4%A9-065719292.html\"},{\"label\":\"TVBS\",\"url\":\"https://news.tvbs.com.tw/local/4069749\"},{\"label\":\"TechRit…\",\"url\":\"https://www.techritual.com/security/news/tw-910673398/\"}]",
+      "created_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:14:49.647Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "MOPS",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=201737&SPOKE_DATE=20261223&COMPANY_ID=2395"
+        },
+        {
+          "label": "Yahoo股市",
+          "url": "https://tw.stock.yahoo.com/news/%E7%8D%A8%E5%AE%B6-%E7%A0%94%E8%8F%AF%E5%8F%88%E9%81%AD%E9%A7%AD%E5%AE%A2%E5%8B%92%E7%B4%A2-1tb%E8%B3%87%E6%96%99-%E6%81%90%E5%A4%96%E6%B4%A9-065719292.html"
+        },
+        {
+          "label": "TVBS",
+          "url": "https://news.tvbs.com.tw/local/4069749"
+        },
+        {
+          "label": "TechRit…",
+          "url": "https://www.techritual.com/security/news/tw-910673398/"
         }
       ]
     }
