@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-24T06:19:06.090Z",
+  "exported_at": "2026-12-24T06:58:20.236Z",
   "total": 270,
   "items": [
     {
@@ -2685,9 +2685,9 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=224533&SPOKE_DATE=20260909&COMPANY_ID=2640\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=220057&SPOKE_DATE=20261118&COMPANY_ID=2640\"},{\"label\":\"富聯網\",\"url\":\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZmdWZlJzX1hDRUxCdjduRHl3UGFIX29uT29JTkJtWjhsRlZIU1Ntc2NHdzRmWDNuWVdsdWV6YWJjM2lPUHNZR0xEaXFqZ3BrcTR0MGIxQmtqTDB4c2NoN09WczFyTUNkM0tGdWxpNGcxMFBxWG41OGxlQjZINjBCNGU4R2xsa3dC?oc=5\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180662\"}]",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=224533&SPOKE_DATE=20260909&COMPANY_ID=2640\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=220057&SPOKE_DATE=20261118&COMPANY_ID=2640\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180662\"},{\"label\":\"非凡新聞\",\"url\":\"https://news.ustv.com.tw/companynews/257138\"},{\"label\":\"鉅亨網\",\"url\":\"https://anuenews.cnyes.com/news/id/6602511\"},{\"label\":\"國家資通安全研究院資安週報\",\"url\":\"https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/cybersecuritynews/aa199d75-a832-49b5-b139-5fa300f65cbc/\"},{\"label\":\"鉅亨網\",\"url\":\"https://news.cnyes.com/news/id/6602511\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:01:23.478Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
@@ -2699,12 +2699,24 @@
           "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=220057&SPOKE_DATE=20261118&COMPANY_ID=2640"
         },
         {
-          "label": "富聯網",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZmdWZlJzX1hDRUxCdjduRHl3UGFIX29uT29JTkJtWjhsRlZIU1Ntc2NHdzRmWDNuWVdsdWV6YWJjM2lPUHNZR0xEaXFqZ3BrcTR0MGIxQmtqTDB4c2NoN09WczFyTUNkM0tGdWxpNGcxMFBxWG41OGxlQjZINjBCNGU4R2xsa3dC?oc=5"
-        },
-        {
           "label": "iThome",
           "url": "https://www.ithome.com.tw/news/180662"
+        },
+        {
+          "label": "非凡新聞",
+          "url": "https://news.ustv.com.tw/companynews/257138"
+        },
+        {
+          "label": "鉅亨網",
+          "url": "https://anuenews.cnyes.com/news/id/6602511"
+        },
+        {
+          "label": "國家資通安全研究院資安週報",
+          "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/cybersecuritynews/aa199d75-a832-49b5-b139-5fa300f65cbc/"
+        },
+        {
+          "label": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6602511"
         }
       ]
     },
@@ -2983,9 +2995,9 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "15px",
-      "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/179287\"},{\"label\":\"三立\",\"url\":\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE05TXJhNFJwcTdKY0NPVEdqa0gzRmJWaU16Unpxb0V0QWRDWXdxcjJWUlVxRDJUYmdkLVY2Zko2d2tUbFI1Y3JtUg?oc=5\"}]",
+      "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/179287\"},{\"label\":\"鏡週刊\",\"url\":\"https://www.mirrordaily.news/story/88721\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:01:23.478Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
@@ -2993,8 +3005,8 @@
           "url": "https://www.ithome.com.tw/news/179287"
         },
         {
-          "label": "三立",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05TXJhNFJwcTdKY0NPVEdqa0gzRmJWaU16Unpxb0V0QWRDWXdxcjJWUlVxRDJUYmdkLVY2Zko2d2tUbFI1Y3JtUg?oc=5"
+          "label": "鏡週刊",
+          "url": "https://www.mirrordaily.news/story/88721"
         }
       ]
     },
@@ -3103,9 +3115,9 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "15px",
-      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=174120&SPOKE_DATE=20261001&COMPANY_ID=1259\"},{\"label\":\"Facebook\",\"url\":\"https://news.google.com/rss/articles/CBMixgZBVV95cUxOc3VSUktDY0NiSTNQMlNZZ2hqNDV0TllNS2FjVHpMdWo2NFZWeGxaQjRqaEhaVFN1N1J1MzktN3pNVW1fX1JYX0lqalQzN0p3VlBsT0pGUmNlTmo2dkJERGltZGxaUXlBNVYwalhFeWZHQUE3RUZsWnhsY2VwOVduTlZtbXJWa3I4TVJCUHFWNzNKbmdMRWNCaUNEemFWS0RWMUNZd29raHJNRjYteDNqNHlaUHBtS0tucDk2cWlwV0FGWWNQcDcxSlE4a2lXeHRod25ta2VjYWRtdXRnbzBzQnFNeXJIUFRvUmhOcWVFbVJCMGFDY1pTNkdFaGREbnVyQmtwUWhZanZDYVR3ZlEwTjRiOWp0R0k5WmhXdG1xY0FXY2pSb3lNTFBXcWJlWi1PS3Bvc0pPY2JnaVM0Z1U3Sjd4YVF4Q19ob3lMQ3NybzBxaGJVSE1BTnVJbUNibkpLOUgtQlJLSThwMUpBTHVhdE1sVGFPUFNuWE5ZRmZsWkNRMTVFa1NobVVGaVE5YUx1WHZNNGZjZEdWRmFpT3F6V0tsY3VIWk45dnhuYUo2RjVnYzdCX2MtZjVybmNSeklaaFlHYkdJZUZBb0pIbmxYVzBXbEhSbm55bnVPMVY4cFdmbGFjNHkyQ1huV1NVYWdmaktMU0xfeFVVS0I1VmxUeHhYVnQwaEtCMVNkSWFNNl9wLVJ4elFnV2VWWkx2cGxGOVdCaC1FdHNwaEZYQV9KQXE2MkRYWVc5N3JEN0huNFBQMEdzZ0Z2RGhaZVMtb2c1MTg1R0x0OWxwLWg3R3N0UW1sRm91bDB3ZzdMd3hlUWRuVjdpcTZXT2daSzJDelZXc0NvdnV2NEJ6bHhvYU5NbDk5RlZrLWgydmlKWTk3YVVabXdZbVVEb0dSRlJENmotT2wyZTEzQ0ZsbHVSdTFiTEh3d0NVVktQaGV5dEljWmRUbHo2cGVsWG1xR291by1jZU5ldVVaVXlVRGNBUG1TbFBhNVBZOE9KWFFvbUlWLWlHd2pBNEZpSkh5OEZ6anZnVWtnRGRsb1U5SVlqaW15UmhUQ3BBMll1OEhtSUNFRzc3S2l2c2owTzVxZk50aDFfVWlrVm9B?oc=5\"},{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7238/9789131\"},{\"label\":\"經濟日報\",\"url\":\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBlRmFuUWtUTG1GRnZheDBsZXdPeUVGeVdBdmVhUU5oXzNRLWw0T3oyM3RUZ2hqVWRUNl9VYUpJVG5heVdjcHF2UmlXUGNWM3lHTklpbHRZSGNBLTJyNTZ5RmZVYTRjQkRzMTJ4cWRDRWdRTExiSGc?oc=5\"}]",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=174120&SPOKE_DATE=20261001&COMPANY_ID=1259\"},{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7238/9789131\"},{\"label\":\"經濟日報\",\"url\":\"https://money.udn.com/money/story/122328/9907021\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:26:37.173Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
@@ -3113,16 +3125,12 @@
           "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=174120&SPOKE_DATE=20261001&COMPANY_ID=1259"
         },
         {
-          "label": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMixgZBVV95cUxOc3VSUktDY0NiSTNQMlNZZ2hqNDV0TllNS2FjVHpMdWo2NFZWeGxaQjRqaEhaVFN1N1J1MzktN3pNVW1fX1JYX0lqalQzN0p3VlBsT0pGUmNlTmo2dkJERGltZGxaUXlBNVYwalhFeWZHQUE3RUZsWnhsY2VwOVduTlZtbXJWa3I4TVJCUHFWNzNKbmdMRWNCaUNEemFWS0RWMUNZd29raHJNRjYteDNqNHlaUHBtS0tucDk2cWlwV0FGWWNQcDcxSlE4a2lXeHRod25ta2VjYWRtdXRnbzBzQnFNeXJIUFRvUmhOcWVFbVJCMGFDY1pTNkdFaGREbnVyQmtwUWhZanZDYVR3ZlEwTjRiOWp0R0k5WmhXdG1xY0FXY2pSb3lNTFBXcWJlWi1PS3Bvc0pPY2JnaVM0Z1U3Sjd4YVF4Q19ob3lMQ3NybzBxaGJVSE1BTnVJbUNibkpLOUgtQlJLSThwMUpBTHVhdE1sVGFPUFNuWE5ZRmZsWkNRMTVFa1NobVVGaVE5YUx1WHZNNGZjZEdWRmFpT3F6V0tsY3VIWk45dnhuYUo2RjVnYzdCX2MtZjVybmNSeklaaFlHYkdJZUZBb0pIbmxYVzBXbEhSbm55bnVPMVY4cFdmbGFjNHkyQ1huV1NVYWdmaktMU0xfeFVVS0I1VmxUeHhYVnQwaEtCMVNkSWFNNl9wLVJ4elFnV2VWWkx2cGxGOVdCaC1FdHNwaEZYQV9KQXE2MkRYWVc5N3JEN0huNFBQMEdzZ0Z2RGhaZVMtb2c1MTg1R0x0OWxwLWg3R3N0UW1sRm91bDB3ZzdMd3hlUWRuVjdpcTZXT2daSzJDelZXc0NvdnV2NEJ6bHhvYU5NbDk5RlZrLWgydmlKWTk3YVVabXdZbVVEb0dSRlJENmotT2wyZTEzQ0ZsbHVSdTFiTEh3d0NVVktQaGV5dEljWmRUbHo2cGVsWG1xR291by1jZU5ldVVaVXlVRGNBUG1TbFBhNVBZOE9KWFFvbUlWLWlHd2pBNEZpSkh5OEZ6anZnVWtnRGRsb1U5SVlqaW15UmhUQ3BBMll1OEhtSUNFRzc3S2l2c2owTzVxZk50aDFfVWlrVm9B?oc=5"
-        },
-        {
           "label": "聯合",
           "url": "https://udn.com/news/story/7238/9789131"
         },
         {
           "label": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlRmFuUWtUTG1GRnZheDBsZXdPeUVGeVdBdmVhUU5oXzNRLWw0T3oyM3RUZ2hqVWRUNl9VYUpJVG5heVdjcHF2UmlXUGNWM3lHTklpbHRZSGNBLTJyNTZ5RmZVYTRjQkRzMTJ4cWRDRWdRTExiSGc?oc=5"
+          "url": "https://money.udn.com/money/story/122328/9907021"
         }
       ]
     },
@@ -3719,9 +3727,9 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "15px",
-      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=203228&SPOKE_DATE=20261029&COMPANY_ID=6811\"},{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7240/9845591\"},{\"label\":\"報新聞 Meg…\",\"url\":\"https://news.google.com/rss/articles/CBMi4AJBVV95cUxPUmZvdWVXVG1KQmxhSG1mZ3kyVjVtTE9HbFhnOWZXdnZHNnVTLXhSVmM2R1FRaHlTZHRRMlZLOHZoemhGMUpfa0dySTFxVnk3SWNKSFdzQ0RpanZrSGRQY0pZeVZUWERFRUd5RTlUcnJJRk04V1J6N19jU3dQOG4xY2xKVEJXaTdKQTZnSHUwM05TLUw2UEdIYzA3eFpBV1NrLUFqM3RCenBsVTc0YVN2Sm5kbmQ5WnhaQnYxSjVlLV9TVllkVFc4dGFBcmVxd25YNTVkVW9pX3l6aHY5Zlo4bERKZ1huOHM5UVM3U1E0dXpON3pJRjByTWxjeU4zNUUxQjh5eGl2c0VJeG00bkhVN01vbEdhU1ZuUy02anBnQXo5UHpLeGlGUWNFYU9iWXJ3MXhJcl9hQy1pVFpiYkJwUUVKVjJXaDI2RlJWVUhwY3lkU0lmVDFSYUJIUDlvSHVU?oc=5\"},{\"label\":\"行銷人\",\"url\":\"https://news.google.com/rss/articles/CBMi4AJBVV95cUxNTEZlT1FjSDMxTk1sRzFLSmF3c3gyMGstbTBLRlg0TGNJakFjUWVOVC1Yb25lMUI5T3FaaDlOM1ZENXl3UjczaGRMTlVIY2d5MmFHVmlBWHFjT2xneGZmVkVUcHNvTVRMM3dhYW1WWDZrSFdya1BjTF92SnUxeWJMMnJESkdLY1VWUHh1UTRoT0JSUDFOUENwR1NnNW9TQlVJaXdQVWpPbTN4djlDZzNvaDZfTVU3UV84eFZ1M0VKeXhKMXFDTEt6M1VfOWd2alBWVU5uamhsTkZ1X051c19pUjN5cXpiTUhtaVVLSHRlNkRTVUx0T01kZjVMbjN1Q004SUQ0eTQ4V3NhNkZHclZiZmI3bnFxS1VuRXV0VXFqUk1WREdWcENBQWlyWFcwZUlMS085MDgxTUs0bnA2RHBnczJyREJTMzQtbG9FQ281dXFKVHdnR2xnSlAySGxwZlBm?oc=5\"}]",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=203228&SPOKE_DATE=20261029&COMPANY_ID=6811\"},{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7240/9845591\"},{\"label\":\"鉅亨網\",\"url\":\"https://m.cnyes.com/news/id/6641439\"},{\"label\":\"經濟日報\",\"url\":\"https://money.udn.com/money/story/5612/9845591\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:26:37.189Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
@@ -3733,12 +3741,12 @@
           "url": "https://udn.com/news/story/7240/9845591"
         },
         {
-          "label": "報新聞 Meg…",
-          "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPUmZvdWVXVG1KQmxhSG1mZ3kyVjVtTE9HbFhnOWZXdnZHNnVTLXhSVmM2R1FRaHlTZHRRMlZLOHZoemhGMUpfa0dySTFxVnk3SWNKSFdzQ0RpanZrSGRQY0pZeVZUWERFRUd5RTlUcnJJRk04V1J6N19jU3dQOG4xY2xKVEJXaTdKQTZnSHUwM05TLUw2UEdIYzA3eFpBV1NrLUFqM3RCenBsVTc0YVN2Sm5kbmQ5WnhaQnYxSjVlLV9TVllkVFc4dGFBcmVxd25YNTVkVW9pX3l6aHY5Zlo4bERKZ1huOHM5UVM3U1E0dXpON3pJRjByTWxjeU4zNUUxQjh5eGl2c0VJeG00bkhVN01vbEdhU1ZuUy02anBnQXo5UHpLeGlGUWNFYU9iWXJ3MXhJcl9hQy1pVFpiYkJwUUVKVjJXaDI2RlJWVUhwY3lkU0lmVDFSYUJIUDlvSHVU?oc=5"
+          "label": "鉅亨網",
+          "url": "https://m.cnyes.com/news/id/6641439"
         },
         {
-          "label": "行銷人",
-          "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNTEZlT1FjSDMxTk1sRzFLSmF3c3gyMGstbTBLRlg0TGNJakFjUWVOVC1Yb25lMUI5T3FaaDlOM1ZENXl3UjczaGRMTlVIY2d5MmFHVmlBWHFjT2xneGZmVkVUcHNvTVRMM3dhYW1WWDZrSFdya1BjTF92SnUxeWJMMnJESkdLY1VWUHh1UTRoT0JSUDFOUENwR1NnNW9TQlVJaXdQVWpPbTN4djlDZzNvaDZfTVU3UV84eFZ1M0VKeXhKMXFDTEt6M1VfOWd2alBWVU5uamhsTkZ1X051c19pUjN5cXpiTUhtaVVLSHRlNkRTVUx0T01kZjVMbjN1Q004SUQ0eTQ4V3NhNkZHclZiZmI3bnFxS1VuRXV0VXFqUk1WREdWcENBQWlyWFcwZUlMS085MDgxTUs0bnA2RHBnczJyREJTMzQtbG9FQ281dXFKVHdnR2xnSlAySGxwZlBm?oc=5"
+          "label": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9845591"
         }
       ]
     },
@@ -3835,9 +3843,9 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "14px",
-      "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180213\"},{\"label\":\"LIFE 生活網\",\"url\":\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbld6VVByaFIybDYzYzRURGhhakVVVmdSdmNBTW1uM2xZZTdDdlFwR3Vaa0tSZjZfZWNJQ3AyOVpFWjlBX1Q5UkppNXBaaV9LT01VTFVReVFjNG5rSXJDbXJpMm1TdTMtVUwzS3NlNHRUa3VmRDJuY3hnQjFqQl82WVM5eEZPcV8tZmVuQ1loWWs3dVZFT0RNblFMNEVNQmdEQ2o5M3pwOXJwS1hFZDBEa2pubGItRWEwZGIxeGJtV1BHZGhXUGNTc2E2SDlNY3Fud1JaWnJvdEZnZUtTMGx2Rnd3UkpTcjFjTHZyb3ZBRDF5WnlS?oc=5\"},{\"label\":\"maygodd…\",\"url\":\"https://news.google.com/rss/articles/CBMihgJBVV95cUxQenVvYVlDS3AyU3YxQTNvWXdqdDNsQzNmNmJrcGkyV1VOUktyX2plcC15VDdPWGNodlJ1c1R1N0ZiWmJVelhQS0YxZHVtV3lPbG9EMzNyOWJ0QmJBNGR6YTQ1OHp3dEJrSXFFM190ZDNwdTFIakFUQVFMNlphX1ZzSzUyNUYwSzY1WkFUQXhKdlk1Nm45R1gwcW43WnhrM1VWMk5NY2NWV0czclVqUjR3VlBCdUh2Q2hMa0FaWEMtWmVraGFGRzA5SVNYWk85VWliQkhlOEJmS0k5aWxuRGoxT0pCcTVhMGpQa2pTaF9qVXJCaHNjYVVuVWtwd3RQMlI4VXNSR1p3?oc=5\"}]",
+      "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180213\"},{\"label\":\"CloudForce\",\"url\":\"https://www.cloudforce.tw/insights/taiwan-ecommerce-erp-mailgun-api-key-incidents/\"},{\"label\":\"資安事件懶人包\",\"url\":\"https://usis.com.tw/2026-taiwan-cybersecurity-incidents-november/\"},{\"label\":\"陽明交大資訊技術服務中心\",\"url\":\"https://it.nycu.edu.tw/it/ch/app/data/view?module=nycu0129&id=4054&serno=578304a2-f437-4482-811d-19f71ed6766d\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:01:23.478Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
@@ -3845,12 +3853,16 @@
           "url": "https://www.ithome.com.tw/news/180213"
         },
         {
-          "label": "LIFE 生活網",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbld6VVByaFIybDYzYzRURGhhakVVVmdSdmNBTW1uM2xZZTdDdlFwR3Vaa0tSZjZfZWNJQ3AyOVpFWjlBX1Q5UkppNXBaaV9LT01VTFVReVFjNG5rSXJDbXJpMm1TdTMtVUwzS3NlNHRUa3VmRDJuY3hnQjFqQl82WVM5eEZPcV8tZmVuQ1loWWs3dVZFT0RNblFMNEVNQmdEQ2o5M3pwOXJwS1hFZDBEa2pubGItRWEwZGIxeGJtV1BHZGhXUGNTc2E2SDlNY3Fud1JaWnJvdEZnZUtTMGx2Rnd3UkpTcjFjTHZyb3ZBRDF5WnlS?oc=5"
+          "label": "CloudForce",
+          "url": "https://www.cloudforce.tw/insights/taiwan-ecommerce-erp-mailgun-api-key-incidents/"
         },
         {
-          "label": "maygodd…",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQenVvYVlDS3AyU3YxQTNvWXdqdDNsQzNmNmJrcGkyV1VOUktyX2plcC15VDdPWGNodlJ1c1R1N0ZiWmJVelhQS0YxZHVtV3lPbG9EMzNyOWJ0QmJBNGR6YTQ1OHp3dEJrSXFFM190ZDNwdTFIakFUQVFMNlphX1ZzSzUyNUYwSzY1WkFUQXhKdlk1Nm45R1gwcW43WnhrM1VWMk5NY2NWV0czclVqUjR3VlBCdUh2Q2hMa0FaWEMtWmVraGFGRzA5SVNYWk85VWliQkhlOEJmS0k5aWxuRGoxT0pCcTVhMGpQa2pTaF9qVXJCaHNjYVVuVWtwd3RQMlI4VXNSR1p3?oc=5"
+          "label": "資安事件懶人包",
+          "url": "https://usis.com.tw/2026-taiwan-cybersecurity-incidents-november/"
+        },
+        {
+          "label": "陽明交大資訊技術服務中心",
+          "url": "https://it.nycu.edu.tw/it/ch/app/data/view?module=nycu0129&id=4054&serno=578304a2-f437-4482-811d-19f71ed6766d"
         }
       ]
     },
@@ -4565,9 +4577,9 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"東森\",\"url\":\"https://news.ebc.net.tw/news/society/579816\"},{\"label\":\"鏡週刊\",\"url\":\"https://www.mirrormedia.mg/story/20261110edi020\"},{\"label\":\"Newtalk\",\"url\":\"https://newtalk.tw/news/view/2026-11-10/1070287\"},{\"label\":\"鏡新聞\",\"url\":\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBldE1LVDE4Qi1xdTRiZjdPd0hOZk5POXdERHhtUzVLcTdCUF9CTHBfRkxjeXYtaE5VekpVZlAwYU1ENlQ0VHl1RFdmeVlSOUxIQlpiVmVYQ2hFeGpIb3fSAV5BVV95cUxQZXRNS1QxOEItcXU0YmY3T3dITmZOTzl3RER4bVM1S3E3QlBfQkxwX0ZMY3l2LWhOVXpKVWZQMGFNRDZUNFR5dURXZnlZUjlMSEJaYlZlWENoRXhqSG93?oc=5\"}]",
+      "sources_json": "[{\"label\":\"東森\",\"url\":\"https://news.ebc.net.tw/news/society/579816\"},{\"label\":\"鏡週刊\",\"url\":\"https://www.mirrormedia.mg/story/20261110edi020\"},{\"label\":\"Newtalk\",\"url\":\"https://newtalk.tw/news/view/2026-11-10/1070287\"},{\"label\":\"鏡新聞\",\"url\":\"https://www.mnews.tw/story/mm-20261113-178fin-153605\"},{\"label\":\"經濟日報\",\"url\":\"https://money.udn.com/money/story/5612/9877444\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:26:37.220Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
@@ -4584,7 +4596,11 @@
         },
         {
           "label": "鏡新聞",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBldE1LVDE4Qi1xdTRiZjdPd0hOZk5POXdERHhtUzVLcTdCUF9CTHBfRkxjeXYtaE5VekpVZlAwYU1ENlQ0VHl1RFdmeVlSOUxIQlpiVmVYQ2hFeGpIb3fSAV5BVV95cUxQZXRNS1QxOEItcXU0YmY3T3dITmZOTzl3RER4bVM1S3E3QlBfQkxwX0ZMY3l2LWhOVXpKVWZQMGFNRDZUNFR5dURXZnlZUjlMSEJaYlZlWENoRXhqSG93?oc=5"
+          "url": "https://www.mnews.tw/story/mm-20261113-178fin-153605"
+        },
+        {
+          "label": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9877444"
         }
       ]
     },
@@ -4603,9 +4619,9 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180384\"},{\"label\":\"LINE TODAY\",\"url\":\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE80Mk9rWHlVZU5WLVk1SzdkUUdKdlUzNEVQcHRVOTlSbmE0MmdpLTY1TVIwbUVYNUpJakNrZ3g3V1YtVXUyS2Jqa19tMVN6NDA2eHRrTlZB?oc=5\"},{\"label\":\"國際特赦\",\"url\":\"https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0REhZRDlrRHRyS0dMRXZiMVNnR1RhMlpIQjZUUVpZdHFudVdBbGRqWkJiRE9MZXc1S2ZNUk53TF9kOHlmNUgzLQ?oc=5\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180438\"}]",
+      "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180384\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180438\"},{\"label\":\"netiCRM官方說明\",\"url\":\"https://neticrm.tw/20261109-incident-update\"},{\"label\":\"國際特赦組織台灣分會\",\"url\":\"https://www.amnesty.tw/node/25231\"},{\"label\":\"台灣人工智慧學校\",\"url\":\"https://aiacademy.tw/news-neticrm-security-incident-statement/\"},{\"label\":\"數位時代\",\"url\":\"https://www.bnext.com.tw/article/93012/neticrm-breach-nonprofit-donor-data\"},{\"label\":\"聯合新聞網\",\"url\":\"https://udn.com/news/story/7266/9875207\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:01:23.478Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
@@ -4613,16 +4629,28 @@
           "url": "https://www.ithome.com.tw/news/180384"
         },
         {
-          "label": "LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80Mk9rWHlVZU5WLVk1SzdkUUdKdlUzNEVQcHRVOTlSbmE0MmdpLTY1TVIwbUVYNUpJakNrZ3g3V1YtVXUyS2Jqa19tMVN6NDA2eHRrTlZB?oc=5"
-        },
-        {
-          "label": "國際特赦",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0REhZRDlrRHRyS0dMRXZiMVNnR1RhMlpIQjZUUVpZdHFudVdBbGRqWkJiRE9MZXc1S2ZNUk53TF9kOHlmNUgzLQ?oc=5"
-        },
-        {
           "label": "iThome",
           "url": "https://www.ithome.com.tw/news/180438"
+        },
+        {
+          "label": "netiCRM官方說明",
+          "url": "https://neticrm.tw/20261109-incident-update"
+        },
+        {
+          "label": "國際特赦組織台灣分會",
+          "url": "https://www.amnesty.tw/node/25231"
+        },
+        {
+          "label": "台灣人工智慧學校",
+          "url": "https://aiacademy.tw/news-neticrm-security-incident-statement/"
+        },
+        {
+          "label": "數位時代",
+          "url": "https://www.bnext.com.tw/article/93012/neticrm-breach-nonprofit-donor-data"
+        },
+        {
+          "label": "聯合新聞網",
+          "url": "https://udn.com/news/story/7266/9875207"
         }
       ]
     },
@@ -5003,9 +5031,9 @@
       "affected_count": 141,
       "chain_from": "CYBERBIZ",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=155531&SPOKE_DATE=20261112&COMPANY_ID=2207\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180482\"},{\"label\":\"聚財網\",\"url\":\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE85dWtGalpubW9WVExLMFMtWHVRUGNMaEEwSGViRmtkTmZpUkxzWTJDZlNBTkk1SDI0eENRZnRTTllxRjZxNGQ5d1NueFQ?oc=5\"}]",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=155531&SPOKE_DATE=20261112&COMPANY_ID=2207\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180482\"},{\"label\":\"國家資通安全研究院資安週報\",\"url\":\"https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/cybersecuritynews/94af2b1a-c97a-4c9b-a6b1-248d220caf9d/\"},{\"label\":\"MoneyDJ\",\"url\":\"https://m.moneydj.com/f1a.aspx?a=A3DEC530-B823-4D34-AA61-327F301CEF68\"},{\"label\":\"Yahoo股市\",\"url\":\"https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%92%8C%E6%B3%B0%E8%BB%8A%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E5%92%8C%E6%B3%B0%E6%9C%8D%E5%8B%99%E8%A1%8C%E9%8A%B7-%E8%82%A1-%E5%85%AC%E5%8F%B8%E5%85%AC%E5%91%8A%E8%AA%AA%E6%98%8E%E7%B7%9A%E4%B8%8A%E5%95%86%E5%BA%97%E5%B9%B3%E5%8F%B0%E5%A7%94%E5%A4%96%E6%9C%8D%E5%8B%99%E5%BB%A0%E5%95%86%E8%B3%87%E5%AE%89%E4%BA%8B%E4%BB%B6-081913838.html\"},{\"label\":\"聚財網\",\"url\":\"https://news.wearn.com/c2145521.html\"},{\"label\":\"3Q產業快訊\",\"url\":\"https://www.motoway.tw/news/2026-11-14\"},{\"label\":\"USIS\",\"url\":\"https://usis.com.tw/2026-data-breach-iso-27701/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:01:23.478Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
@@ -5017,8 +5045,28 @@
           "url": "https://www.ithome.com.tw/news/180482"
         },
         {
+          "label": "國家資通安全研究院資安週報",
+          "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/cybersecuritynews/94af2b1a-c97a-4c9b-a6b1-248d220caf9d/"
+        },
+        {
+          "label": "MoneyDJ",
+          "url": "https://m.moneydj.com/f1a.aspx?a=A3DEC530-B823-4D34-AA61-327F301CEF68"
+        },
+        {
+          "label": "Yahoo股市",
+          "url": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%92%8C%E6%B3%B0%E8%BB%8A%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E5%92%8C%E6%B3%B0%E6%9C%8D%E5%8B%99%E8%A1%8C%E9%8A%B7-%E8%82%A1-%E5%85%AC%E5%8F%B8%E5%85%AC%E5%91%8A%E8%AA%AA%E6%98%8E%E7%B7%9A%E4%B8%8A%E5%95%86%E5%BA%97%E5%B9%B3%E5%8F%B0%E5%A7%94%E5%A4%96%E6%9C%8D%E5%8B%99%E5%BB%A0%E5%95%86%E8%B3%87%E5%AE%89%E4%BA%8B%E4%BB%B6-081913838.html"
+        },
+        {
           "label": "聚財網",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE85dWtGalpubW9WVExLMFMtWHVRUGNMaEEwSGViRmtkTmZpUkxzWTJDZlNBTkk1SDI0eENRZnRTTllxRjZxNGQ5d1NueFQ?oc=5"
+          "url": "https://news.wearn.com/c2145521.html"
+        },
+        {
+          "label": "3Q產業快訊",
+          "url": "https://www.motoway.tw/news/2026-11-14"
+        },
+        {
+          "label": "USIS",
+          "url": "https://usis.com.tw/2026-data-breach-iso-27701/"
         }
       ]
     },
@@ -5109,9 +5157,9 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=182731&SPOKE_DATE=20261112&COMPANY_ID=3702\"},{\"label\":\"自由\",\"url\":\"https://ec.ltn.com.tw/article/breakingnews/5638876\"},{\"label\":\"自由\",\"url\":\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBenZka0RFdUxTU2VnM1FaMWpid1BmSzhtMERON0JCZTFhMTZKWWhsZ0owV0dtT1pmeUhaaEczUVFrdjBpWjBWVmlKTGpuS1ROZ3czbGpuaDM?oc=5\"},{\"label\":\"富聯網\",\"url\":\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeUhYMjJvcDdSdVptWlNpQjBpVTNoZmlhaWk3ZWMwM0tvUDB4ejVWNGdCVTVjMHQxMTF1VW5Lenk2ajZyVXh4WU5UQndTUjc2aDk3cmlWMVViZUotLUR0QWpEVW14a3Y1M3gtLWVqYnNCZnZScHNRLUNZUlhwd3dqdl82VDBabG5Y?oc=5\"}]",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=182731&SPOKE_DATE=20261112&COMPANY_ID=3702\"},{\"label\":\"自由\",\"url\":\"https://ec.ltn.com.tw/article/breakingnews/5638876\"},{\"label\":\"MoneyDJ\",\"url\":\"https://m.moneydj.com/news/twStock/51bb1aec-f730-4566-83d7-34a2467d4d00\"},{\"label\":\"大聯大控股公告\",\"url\":\"https://www.wpgholdings.com/investors_msg/detail/zhtw/resolved/3125\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:28:17.602Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
@@ -5123,12 +5171,12 @@
           "url": "https://ec.ltn.com.tw/article/breakingnews/5638876"
         },
         {
-          "label": "自由",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBenZka0RFdUxTU2VnM1FaMWpid1BmSzhtMERON0JCZTFhMTZKWWhsZ0owV0dtT1pmeUhaaEczUVFrdjBpWjBWVmlKTGpuS1ROZ3czbGpuaDM?oc=5"
+          "label": "MoneyDJ",
+          "url": "https://m.moneydj.com/news/twStock/51bb1aec-f730-4566-83d7-34a2467d4d00"
         },
         {
-          "label": "富聯網",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeUhYMjJvcDdSdVptWlNpQjBpVTNoZmlhaWk3ZWMwM0tvUDB4ejVWNGdCVTVjMHQxMTF1VW5Lenk2ajZyVXh4WU5UQndTUjc2aDk3cmlWMVViZUotLUR0QWpEVW14a3Y1M3gtLWVqYnNCZnZScHNRLUNZUlhwd3dqdl82VDBabG5Y?oc=5"
+          "label": "大聯大控股公告",
+          "url": "https://www.wpgholdings.com/investors_msg/detail/zhtw/resolved/3125"
         }
       ]
     },
@@ -5597,18 +5645,14 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=4&SPOKE_TIME=150058&SPOKE_DATE=20261118&COMPANY_ID=8069\"},{\"label\":\"LINE TODAY\",\"url\":\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFeFdiWXMtdUlxdm8zajVoelF2UEhvaEg4WHJZQ25VNEg5bHJuaXZsR29WbTU0SUF1SkhNdGJzZVlKRFBSZElBUGN1MmdaaEpFZzdWRjVB?oc=5\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180658\"},{\"label\":\"中央社\",\"url\":\"https://www.cna.com.tw/news/afe/202611180336.aspx\"}]",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=4&SPOKE_TIME=150058&SPOKE_DATE=20261118&COMPANY_ID=8069\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180658\"},{\"label\":\"中央社\",\"url\":\"https://www.cna.com.tw/news/afe/202611180336.aspx\"},{\"label\":\"LINE TODAY\",\"url\":\"https://today.line.me/tw/v3/article/rmpDREe\"},{\"label\":\"經濟日報\",\"url\":\"https://money.udn.com/money/story/5612/9887132\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:36:31.946Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
           "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=4&SPOKE_TIME=150058&SPOKE_DATE=20261118&COMPANY_ID=8069"
-        },
-        {
-          "label": "LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFeFdiWXMtdUlxdm8zajVoelF2UEhvaEg4WHJZQ25VNEg5bHJuaXZsR29WbTU0SUF1SkhNdGJzZVlKRFBSZElBUGN1MmdaaEpFZzdWRjVB?oc=5"
         },
         {
           "label": "iThome",
@@ -5617,6 +5661,14 @@
         {
           "label": "中央社",
           "url": "https://www.cna.com.tw/news/afe/202611180336.aspx"
+        },
+        {
+          "label": "LINE TODAY",
+          "url": "https://today.line.me/tw/v3/article/rmpDREe"
+        },
+        {
+          "label": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9887132"
         }
       ]
     },
@@ -5729,15 +5781,11 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"LIFE 生活網\",\"url\":\"https://news.google.com/rss/articles/CBMijgNBVV95cUxQc045ZkpHM2hwYkVaOFVrNXRLdV9waHhRdEJ2R3g3eE5yZTRCdmZOa2JkNmpzRy1wWlY2cDcwYzhDX3E5dHZhTkszVkRJbE5KR1JtZTZ0WnVxZ3A5bXVQcFBZcXpfUnFMMlRtS0RreGRQbzJYZjY2eG9kWlBiczBkNWx6akN4bmdjbXRRR0RYWGRoNi1MVmZZUGVoSnlPUjBsdG1RQWhwT2xud3RqakRzdlNtV0o4SDJrcGNvdnVvOU5hOS1qTXpoZkxqd1pCbDBtZS13aDdKVWxyalM3d2VZdy1HZVp5S0JKc3lPX0pRc3lDamhOWFhjWkxaQ21xX2drS3JXRmRra3ZBaG95Z1Y2cDloMlEwX1MxTmIwMGVYSkR6RU9tUTFxemZneUZZbEZuaHRqcmpyeDJha3hGNTZxcFVnU0tYSURGYzBpWVdTWEd3MTJwY1BoWVNOZXBPdEE1ZXF3VG9xNS1OMTQ0cFR2QWNuMzc5a0czeUZCbWR5TnA3V25DaHZ2WUVwVXZtZw?oc=5\"},{\"label\":\"知新聞\",\"url\":\"https://www.knews.com.tw/news/A9B7507A5781882E9EE99CD7A8D5C1CA\"},{\"label\":\"FTNN\",\"url\":\"https://www.ftnn.com.tw/news/597231\"}]",
+      "sources_json": "[{\"label\":\"知新聞\",\"url\":\"https://www.knews.com.tw/news/A9B7507A5781882E9EE99CD7A8D5C1CA\"},{\"label\":\"FTNN\",\"url\":\"https://www.ftnn.com.tw/news/597231\"},{\"label\":\"中央社\",\"url\":\"https://www.cna.com.tw/news/afe/202611190101.aspx\"},{\"label\":\"經濟日報\",\"url\":\"https://money.udn.com/money/story/5648/9888661\"},{\"label\":\"自由時報\",\"url\":\"https://news.ltn.com.tw/news/society/breakingnews/5646034\"},{\"label\":\"鏡週刊\",\"url\":\"https://www.mirrormedia.mg/story/20261119edi058\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:28:35.276Z",
+      "updated_at": "2026-12-24T06:57:51.969Z",
       "incident_date": null,
       "sources": [
-        {
-          "label": "LIFE 生活網",
-          "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQc045ZkpHM2hwYkVaOFVrNXRLdV9waHhRdEJ2R3g3eE5yZTRCdmZOa2JkNmpzRy1wWlY2cDcwYzhDX3E5dHZhTkszVkRJbE5KR1JtZTZ0WnVxZ3A5bXVQcFBZcXpfUnFMMlRtS0RreGRQbzJYZjY2eG9kWlBiczBkNWx6akN4bmdjbXRRR0RYWGRoNi1MVmZZUGVoSnlPUjBsdG1RQWhwT2xud3RqakRzdlNtV0o4SDJrcGNvdnVvOU5hOS1qTXpoZkxqd1pCbDBtZS13aDdKVWxyalM3d2VZdy1HZVp5S0JKc3lPX0pRc3lDamhOWFhjWkxaQ21xX2drS3JXRmRra3ZBaG95Z1Y2cDloMlEwX1MxTmIwMGVYSkR6RU9tUTFxemZneUZZbEZuaHRqcmpyeDJha3hGNTZxcFVnU0tYSURGYzBpWVdTWEd3MTJwY1BoWVNOZXBPdEE1ZXF3VG9xNS1OMTQ0cFR2QWNuMzc5a0czeUZCbWR5TnA3V25DaHZ2WUVwVXZtZw?oc=5"
-        },
         {
           "label": "知新聞",
           "url": "https://www.knews.com.tw/news/A9B7507A5781882E9EE99CD7A8D5C1CA"
@@ -5745,6 +5793,22 @@
         {
           "label": "FTNN",
           "url": "https://www.ftnn.com.tw/news/597231"
+        },
+        {
+          "label": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202611190101.aspx"
+        },
+        {
+          "label": "經濟日報",
+          "url": "https://money.udn.com/money/story/5648/9888661"
+        },
+        {
+          "label": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5646034"
+        },
+        {
+          "label": "鏡週刊",
+          "url": "https://www.mirrormedia.mg/story/20261119edi058"
         }
       ]
     },
@@ -5797,9 +5861,9 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180706\"},{\"label\":\"TVBS\",\"url\":\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMGpKamNOTWxQR3hxdDhhM09WTXJSM0NzeThJUTFkc1pBVWpJM3AzRUNKUTRrM2hQWGplTFYyZmxoQnlXblZpWG5lczM0UQ?oc=5\"}]",
+      "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180706\"},{\"label\":\"國家資通安全研究院資安週報\",\"url\":\"https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/cybersecuritynews/1e89aa00-ef3c-426b-b56f-deff9bdf42c5/\"},{\"label\":\"YouTube\",\"url\":\"https://www.youtube.com/post/UgkxzVksag8cTTQzO5WiSZCDiasYExg23iUm\"},{\"label\":\"USIS\",\"url\":\"https://usis.com.tw/2026-data-breach-iso-27701/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:01:23.478Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
@@ -5807,8 +5871,16 @@
           "url": "https://www.ithome.com.tw/news/180706"
         },
         {
-          "label": "TVBS",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMGpKamNOTWxQR3hxdDhhM09WTXJSM0NzeThJUTFkc1pBVWpJM3AzRUNKUTRrM2hQWGplTFYyZmxoQnlXblZpWG5lczM0UQ?oc=5"
+          "label": "國家資通安全研究院資安週報",
+          "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/cybersecuritynews/1e89aa00-ef3c-426b-b56f-deff9bdf42c5/"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/post/UgkxzVksag8cTTQzO5WiSZCDiasYExg23iUm"
+        },
+        {
+          "label": "USIS",
+          "url": "https://usis.com.tw/2026-data-breach-iso-27701/"
         }
       ]
     },
@@ -5827,9 +5899,9 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=181534&SPOKE_DATE=20261121&COMPANY_ID=5278\"},{\"label\":\"CMoney\",\"url\":\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUT3lFUVA5bnlNaGZ4R2JxVTBabE1iTmxrODlSbzh6cDdPUi1Ec0lqcjZ0MEVBd0RQcndWTzVQZG1XRFI1dmdyUkN0bjdERTMxVVdHRGktX1I?oc=5\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180708\"}]",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=181534&SPOKE_DATE=20261121&COMPANY_ID=5278\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180708\"},{\"label\":\"國家資通安全研究院資安週報\",\"url\":\"https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/cybersecuritynews/1e89aa00-ef3c-426b-b56f-deff9bdf42c5/\"},{\"label\":\"鉅亨網\",\"url\":\"https://news.cnyes.com/news/id/6672485\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:01:23.478Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
@@ -5837,12 +5909,16 @@
           "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=181534&SPOKE_DATE=20261121&COMPANY_ID=5278"
         },
         {
-          "label": "CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUT3lFUVA5bnlNaGZ4R2JxVTBabE1iTmxrODlSbzh6cDdPUi1Ec0lqcjZ0MEVBd0RQcndWTzVQZG1XRFI1dmdyUkN0bjdERTMxVVdHRGktX1I?oc=5"
-        },
-        {
           "label": "iThome",
           "url": "https://www.ithome.com.tw/news/180708"
+        },
+        {
+          "label": "國家資通安全研究院資安週報",
+          "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/cybersecuritynews/1e89aa00-ef3c-426b-b56f-deff9bdf42c5/"
+        },
+        {
+          "label": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6672485"
         }
       ]
     },
@@ -5861,9 +5937,9 @@
       "affected_count": 1550000,
       "chain_from": "",
       "tile_font_size": "15px",
-      "sources_json": "[{\"label\":\"FTNN\",\"url\":\"https://www.ftnn.com.tw/news/598444\"},{\"label\":\"中時\",\"url\":\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBGNTZ1OXZvQkVCZXUxNDBlNWV3ZG5pdkt5VHNKUzNoZ1lZQ2pWMS1CdkR4Y0sydHNUd0lHUFdQYU4wUHQ2WlYzeEJLMV9rWDhuSzRrQlhmcU9UNnQzZm90VDVIVy1OZjYwakNCNDNB?oc=5\"},{\"label\":\"Yahoo\",\"url\":\"https://tw.news.yahoo.com/12%E5%AE%B6%E6%97%85%E8%A1%8C%E7%A4%BE%E7%88%86%E5%80%8B%E8%B3%87%E5%A4%96%E6%B4%A9-155%E8%90%AC%E7%AD%86%E8%B3%87%E6%96%99%E5%8F%97%E5%BD%B1%E9%9F%BF-%E8%A7%80%E5%85%89%E7%BD%B2%E9%96%8B%E7%BD%B0365%E8%90%AC-040300184.html\"}]",
+      "sources_json": "[{\"label\":\"FTNN\",\"url\":\"https://www.ftnn.com.tw/news/598444\"},{\"label\":\"Yahoo\",\"url\":\"https://tw.news.yahoo.com/12%E5%AE%B6%E6%97%85%E8%A1%8C%E7%A4%BE%E7%88%86%E5%80%8B%E8%B3%87%E5%A4%96%E6%B4%A9-155%E8%90%AC%E7%AD%86%E8%B3%87%E6%96%99%E5%8F%97%E5%BD%B1%E9%9F%BF-%E8%A7%80%E5%85%89%E7%BD%B2%E9%96%8B%E7%BD%B0365%E8%90%AC-040300184.html\"},{\"label\":\"經濟日報\",\"url\":\"https://money.udn.com/money/story/5648/9894157\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:28:35.280Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
@@ -5871,12 +5947,12 @@
           "url": "https://www.ftnn.com.tw/news/598444"
         },
         {
-          "label": "中時",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGNTZ1OXZvQkVCZXUxNDBlNWV3ZG5pdkt5VHNKUzNoZ1lZQ2pWMS1CdkR4Y0sydHNUd0lHUFdQYU4wUHQ2WlYzeEJLMV9rWDhuSzRrQlhmcU9UNnQzZm90VDVIVy1OZjYwakNCNDNB?oc=5"
-        },
-        {
           "label": "Yahoo",
           "url": "https://tw.news.yahoo.com/12%E5%AE%B6%E6%97%85%E8%A1%8C%E7%A4%BE%E7%88%86%E5%80%8B%E8%B3%87%E5%A4%96%E6%B4%A9-155%E8%90%AC%E7%AD%86%E8%B3%87%E6%96%99%E5%8F%97%E5%BD%B1%E9%9F%BF-%E8%A7%80%E5%85%89%E7%BD%B2%E9%96%8B%E7%BD%B0365%E8%90%AC-040300184.html"
+        },
+        {
+          "label": "經濟日報",
+          "url": "https://money.udn.com/money/story/5648/9894157"
         }
       ]
     },
@@ -5895,9 +5971,9 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"科技新報\",\"url\":\"https://infosecu.technews.tw/2026/11/23/taiwan-substation-access-sold-taipower-clarifies-not-theirs/\"},{\"label\":\"LINE TODAY\",\"url\":\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LU0sxNXNEekJSeEVzOFVoOThpYktzU0VRY19rRVVVT0FEYWxBUEp1LVpDdnQ2NzBkWVFIN2VFRnREc3VBaFJIXzVBNGdpNF9fc2Q1S3JB?oc=5\"}]",
+      "sources_json": "[{\"label\":\"科技新報\",\"url\":\"https://infosecu.technews.tw/2026/11/23/taiwan-substation-access-sold-taipower-clarifies-not-theirs/\"},{\"label\":\"LINE TODAY\",\"url\":\"https://today.line.me/tw/v3/article/8nM2K3E\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:28:35.282Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
@@ -5906,7 +5982,7 @@
         },
         {
           "label": "LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LU0sxNXNEekJSeEVzOFVoOThpYktzU0VRY19rRVVVT0FEYWxBUEp1LVpDdnQ2NzBkWVFIN2VFRnREc3VBaFJIXzVBNGdpNF9fc2Q1S3JB?oc=5"
+          "url": "https://today.line.me/tw/v3/article/8nM2K3E"
         }
       ]
     },
@@ -5955,9 +6031,9 @@
       "affected_count": 100,
       "chain_from": "統一資訊",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=155906&SPOKE_DATE=20261124&COMPANY_ID=1707\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180795\"},{\"label\":\"Techrit…\",\"url\":\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YNkNNb1NNT3FtaU1xek9lN01TRGl2bllCcWFQT2dKa3JoaEhYRURBbjFSZkxYS0ZGNEdZRFFXUUtOSmdvb0REaWozT19sRmplYmlqR1ZNN3c?oc=5\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=172937&SPOKE_DATE=20261130&COMPANY_ID=1707\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180913\"}]",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=155906&SPOKE_DATE=20261124&COMPANY_ID=1707\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180795\"},{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=172937&SPOKE_DATE=20261130&COMPANY_ID=1707\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180913\"},{\"label\":\"國家資通安全研究院資安週報\",\"url\":\"https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/cybersecuritynews/097c7d2c-dcdc-4b6f-afc1-11cd3fa68326/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:01:23.478Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
@@ -5969,16 +6045,16 @@
           "url": "https://www.ithome.com.tw/news/180795"
         },
         {
-          "label": "Techrit…",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YNkNNb1NNT3FtaU1xek9lN01TRGl2bllCcWFQT2dKa3JoaEhYRURBbjFSZkxYS0ZGNEdZRFFXUUtOSmdvb0REaWozT19sRmplYmlqR1ZNN3c?oc=5"
-        },
-        {
           "label": "MOPS",
           "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=172937&SPOKE_DATE=20261130&COMPANY_ID=1707"
         },
         {
           "label": "iThome",
           "url": "https://www.ithome.com.tw/news/180913"
+        },
+        {
+          "label": "國家資通安全研究院資安週報",
+          "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/cybersecuritynews/097c7d2c-dcdc-4b6f-afc1-11cd3fa68326/"
         }
       ]
     },
@@ -5997,9 +6073,9 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"NOWnews\",\"url\":\"https://www.nownews.com/news/6895116\"},{\"label\":\"NOWnews\",\"url\":\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mTllRV1JoaDBoQ2dFUG5xS3JuQW5IOXViYUxRZVpOWGJyb0FuQ1g5U215MXR2blhoMzZTWW5NNHd4QmhnTGNBRkNhZnVNTHhSX3fSAVJBVV95cUxOZk5ZUVdSaGgwaENnRVBucUtybkFuSDl1YmFMUWVaTlhicm9BbkNYOVNteTF0dm5YaDM2U1luTTR3eEJoZ0xjQUZDYWZ1TUx4Ul93?oc=5\"},{\"label\":\"Techrit…\",\"url\":\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EVFliRk5ZazlyY0F3MG91d1ZES0c0WUFtdEdxU1N0d3FjdkVlaGV1dTc2YXJzQUNlYUVaTU4tbGJlMnVfSDVBbXJKWXk0RExSMHFnalJ6cjY?oc=5\"}]",
+      "sources_json": "[{\"label\":\"NOWnews\",\"url\":\"https://www.nownews.com/news/6895116\"},{\"label\":\"NOWnews\",\"url\":\"https://www.nownews.com/news/6895116\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:28:35.284Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
@@ -6008,11 +6084,7 @@
         },
         {
           "label": "NOWnews",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mTllRV1JoaDBoQ2dFUG5xS3JuQW5IOXViYUxRZVpOWGJyb0FuQ1g5U215MXR2blhoMzZTWW5NNHd4QmhnTGNBRkNhZnVNTHhSX3fSAVJBVV95cUxOZk5ZUVdSaGgwaENnRVBucUtybkFuSDl1YmFMUWVaTlhicm9BbkNYOVNteTF0dm5YaDM2U1luTTR3eEJoZ0xjQUZDYWZ1TUx4Ul93?oc=5"
-        },
-        {
-          "label": "Techrit…",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EVFliRk5ZazlyY0F3MG91d1ZES0c0WUFtdEdxU1N0d3FjdkVlaGV1dTc2YXJzQUNlYUVaTU4tbGJlMnVfSDVBbXJKWXk0RExSMHFnalJ6cjY?oc=5"
+          "url": "https://www.nownews.com/news/6895116"
         }
       ]
     },
@@ -6031,22 +6103,14 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"自由\",\"url\":\"https://ec.ltn.com.tw/article/breakingnews/5652094\"},{\"label\":\"LINE TODAY\",\"url\":\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VdS1jaFZ1V0VGVU8tbWhPLTlFY1JvZDlaeHFKR3VQZlNSa1doV1FYYXJ1MW96LS03VktIRHBvaHppb3ZMN0c3VmtHbDJHYm5qRHFycEZn?oc=5\"},{\"label\":\"LIFE 生活網\",\"url\":\"https://news.google.com/rss/articles/CBMi6AJBVV95cUxQOU1oWGlRV2FlXzFSWGZNMC1BUkhoZndybm9JZjdkZnFkci1GRjNoZmItUzh3ajlWUmNueXNzNmJhZlcyWl85Vk5MelFOWTlQRjlEUlNTbnR2WF9VR01pRXlxaDItTTlONERnUHFaVUZQSExEQVpJYTlWeUVBM0NXSWFoRDg4NmFHTXpQdVNVSGlvOTQwLWxLSTJDNnFPMlhCZ2thbmNGclhmWHRKTV9ybjgyUkhsMzFyd1pDaVYzOXF6eTBMcXZYOXVyV1QtaGtCazBiMFNwRkNlazNMSlJPdmpHRWpqcllCclVBeXBHcV9IRjVUMDJING1US04wMThZaXZWc21lT2x4aUhCYm00LUIyQ29kbGM5SHhYRlVCQm1EMHB0LWVacnFVdnBZLUpLMlhkQzlsbVVxVjdEUlZPdUZBbkFwemZ1Q2R0eDQxSEFXT1dPTGpmazZkNUFTUFZJNWdqN3liRFE?oc=5\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180787\"}]",
+      "sources_json": "[{\"label\":\"自由\",\"url\":\"https://ec.ltn.com.tw/article/breakingnews/5652094\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180787\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:28:35.286Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
           "label": "自由",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5652094"
-        },
-        {
-          "label": "LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VdS1jaFZ1V0VGVU8tbWhPLTlFY1JvZDlaeHFKR3VQZlNSa1doV1FYYXJ1MW96LS03VktIRHBvaHppb3ZMN0c3VmtHbDJHYm5qRHFycEZn?oc=5"
-        },
-        {
-          "label": "LIFE 生活網",
-          "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQOU1oWGlRV2FlXzFSWGZNMC1BUkhoZndybm9JZjdkZnFkci1GRjNoZmItUzh3ajlWUmNueXNzNmJhZlcyWl85Vk5MelFOWTlQRjlEUlNTbnR2WF9VR01pRXlxaDItTTlONERnUHFaVUZQSExEQVpJYTlWeUVBM0NXSWFoRDg4NmFHTXpQdVNVSGlvOTQwLWxLSTJDNnFPMlhCZ2thbmNGclhmWHRKTV9ybjgyUkhsMzFyd1pDaVYzOXF6eTBMcXZYOXVyV1QtaGtCazBiMFNwRkNlazNMSlJPdmpHRWpqcllCclVBeXBHcV9IRjVUMDJING1US04wMThZaXZWc21lT2x4aUhCYm00LUIyQ29kbGM5SHhYRlVCQm1EMHB0LWVacnFVdnBZLUpLMlhkQzlsbVVxVjdEUlZPdUZBbkFwemZ1Q2R0eDQxSEFXT1dPTGpmazZkNUFTUFZJNWdqN3liRFE?oc=5"
         },
         {
           "label": "iThome",
@@ -6069,9 +6133,9 @@
       "affected_count": 2810000,
       "chain_from": "",
       "tile_font_size": "14px",
-      "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180833\"},{\"label\":\"鉅聞天下\",\"url\":\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LMnF3Zl84U2NHUXhUMmk1RnRKdTZZWnFXcjktempRT1NIMG9lRGhhM0hITmp6VlZVaFJzcmZ5MGpla2RNM1J3UGxMRTgtaWg5a1N4d2RscUhXdkxFN0E?oc=5\"},{\"label\":\"蕃新聞\",\"url\":\"https://n.yam.com/Article/20261203598653\"}]",
+      "sources_json": "[{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180833\"},{\"label\":\"蕃新聞\",\"url\":\"https://n.yam.com/Article/20261203598653\"},{\"label\":\"報新聞\",\"url\":\"https://www.contentplatform.info/articles/601083/%E9%9B%BB%E5%AD%90%E7%99%BC%E7%A5%A8%E6%9C%8D%E5%8B%99%E5%95%86paynow%E9%81%AD%E7%95%B0%E5%B8%B8%E5%AD%98%E5%8F%96-%E7%B4%84281%E8%90%AC%E5%BC%B5%E7%99%BC%E7%A5%A8%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:28:35.288Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
@@ -6079,12 +6143,12 @@
           "url": "https://www.ithome.com.tw/news/180833"
         },
         {
-          "label": "鉅聞天下",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LMnF3Zl84U2NHUXhUMmk1RnRKdTZZWnFXcjktempRT1NIMG9lRGhhM0hITmp6VlZVaFJzcmZ5MGpla2RNM1J3UGxMRTgtaWg5a1N4d2RscUhXdkxFN0E?oc=5"
-        },
-        {
           "label": "蕃新聞",
           "url": "https://n.yam.com/Article/20261203598653"
+        },
+        {
+          "label": "報新聞",
+          "url": "https://www.contentplatform.info/articles/601083/%E9%9B%BB%E5%AD%90%E7%99%BC%E7%A5%A8%E6%9C%8D%E5%8B%99%E5%95%86paynow%E9%81%AD%E7%95%B0%E5%B8%B8%E5%AD%98%E5%8F%96-%E7%B4%84281%E8%90%AC%E5%BC%B5%E7%99%BC%E7%A5%A8%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9/"
         }
       ]
     },
@@ -6103,9 +6167,9 @@
       "affected_count": 290,
       "chain_from": "委外購物網站服務廠商",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=8&SPOKE_TIME=201931&SPOKE_DATE=20261125&COMPANY_ID=2729\"},{\"label\":\"Yahoo\",\"url\":\"https://tw.news.yahoo.com/%E7%93%A6%E5%9F%8E%E9%9B%86%E5%9C%98%E5%A7%94%E5%A4%96%E5%BB%A0%E5%95%86%E7%88%86%E8%B3%87%E5%AE%89%E4%BA%8B%E4%BB%B6-290%E4%BA%BA%E5%80%8B%E8%B3%87%E6%81%90%E5%8F%97%E5%BD%B1%E9%9F%BF-145119219.html\"},{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7241/9902210\"},{\"label\":\"聚財網\",\"url\":\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFByMGRyMWlYQTZnRlFkWTJHemdwR3U1cnpPcmwxR2haYTJEblY3OXA2cTNZWXphelVlSVZNTFJkV1VwSE5IR2Fmay15a0I?oc=5\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180806\"}]",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=8&SPOKE_TIME=201931&SPOKE_DATE=20261125&COMPANY_ID=2729\"},{\"label\":\"Yahoo\",\"url\":\"https://tw.news.yahoo.com/%E7%93%A6%E5%9F%8E%E9%9B%86%E5%9C%98%E5%A7%94%E5%A4%96%E5%BB%A0%E5%95%86%E7%88%86%E8%B3%87%E5%AE%89%E4%BA%8B%E4%BB%B6-290%E4%BA%BA%E5%80%8B%E8%B3%87%E6%81%90%E5%8F%97%E5%BD%B1%E9%9F%BF-145119219.html\"},{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7241/9902210\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/180806\"},{\"label\":\"LINE TODAY\",\"url\":\"https://today.line.me/tw/v3/article/Kwv93jm\"},{\"label\":\"經濟日報\",\"url\":\"https://money.udn.com/money/story/5612/9902210\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:28:35.290Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
@@ -6121,12 +6185,16 @@
           "url": "https://udn.com/news/story/7241/9902210"
         },
         {
-          "label": "聚財網",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByMGRyMWlYQTZnRlFkWTJHemdwR3U1cnpPcmwxR2haYTJEblY3OXA2cTNZWXphelVlSVZNTFJkV1VwSE5IR2Fmay15a0I?oc=5"
-        },
-        {
           "label": "iThome",
           "url": "https://www.ithome.com.tw/news/180806"
+        },
+        {
+          "label": "LINE TODAY",
+          "url": "https://today.line.me/tw/v3/article/Kwv93jm"
+        },
+        {
+          "label": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9902210"
         }
       ]
     },
@@ -6221,9 +6289,9 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "15px",
-      "sources_json": "[{\"label\":\"東周刊\",\"url\":\"https://eastweek.stheadline.com/witness/23034/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9247-FITNESS%E7%88%86%E6%9C%83%E5%93%A1%E7%B3%BB%E7%B5%B1%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E5%AD%98%E5%8F%96%E6%9C%83%E5%93%A1%E7%85%A7%E7%89%87%E5%8F%8A%E8%BA%AB%E4%BB%BD%E8%AD%89%E6%98%8E%E6%96%87%E4%BB%B6%E8%99%9F%E7%A2%BC%E5%A4%96%E6%B4%A9\"},{\"label\":\"熱血時報\",\"url\":\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZN2o0X3VvUU04Y0ZFSG5OcmVtV2ZuU3BMWmY4dGZqdFQzUEdKd2NPUWlXbklVVXFranlhZzd5UXFqc3JKVDVmaXdfczJGM1B6eldtMEZTOVRMZk8tTUc2R3Z3?oc=5\"}]",
+      "sources_json": "[{\"label\":\"東周刊\",\"url\":\"https://eastweek.stheadline.com/witness/23034/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9247-FITNESS%E7%88%86%E6%9C%83%E5%93%A1%E7%B3%BB%E7%B5%B1%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E5%AD%98%E5%8F%96%E6%9C%83%E5%93%A1%E7%85%A7%E7%89%87%E5%8F%8A%E8%BA%AB%E4%BB%BD%E8%AD%89%E6%98%8E%E6%96%87%E4%BB%B6%E8%99%9F%E7%A2%BC%E5%A4%96%E6%B4%A9\"},{\"label\":\"熱血時報\",\"url\":\"https://www.passiontimes.hk/article/11-26-2026/146283\"},{\"label\":\"文匯報\",\"url\":\"https://www.wenweipo.com/a/202611/26/AP6b07e017e4b028ec0195b110.html\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:17:13.011Z",
+      "updated_at": "2026-12-24T06:49:00.205Z",
       "incident_date": null,
       "sources": [
         {
@@ -6232,7 +6300,11 @@
         },
         {
           "label": "熱血時報",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZN2o0X3VvUU04Y0ZFSG5OcmVtV2ZuU3BMWmY4dGZqdFQzUEdKd2NPUWlXbklVVXFranlhZzd5UXFqc3JKVDVmaXdfczJGM1B6eldtMEZTOVRMZk8tTUc2R3Z3?oc=5"
+          "url": "https://www.passiontimes.hk/article/11-26-2026/146283"
+        },
+        {
+          "label": "文匯報",
+          "url": "https://www.wenweipo.com/a/202611/26/AP6b07e017e4b028ec0195b110.html"
         }
       ]
     },
@@ -6397,15 +6469,11 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"LIFE 生活網\",\"url\":\"https://news.google.com/rss/articles/CBMihANBVV95cUxQWTFRM2xkVEdDRE5sWVFiclFiNk50WkQ0Ymp2M2JQajJYOG1TOExUeklnREVmQ2tKWEVTbmZGM1dUUGFsMnBjV3NKdG43UHBNRUgxdThFZGdFR0ZRdDJmMlVHcWs3X1BxeHdKMDRmdUlWN3FGT2pCM092cFUtUDFmVVlxM3VmZDZOUmtqcUdBazRWa25ZQkJqelFaMVlmTlB2VXJlTzVDTGtxS2duMjg2MnNDUXlla2xRZVNxSHJLRUZiLWdCS0VzV1MxcWdsRlJ1OTZlWVRSZldYRjlISTNhY1U1bzQ5TXNqc0U5YWVUcXlqUU9FdXhZUTFveTIySXd0TVFfVTFsNjV0eFZrN1RxRC1ZZUE5a19wdzczR092dldlU2NLRkY3V3NtT1ZtNko5a0x5cm9wRnd3elhWWjVaVkRWRFo5UXFjMkpVajdyZkFydG1BNlBJdEg1U0xTRmFfV0dkcHJ6Z0sxdUNvY1dyOGZWVkYxNm4tZXRYQkVVTlpSUUZY?oc=5\"},{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7266/9909020\"},{\"label\":\"CTWANT\",\"url\":\"https://www.ctwant.com/article/509105/\"}]",
+      "sources_json": "[{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7266/9909020\"},{\"label\":\"CTWANT\",\"url\":\"https://www.ctwant.com/article/509105/\"},{\"label\":\"聯合\",\"url\":\"https://udn.com/news/story/7270/9909020\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:26:02.970Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
-        {
-          "label": "LIFE 生活網",
-          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQWTFRM2xkVEdDRE5sWVFiclFiNk50WkQ0Ymp2M2JQajJYOG1TOExUeklnREVmQ2tKWEVTbmZGM1dUUGFsMnBjV3NKdG43UHBNRUgxdThFZGdFR0ZRdDJmMlVHcWs3X1BxeHdKMDRmdUlWN3FGT2pCM092cFUtUDFmVVlxM3VmZDZOUmtqcUdBazRWa25ZQkJqelFaMVlmTlB2VXJlTzVDTGtxS2duMjg2MnNDUXlla2xRZVNxSHJLRUZiLWdCS0VzV1MxcWdsRlJ1OTZlWVRSZldYRjlISTNhY1U1bzQ5TXNqc0U5YWVUcXlqUU9FdXhZUTFveTIySXd0TVFfVTFsNjV0eFZrN1RxRC1ZZUE5a19wdzczR092dldlU2NLRkY3V3NtT1ZtNko5a0x5cm9wRnd3elhWWjVaVkRWRFo5UXFjMkpVajdyZkFydG1BNlBJdEg1U0xTRmFfV0dkcHJ6Z0sxdUNvY1dyOGZWVkYxNm4tZXRYQkVVTlpSUUZY?oc=5"
-        },
         {
           "label": "聯合",
           "url": "https://udn.com/news/story/7266/9909020"
@@ -6413,6 +6481,10 @@
         {
           "label": "CTWANT",
           "url": "https://www.ctwant.com/article/509105/"
+        },
+        {
+          "label": "聯合",
+          "url": "https://udn.com/news/story/7270/9909020"
         }
       ]
     },
@@ -6431,9 +6503,9 @@
       "affected_count": 11,
       "chain_from": "委外訂位服務廠商",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=202418&SPOKE_DATE=20261129&COMPANY_ID=2727\"},{\"label\":\"知新聞\",\"url\":\"https://www.knews.com.tw/news/EC9A897FF2FBA3058087F0BDF27A3431\"},{\"label\":\"富聯網\",\"url\":\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY0ROM2JtbmYtRnJpRkJnRzZ1U2FZUUdrdEllNWFDRV9LejRtLVFJcjJQRV8yTEVwXzkycGVnODQ2ZWUtT2hkZlptSzhiOVNUREVKaGVCQjVkVGZsQlMxUG9nTkt6UVFPNXpaQXMwampuRWZ3NlJnM3l5eWFuZXhpY1RvSU14U1hX?oc=5\"},{\"label\":\"NOWnews\",\"url\":\"https://www.nownews.com/news/6896837\"}]",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=202418&SPOKE_DATE=20261129&COMPANY_ID=2727\"},{\"label\":\"知新聞\",\"url\":\"https://www.knews.com.tw/news/EC9A897FF2FBA3058087F0BDF27A3431\"},{\"label\":\"NOWnews\",\"url\":\"https://www.nownews.com/news/6896837\"},{\"label\":\"國家資通安全研究院資安週報\",\"url\":\"https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/cybersecuritynews/097c7d2c-dcdc-4b6f-afc1-11cd3fa68326/\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:26:02.979Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
@@ -6445,12 +6517,12 @@
           "url": "https://www.knews.com.tw/news/EC9A897FF2FBA3058087F0BDF27A3431"
         },
         {
-          "label": "富聯網",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY0ROM2JtbmYtRnJpRkJnRzZ1U2FZUUdrdEllNWFDRV9LejRtLVFJcjJQRV8yTEVwXzkycGVnODQ2ZWUtT2hkZlptSzhiOVNUREVKaGVCQjVkVGZsQlMxUG9nTkt6UVFPNXpaQXMwampuRWZ3NlJnM3l5eWFuZXhpY1RvSU14U1hX?oc=5"
-        },
-        {
           "label": "NOWnews",
           "url": "https://www.nownews.com/news/6896837"
+        },
+        {
+          "label": "國家資通安全研究院資安週報",
+          "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/cybersecuritynews/097c7d2c-dcdc-4b6f-afc1-11cd3fa68326/"
         }
       ]
     },
@@ -6579,9 +6651,9 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"Yahoo\",\"url\":\"https://hk.news.yahoo.com/%E5%85%AD%E7%A6%8F%E9%9B%86%E5%9C%98-%E6%9C%89%E4%BA%BA%E5%9C%A8-%E6%9A%97%E7%B6%B2-%E5%85%9C%E5%94%AE%E5%AE%A2%E6%88%B6%E7%B4%80%E9%8C%84-%E6%9C%AA%E7%A2%BA%E5%AE%9A%E6%98%AF%E5%90%A6%E6%9C%89%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-130725996.html\"},{\"label\":\"力報\",\"url\":\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zTV9NTWZ1MU5rSUZqSk5MR1RxcC1vLW9Vc0NFaXhZQWotSFN0MHpQWm5EWHZCMHZIbnhfYTc3UXFpMVNaRzFZb1pfcDJvZER2TElZ?oc=5\"},{\"label\":\"力報\",\"url\":\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE14cU1VLWl2bWxWLUJGRGpOWHp2TE81aEJJUnBaLW9acTFxUXpNM2I4TUdLNU03MTlUUktxeEg2UXRjdTNtY3M4Z3BBRVE2OU1EM1kw?oc=5\"}]",
+      "sources_json": "[{\"label\":\"Yahoo\",\"url\":\"https://hk.news.yahoo.com/%E5%85%AD%E7%A6%8F%E9%9B%86%E5%9C%98-%E6%9C%89%E4%BA%BA%E5%9C%A8-%E6%9A%97%E7%B6%B2-%E5%85%9C%E5%94%AE%E5%AE%A2%E6%88%B6%E7%B4%80%E9%8C%84-%E6%9C%AA%E7%A2%BA%E5%AE%9A%E6%98%AF%E5%90%A6%E6%9C%89%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-130725996.html\"},{\"label\":\"力報\",\"url\":\"https://www.exmoo.com/article/268842.html\"},{\"label\":\"香港01\",\"url\":\"https://global.hk01.com/%E7%A4%BE%E4%BC%9A%E6%96%B0%E9%97%BB/60416663/%E5%85%AD%E7%A6%8F%E9%9B%86%E5%9B%A2-%E6%9C%89%E4%BA%BA%E4%BA%8E%E6%9A%97%E7%BD%91%E5%85%9C%E5%94%AE%E5%AE%A2%E6%88%B7%E8%AE%B0%E5%BD%95-%E6%9C%AA%E8%83%BD%E7%A1%AE%E5%AE%9A%E5%AE%A2%E6%88%B7%E8%AE%B0%E5%BD%95%E6%9C%89%E5%90%A6%E5%A4%96%E6%B3%84\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:40:08.147Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": null,
       "sources": [
         {
@@ -6590,11 +6662,11 @@
         },
         {
           "label": "力報",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zTV9NTWZ1MU5rSUZqSk5MR1RxcC1vLW9Vc0NFaXhZQWotSFN0MHpQWm5EWHZCMHZIbnhfYTc3UXFpMVNaRzFZb1pfcDJvZER2TElZ?oc=5"
+          "url": "https://www.exmoo.com/article/268842.html"
         },
         {
-          "label": "力報",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14cU1VLWl2bWxWLUJGRGpOWHp2TE81aEJJUnBaLW9acTFxUXpNM2I4TUdLNU03MTlUUktxeEg2UXRjdTNtY3M4Z3BBRVE2OU1EM1kw?oc=5"
+          "label": "香港01",
+          "url": "https://global.hk01.com/%E7%A4%BE%E4%BC%9A%E6%96%B0%E9%97%BB/60416663/%E5%85%AD%E7%A6%8F%E9%9B%86%E5%9B%A2-%E6%9C%89%E4%BA%BA%E4%BA%8E%E6%9A%97%E7%BD%91%E5%85%9C%E5%94%AE%E5%AE%A2%E6%88%B7%E8%AE%B0%E5%BD%95-%E6%9C%AA%E8%83%BD%E7%A1%AE%E5%AE%9A%E5%AE%A2%E6%88%B7%E8%AE%B0%E5%BD%95%E6%9C%89%E5%90%A6%E5%A4%96%E6%B3%84"
         }
       ]
     },
@@ -7331,9 +7403,9 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"科技新報\",\"url\":\"https://infosecu.technews.tw/2026/12/11/nstc-hacked\"},{\"label\":\"CMoney\",\"url\":\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ibi1kZVBtZTNFMHQ0cms3emtJS3BFV1pjd3d3UExTSlJpMmdZNGhVNDRlS3JVblA3QTM2NnBJcXFDNzdocGJ5MkpwRzRjbzhGZVU5RW5XN1k?oc=5\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/181236\"}]",
+      "sources_json": "[{\"label\":\"科技新報\",\"url\":\"https://infosecu.technews.tw/2026/12/11/nstc-hacked\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/181236\"},{\"label\":\"CMoney\",\"url\":\"https://www.cmoney.tw/forum/article/191358354\"},{\"label\":\"經濟日報\",\"url\":\"https://money.udn.com/money/story/5612/9933683\"},{\"label\":\"中央社\",\"url\":\"https://www.cna.com.tw/news/afe/202612140154.aspx\"},{\"label\":\"聯合新聞網\",\"url\":\"https://udn.com/news/story/6885/9933501\"}]",
       "created_at": "2026-12-24T06:00:45.317Z",
-      "updated_at": "2026-12-24T06:14:49.632Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": "",
       "sources": [
         {
@@ -7341,12 +7413,24 @@
           "url": "https://infosecu.technews.tw/2026/12/11/nstc-hacked"
         },
         {
-          "label": "CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ibi1kZVBtZTNFMHQ0cms3emtJS3BFV1pjd3d3UExTSlJpMmdZNGhVNDRlS3JVblA3QTM2NnBJcXFDNzdocGJ5MkpwRzRjbzhGZVU5RW5XN1k?oc=5"
-        },
-        {
           "label": "iThome",
           "url": "https://www.ithome.com.tw/news/181236"
+        },
+        {
+          "label": "CMoney",
+          "url": "https://www.cmoney.tw/forum/article/191358354"
+        },
+        {
+          "label": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9933683"
+        },
+        {
+          "label": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612140154.aspx"
+        },
+        {
+          "label": "聯合新聞網",
+          "url": "https://udn.com/news/story/6885/9933501"
         }
       ]
     },
@@ -7629,9 +7713,9 @@
       "affected_count": 12,
       "chain_from": "委外人力資源管理系統供應商",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=173318&SPOKE_DATE=20261217&COMPANY_ID=2371\"},{\"label\":\"富聯網\",\"url\":\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTFVBUHhpNTFzaWtVOGpudXZYRWgzekxnRzloVURtR3pEcjFZLXo1N1g2bW5UTW5Xa1ZucXlaSEk5cnBteUh4YjVUa3VIRG1HZXVLV2dTZ3lQenVRMjY2RTZETmh5LUZOQlk4YlBySm1hZHBaRlZsTXVCR1NSZXpPZjdYODdYZmxz?oc=5\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/181460\"}]",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=173318&SPOKE_DATE=20261217&COMPANY_ID=2371\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/181460\"},{\"label\":\"富聯網\",\"url\":\"https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2459934002&PU=1002\"},{\"label\":\"鉅亨網\",\"url\":\"https://news.cnyes.com/news/id/6697063\"},{\"label\":\"資安人科技網\",\"url\":\"https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13648\"}]",
       "created_at": "2026-12-24T06:00:45.317Z",
-      "updated_at": "2026-12-24T06:00:45.317Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": "",
       "sources": [
         {
@@ -7639,12 +7723,20 @@
           "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=173318&SPOKE_DATE=20261217&COMPANY_ID=2371"
         },
         {
-          "label": "富聯網",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTFVBUHhpNTFzaWtVOGpudXZYRWgzekxnRzloVURtR3pEcjFZLXo1N1g2bW5UTW5Xa1ZucXlaSEk5cnBteUh4YjVUa3VIRG1HZXVLV2dTZ3lQenVRMjY2RTZETmh5LUZOQlk4YlBySm1hZHBaRlZsTXVCR1NSZXpPZjdYODdYZmxz?oc=5"
-        },
-        {
           "label": "iThome",
           "url": "https://www.ithome.com.tw/news/181460"
+        },
+        {
+          "label": "富聯網",
+          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2459934002&PU=1002"
+        },
+        {
+          "label": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6697063"
+        },
+        {
+          "label": "資安人科技網",
+          "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13648"
         }
       ]
     },
@@ -7723,9 +7815,9 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "14px",
-      "sources_json": "[{\"label\":\"科技新報\",\"url\":\"https://infosecu.technews.tw/2026/12/17/pressplay-suffered-a-data-breach\"},{\"label\":\"TechRit…\",\"url\":\"https://www.techritual.com/security/pressplay-2026-12/\"},{\"label\":\"LINE TODAY\",\"url\":\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EaC1FTWtrU0JkMDlOOG5JS2lyMXQ2cVRsQmJjYWpRQ3ZYM0s0UkVFb0JydWxhX3pUSzJzYmtZZmI4TWtuRkhWYW9hVjRELTNuRVVSTlZSN3BTc2FqQTE0aXZvY3Q?oc=5\"}]",
+      "sources_json": "[{\"label\":\"科技新報\",\"url\":\"https://infosecu.technews.tw/2026/12/17/pressplay-suffered-a-data-breach\"},{\"label\":\"TechRit…\",\"url\":\"https://www.techritual.com/security/pressplay-2026-12/\"},{\"label\":\"LINE TODAY\",\"url\":\"https://today.line.me/tw/v3/article/9mwZ1eK\"},{\"label\":\"TechRitual\",\"url\":\"https://www.techritual.com/security/zh-CN/news/tw-924492629/\"},{\"label\":\"TechNews\",\"url\":\"https://technews.tw/ai-agent/pressplay-suffered-a-data-breach/57896/\"}]",
       "created_at": "2026-12-24T06:00:45.317Z",
-      "updated_at": "2026-12-24T06:14:49.641Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": "",
       "sources": [
         {
@@ -7738,7 +7830,15 @@
         },
         {
           "label": "LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EaC1FTWtrU0JkMDlOOG5JS2lyMXQ2cVRsQmJjYWpRQ3ZYM0s0UkVFb0JydWxhX3pUSzJzYmtZZmI4TWtuRkhWYW9hVjRELTNuRVVSTlZSN3BTc2FqQTE0aXZvY3Q?oc=5"
+          "url": "https://today.line.me/tw/v3/article/9mwZ1eK"
+        },
+        {
+          "label": "TechRitual",
+          "url": "https://www.techritual.com/security/zh-CN/news/tw-924492629/"
+        },
+        {
+          "label": "TechNews",
+          "url": "https://technews.tw/ai-agent/pressplay-suffered-a-data-breach/57896/"
         }
       ]
     },
@@ -7843,9 +7943,9 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=170016&SPOKE_DATE=20261223&COMPANY_ID=2755\"},{\"label\":\"富聯網\",\"url\":\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVklDZmVpUjI3bERpSEpjOXJKV0RKcDJyS1h1VmdLaUUyWmJTaVNxdkVhVU1rM3JLZnNTVXY4NEZXNG81cEpoSUFjdlIwRmZ1THUxVVNNUGtkVjFqNmlzWXlVTDZvOXhySFZNajIxamJoZHZIQmZZOTVmbXl4ZUJHNktVRFp4U2p2?oc=5\"},{\"label\":\"富聯網\",\"url\":\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGxqUThlZ1RQTGZ3MXR4aXkwV1REVVJNQ1FELWU4WWs5c3RMWk9iZ1YzZlRuZlN1N2V2NDg1dmYyVHYwOUdZdklXR2pocVlQM19OOE1SN2Y0TXVHeENjRFFDMkdldU1NOGVDNGkxTnVWdTR1Z0dBUDJCMWNRTm9qNjA5emdHa2Y1?oc=5\"},{\"label\":\"TechRit…\",\"url\":\"https://www.techritual.com/security/news/tw-911154310/\"}]",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=170016&SPOKE_DATE=20261223&COMPANY_ID=2755\"},{\"label\":\"TechRit…\",\"url\":\"https://www.techritual.com/security/news/tw-911154310/\"},{\"label\":\"經濟日報\",\"url\":\"https://money.udn.com/money/story/5612/9958776\"},{\"label\":\"PChome新聞\",\"url\":\"https://news.pchome.com.tw/living/m00361/20261224/index-79809058105856361009.html\"},{\"label\":\"LINE TODAY\",\"url\":\"https://today.line.me/tw/v3/article/QwkQlRe\"}]",
       "created_at": "2026-12-24T06:00:45.317Z",
-      "updated_at": "2026-12-24T06:14:49.644Z",
+      "updated_at": "2026-12-24T06:55:40.051Z",
       "incident_date": "",
       "sources": [
         {
@@ -7853,16 +7953,20 @@
           "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=170016&SPOKE_DATE=20261223&COMPANY_ID=2755"
         },
         {
-          "label": "富聯網",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVklDZmVpUjI3bERpSEpjOXJKV0RKcDJyS1h1VmdLaUUyWmJTaVNxdkVhVU1rM3JLZnNTVXY4NEZXNG81cEpoSUFjdlIwRmZ1THUxVVNNUGtkVjFqNmlzWXlVTDZvOXhySFZNajIxamJoZHZIQmZZOTVmbXl4ZUJHNktVRFp4U2p2?oc=5"
-        },
-        {
-          "label": "富聯網",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGxqUThlZ1RQTGZ3MXR4aXkwV1REVVJNQ1FELWU4WWs5c3RMWk9iZ1YzZlRuZlN1N2V2NDg1dmYyVHYwOUdZdklXR2pocVlQM19OOE1SN2Y0TXVHeENjRFFDMkdldU1NOGVDNGkxTnVWdTR1Z0dBUDJCMWNRTm9qNjA5emdHa2Y1?oc=5"
-        },
-        {
           "label": "TechRit…",
           "url": "https://www.techritual.com/security/news/tw-911154310/"
+        },
+        {
+          "label": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9958776"
+        },
+        {
+          "label": "PChome新聞",
+          "url": "https://news.pchome.com.tw/living/m00361/20261224/index-79809058105856361009.html"
+        },
+        {
+          "label": "LINE TODAY",
+          "url": "https://today.line.me/tw/v3/article/QwkQlRe"
         }
       ]
     },
