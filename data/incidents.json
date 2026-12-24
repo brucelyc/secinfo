@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-24T07:30:21.965Z",
-  "total": 279,
+  "exported_at": "2026-12-24T07:45:30.902Z",
+  "total": 282,
   "items": [
     {
       "id": 473,
@@ -2305,14 +2305,18 @@
       "affected_count": null,
       "chain_from": "",
       "tile_font_size": "",
-      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=171441&SPOKE_DATE=20260807&COMPANY_ID=6576\"}]",
+      "sources_json": "[{\"label\":\"MOPS\",\"url\":\"https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=171441&SPOKE_DATE=20260807&COMPANY_ID=6576\"},{\"label\":\"iThome\",\"url\":\"https://www.ithome.com.tw/news/177983\"}]",
       "created_at": "2026-12-04T12:01:23.478Z",
-      "updated_at": "2026-12-04T12:01:23.478Z",
+      "updated_at": "2026-12-24T07:38:12.305Z",
       "incident_date": null,
       "sources": [
         {
           "label": "MOPS",
           "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=171441&SPOKE_DATE=20260807&COMPANY_ID=6576"
+        },
+        {
+          "label": "iThome",
+          "url": "https://www.ithome.com.tw/news/177983"
         }
       ]
     },
@@ -8289,6 +8293,92 @@
         {
           "label": "台灣大塚製藥官網公告",
           "url": "https://www.otsuka.com.tw/news/detail/163"
+        }
+      ]
+    },
+    {
+      "id": 752,
+      "org": "德翔海運",
+      "mono": "德翔",
+      "sub_label": "",
+      "sector": "travel",
+      "status": "claimed",
+      "mops_code": "",
+      "disclosed_date": "2026-10-18",
+      "date_label": "",
+      "summary": "民視新聞網獨家報導，勒索軟體集團N0n點名全球38家海事企業遭駭並勒索，台灣第四大海運業者德翔海運名列其中，遭勒索約3.2億元；德翔海運公司尚未證實此事。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"民視新聞網(Yahoo奇摩股市轉載)\",\"url\":\"https://tw.stock.yahoo.com/news/%E7%8D%A8%E5%AE%B6-%E5%85%A8%E7%90%8338%E5%AE%B6%E6%B5%B7%E4%BA%8B%E4%BC%81%E6%A5%AD%E8%A2%AB%E9%A7%AD-%E5%8F%B0%E7%81%A3%E7%AC%AC4%E5%A4%A7%E5%BE%B7%E7%BF%94%E6%B5%B7%E9%81%8B%E9%81%AD%E5%8B%92%E7%B4%A23-2%E5%84%84-092303577.html\"},{\"label\":\"Yam蕃新聞\",\"url\":\"https://n.yam.com/Article/20261024731125\"}]",
+      "created_at": "2026-12-24T07:34:03.210Z",
+      "updated_at": "2026-12-24T07:34:03.210Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "民視新聞網(Yahoo奇摩股市轉載)",
+          "url": "https://tw.stock.yahoo.com/news/%E7%8D%A8%E5%AE%B6-%E5%85%A8%E7%90%8338%E5%AE%B6%E6%B5%B7%E4%BA%8B%E4%BC%81%E6%A5%AD%E8%A2%AB%E9%A7%AD-%E5%8F%B0%E7%81%A3%E7%AC%AC4%E5%A4%A7%E5%BE%B7%E7%BF%94%E6%B5%B7%E9%81%8B%E9%81%AD%E5%8B%92%E7%B4%A23-2%E5%84%84-092303577.html"
+        },
+        {
+          "label": "Yam蕃新聞",
+          "url": "https://n.yam.com/Article/20261024731125"
+        }
+      ]
+    },
+    {
+      "id": 753,
+      "org": "慶豐富實業",
+      "mono": "慶豐富",
+      "sub_label": "",
+      "sector": "mfg",
+      "status": "confirmed",
+      "mops_code": "9935",
+      "disclosed_date": "2026-02-01",
+      "date_label": "",
+      "summary": "公司治理頁面之資通安全事件報告指出，2/1 發現NAS檔案系統遭Qilin勒索病毒攻擊，影響5台伺服器、2台NAS及45台員工電腦；檢視防火牆紀錄未發現資料對外傳輸，研判無外洩疑慮，已以備份還原並於2/28更換防火牆，評估對營運無重大影響。",
+      "note": "公司未發布重大訊息（評估無重大影響）；披露日期採官網揭露之事件發生日。",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"慶豐富實業公司治理頁面\",\"url\":\"https://www.chingfeng.com/corporate-governance\"}]",
+      "created_at": "2026-12-24T07:39:14.791Z",
+      "updated_at": "2026-12-24T07:39:14.791Z",
+      "incident_date": "2026-02-01",
+      "sources": [
+        {
+          "label": "慶豐富實業公司治理頁面",
+          "url": "https://www.chingfeng.com/corporate-governance"
+        }
+      ]
+    },
+    {
+      "id": 754,
+      "org": "至上電子",
+      "mono": "至上",
+      "sub_label": "",
+      "sector": "tech",
+      "status": "investigating",
+      "mops_code": "8112",
+      "disclosed_date": "2025-12-21",
+      "date_label": "",
+      "summary": "至上電子發布重訊，表示公司資訊系統遭受駭客網路攻擊，已立即啟動防禦機制並強化監控與基礎架構管控；初步評估無個資或機密資料外洩，對營運無重大影響。暗網組織Qilin於約兩週後（2026-01-02）將其列為宣稱入侵目標。",
+      "note": "",
+      "affected_count": null,
+      "chain_from": "",
+      "tile_font_size": "",
+      "sources_json": "[{\"label\":\"鉅亨網\",\"url\":\"https://news.cnyes.com/news/id/6283815\"},{\"label\":\"LINE TODAY\",\"url\":\"https://today.line.me/tw/v3/article/9mLeqW3\"}]",
+      "created_at": "2026-12-24T07:45:07.809Z",
+      "updated_at": "2026-12-24T07:45:07.809Z",
+      "incident_date": "",
+      "sources": [
+        {
+          "label": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6283815"
+        },
+        {
+          "label": "LINE TODAY",
+          "url": "https://today.line.me/tw/v3/article/9mLeqW3"
         }
       ]
     }
